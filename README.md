@@ -3240,10 +3240,79 @@ El objetivo principal del Sprint 1 es implementar y desplegar la primera versió
 
   La siguiente evidencia demuestra el comportamiento responsive de la Landing Page en dispositivos con diferentes tamaños de pantalla.
 
+  **Vista desde un celular**:
 
   <div align="center">
-    <img src="images/cap 5/7.png" alt="repositorio">
+    <img src="images/Landing1.jpg" alt="repositorio">
+    <img src="images/Landing2.jpg" alt="repositorio">
+    <img src="images/Landing3.jpg" alt="repositorio">
+    <img src="images/Landing4.jpg" alt="repositorio">
+    <img src="images/Landing5.jpg" alt="repositorio">
+    <img src="images/Landing6.jpg" alt="repositorio">
+    <img src="images/Landing7.jpg" alt="repositorio">
+    <img src="images/Landing8.jpg" alt="repositorio">
+    <img src="images/Landing9.jpg" alt="repositorio">
+    <img src="images/Landing10.jpg" alt="repositorio">
+    <img src="images/Landing11.jpg" alt="repositorio">
+    <img src="images/Landing12.jpg" alt="repositorio">
+    <img src="images/Landing13.jpg" alt="repositorio">
+    <img src="images/Landing14.jpg" alt="repositorio">
+    <img src="images/Landing15.jpg" alt="repositorio">
   </div>
+
+  <br>
+  <br>
+
+
+   **Vista desde una tablet**:
+
+   <div align="center">
+    <img src="images/Landing1tablet.jpg" alt="repositorio">
+    <img src="images/Landing2tablet.jpg" alt="repositorio">
+    <img src="images/Landing3tablet.jpg" alt="repositorio">
+    <img src="images/Landing4tablet.jpg" alt="repositorio">
+    <img src="images/Landing5tablet.jpg" alt="repositorio">
+    <img src="images/Landing6tablet.jpg" alt="repositorio">
+    <img src="images/Landing7tablet.jpg" alt="repositorio">
+    <img src="images/Landing8tablet.jpg" alt="repositorio">
+    <img src="images/Landing9tablet.jpg" alt="repositorio">
+    <img src="images/Landing10tablet.jpg" alt="repositorio">
+  </div>
+
+  <br>
+
+  <br>
+
+
+
+  #### Navegación hacia el servicio
+
+  En esta sección se muestra y evidencia la navegación desde la Landing Page hacia el servicio (nuestra Web Application).
+
+  <div align="center">
+  <img src="images/navegacion1.jpg" alt="Evidencia Liz av2">
+  <p><em>La flecha roja fue editada a la captura con fines de guía solo para esta sección. En el producto real no se incluye la flecha.</em></p>
+  </div>
+
+  <br>
+
+  Luego de llenar tus datos, te puedes registrar.
+
+  <div align="center">
+  <img src="images/navegacion2.jpg" alt="Evidencia Liz av2">
+  <p><em>La flecha roja fue editada a la captura con fines de guía solo para esta sección. En el producto real no se incluye la flecha.</em></p>
+  </div>
+
+  <br>
+
+
+  <div align="center">
+  <img src="images/navegacion3.png" alt="Evidencia Liz av2">
+  <p><em></em></p>
+  </div>
+
+
+
 
 
   ### 5.2.1.6. Services Documentation Evidence for Sprint Review
