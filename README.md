@@ -4166,11 +4166,59 @@ Prueba de ejecución y respuesta exitosa (`HTTP 200 OK` / `201 Created`) de los 
 Verificación visual del esquema relacional generado mediante JPA/Hibernate y consultado desde phpMyAdmin. La captura documenta la estructura y los registros visibles en el momento de la revisión.
 
 <div align="center">
-  <img src="images/5.2.3.3.jpeg" alt="Estructura de la base de datos consultada en phpMyAdmin">
+  <img src="images/5.2.3.3.jpeg" alt="Evidencia Liz av2">
+  <p><em>Figura 21. Tablas generadas y registros visualizados en phpMyAdmin</em></p>
 </div>
 
-**Figura 21.** Tablas generadas y registros visualizados en phpMyAdmin.
 ---
+
+### Evidencia de flujo de despliegue
+
+En esta sección se demuestra el funcionamiento de la aplicación web desplegada, así como la correcta persistencia de la información en la base de datos asociada.
+
+El flujo del proceso detallado a continuación corresponde al registro de almacenes dentro del sistema.
+
+El procedimiento inicia con el inicio de sesión del usuario en la plataforma, seguido de la visualización del panel principal (Dashboard). Posteriormente, se navega hacia la vista de “Warehouses” y se selecciona el botón “Register Warehouse”. A continuación, se efectúa el ingreso de los datos requeridos del almacén y se procede con la confirmación mediante el botón “Save”, finalizando de este modo el registro del almacén de manera completa.
+
+<div align="center">
+  <img src="images/flujo1.png" alt="Evidencia Liz av2">
+  <p><em>Figura 22. Dashboard Principal luego de iniciar sesión</em></p>
+</div>
+
+<div align="center">
+  <img src="images/flujo2.png" alt="Evidencia Liz av2">
+  <p><em>Figura 23. Formulario de registro de almacén</em></p>
+</div>
+
+<div align="center">
+  <img src="images/flujo3.png" alt="Evidencia Liz av2">
+  <p><em>Figura 24. Formulario de registro con datos ya llenos</em></p>
+</div>
+
+<div align="center">
+  <img src="images/flujo4.png" alt="Evidencia Liz av2">
+  <p><em>Figura 25. Vista de almacenes registrados. Se puede observar al nuevo almacén correctamente creado</em></p>
+</div>
+
+<div align="center">
+  <img src="images/flujo5.png" alt="Evidencia Liz av2">
+  <p><em>Figura 26. Evidencia de persistencia en la base de datos desplegada donde muestra el nuevo almacén "Almacén Secundario" ya registrado</em></p>
+</div>
+
+<br>
+
+<br>
+
+**Prueba de validación de errores: Campos obligatorios vacíos**<br>
+En el formulario de registro de almacenes, si el usuario omite la información de uno o más campos obligatorios, el sistema despliega mensajes de advertencia legibles en texto rojo especificando la necesidad de completar dichos datos.
+
+<div align="center">
+  <img src="images/flujo-error.png" alt="Evidencia Liz av2">
+  <p><em>Figura 26. Evidencia de mensajes de error por campos vacíos</em></p>
+</div>
+
+
+
 
 ### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
