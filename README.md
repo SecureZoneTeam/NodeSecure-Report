@@ -4018,7 +4018,252 @@ https://trello.com/b/7N3bqmPS/nodesecure-sprint-3
 
 **Diferencia entre alcance planificado y API disponible:** algunas tareas en progreso describen endpoints que todavía no aparecen en la documentación OpenAPI consultada. En particular, T14 (`GET /api/v1/physical-events`) y T23 (`PUT /api/v1/security-alerts/{id}`) no deben presentarse como operaciones publicadas; la API documentada recibe eventos mediante POST y gestiona el cierre de alertas mediante las operaciones específicas de reconciliación y falsa alarma. Las tareas de empresas, catálogo de planes, facturación y trazabilidad avanzada se mantienen como trabajo en progreso y no forman parte del listado de endpoints publicados en esta versión.
 
+### Matriz de Trazabilidad - Sprint 3 (Validación de Endpoints y Criterios de Aceptación)
+
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Calibri; font-size: 11pt;">
+  <thead>
+    <tr style="background-color: #f2f2f2;">
+      <th style="padding: 6px; text-align: left;">Historia (US/TS)</th>
+      <th style="padding: 6px; text-align: left;">Tarea de Ingeniería</th>
+      <th style="padding: 6px; text-align: left;">Responsable</th>
+      <th style="padding: 6px; text-align: left;">Commit / PR</th>
+      <th style="padding: 6px; text-align: left;">Criterio de Aceptación (Validación Visual)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- Tareas de Fernando (IAM y Configuración) -->
+    <tr>
+      <td style="padding: 6px;"><strong>TS18:</strong> Generación JWT</td>
+      <td style="padding: 6px;"><strong>T01:</strong> Configuración base del backend</td>
+      <td style="padding: 6px;">Fernando Pérez</td>
+      <td style="padding: 6px;"><code>031a672</code></td>
+      <td style="padding: 6px;">Captura de la estructura del proyecto y configuración de OpenAPI.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US13:</strong> Autenticación Segura</td>
+      <td style="padding: 6px;"><strong>T02:</strong> Servicio de inicio de sesión</td>
+      <td style="padding: 6px;">Fernando Pérez</td>
+      <td style="padding: 6px;"><code>031a672</code></td>
+      <td style="padding: 6px;">Captura de Swagger: POST /sign-in devuelve HTTP 200 y el Token JWT.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US13:</strong> Autenticación Segura</td>
+      <td style="padding: 6px;"><strong>T03:</strong> Servicio de registro de cuentas</td>
+      <td style="padding: 6px;">Fernando Pérez</td>
+      <td style="padding: 6px;"><code>031a672</code></td>
+      <td style="padding: 6px;">Captura de Swagger: POST /sign-up creando usuario exitosamente.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>TS18:</strong> Generación JWT</td>
+      <td style="padding: 6px;"><strong>T04:</strong> Generación y validación de JWT</td>
+      <td style="padding: 6px;">Fernando Pérez</td>
+      <td style="padding: 6px;"><code>031a672</code></td>
+      <td style="padding: 6px;">Captura de Swagger requiriendo Bearer Token (HTTP 401 si falla).</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US17:</strong> Gestión de Roles</td>
+      <td style="padding: 6px;"><strong>T05:</strong> Servicios de gestión de usuarios</td>
+      <td style="padding: 6px;">Fernando Pérez</td>
+      <td style="padding: 6px;"><code>031a672</code></td>
+      <td style="padding: 6px;">Captura de Swagger: GET /users listando miembros del equipo.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US17:</strong> Gestión de Roles</td>
+      <td style="padding: 6px;"><strong>T06:</strong> Autorización por roles</td>
+      <td style="padding: 6px;">Fernando Pérez</td>
+      <td style="padding: 6px;"><code>031a672</code></td>
+      <td style="padding: 6px;">Captura de código mostrando la configuración de Spring Security (RBAC).</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US13:</strong> Autenticación Segura</td>
+      <td style="padding: 6px;"><strong>T07:</strong> Pruebas unitarias de IAM</td>
+      <td style="padding: 6px;">Fernando Pérez</td>
+      <td style="padding: 6px;"><code>031a672</code></td>
+      <td style="padding: 6px;">Captura de consola JUnit mostrando tests de IAM en verde.</td>
+    </tr>
+    <!-- Tareas de Kelber (Warehouses & IoT) -->
+    <tr>
+      <td style="padding: 6px;"><strong>US04:</strong> Registrar infraestructura</td>
+      <td style="padding: 6px;"><strong>T08:</strong> Servicio de registro de almacenes</td>
+      <td style="padding: 6px;">Kelber Sandoval</td>
+      <td style="padding: 6px;"><code>35ab497</code></td>
+      <td style="padding: 6px;">Captura de Swagger: POST /warehouses y persistencia en MySQL.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US01:</strong> Visualizar red de almacenes</td>
+      <td style="padding: 6px;"><strong>T09:</strong> Servicio de consulta de almacenes</td>
+      <td style="padding: 6px;">Kelber Sandoval</td>
+      <td style="padding: 6px;"><code>35ab497</code></td>
+      <td style="padding: 6px;">Captura de Swagger: GET /warehouses devolviendo la lista de almacenes.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US05:</strong> Configurar turnos</td>
+      <td style="padding: 6px;"><strong>T10:</strong> Servicio de zonas y turnos operativos</td>
+      <td style="padding: 6px;">Kelber Sandoval</td>
+      <td style="padding: 6px;"><code>35ab497</code></td>
+      <td style="padding: 6px;">Captura de Swagger: POST /warehouse-zones configurando un turno.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US19:</strong> Vincular Sensor IoT</td>
+      <td style="padding: 6px;"><strong>T11:</strong> Servicio de vinculación de sensores</td>
+      <td style="padding: 6px;">Kelber Sandoval</td>
+      <td style="padding: 6px;"><code>6b76330</code></td>
+      <td style="padding: 6px;">Captura de Swagger: POST /sensor-nodes asociando MAC address.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US02:</strong> Monitorear conexión IoT</td>
+      <td style="padding: 6px;"><strong>T12:</strong> Estado de conexión de sensores</td>
+      <td style="padding: 6px;">Kelber Sandoval</td>
+      <td style="padding: 6px;"><code>6b76330</code></td>
+      <td style="padding: 6px;">Captura demostrando el registro de último ping (Online/Offline).</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>TS09:</strong> Recepción de payloads IoT</td>
+      <td style="padding: 6px;"><strong>T13:</strong> Endpoint de recepción de eventos IoT</td>
+      <td style="padding: 6px;">Kelber Sandoval</td>
+      <td style="padding: 6px;"><code>6b76330</code></td>
+      <td style="padding: 6px;">Captura de Swagger: POST /physical-events recibiendo payload.</td>
+    </tr>
+    <tr style="background-color: #e6f2ff;">
+      <td style="padding: 6px;"><strong>TS09:</strong> Recepción de payloads IoT</td>
+      <td style="padding: 6px;"><strong>T14:</strong> Consulta de eventos físicos</td>
+      <td style="padding: 6px;">Kelber Sandoval</td>
+      <td style="padding: 6px;"><code>[Completar]</code></td>
+      <td style="padding: 6px;">Captura de Swagger: GET /physical-events (Observada en AV1 como pendiente).</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US04:</strong> Registrar infraestructura</td>
+      <td style="padding: 6px;"><strong>T15:</strong> Pruebas unitarias almacenes/sensores</td>
+      <td style="padding: 6px;">Kelber Sandoval</td>
+      <td style="padding: 6px;"><code>35ab497</code></td>
+      <td style="padding: 6px;">Captura de consola JUnit mostrando tests de Warehouse e IoT en verde.</td>
+    </tr>
+    <!-- Tareas de Luciana (Inventory & Alerts) -->
+    <tr>
+      <td style="padding: 6px;"><strong>US20:</strong> Catálogo de productos</td>
+      <td style="padding: 6px;"><strong>T16:</strong> Servicio de catálogo de productos</td>
+      <td style="padding: 6px;">Luciana Ravello</td>
+      <td style="padding: 6px;"><code>27b7329</code></td>
+      <td style="padding: 6px;">Captura de Swagger: POST api/v1/products registrando un ítem.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US21:</strong> Registro ágil entradas</td>
+      <td style="padding: 6px;"><strong>T17:</strong> Servicio de registro de entradas</td>
+      <td style="padding: 6px;">Luciana Ravello</td>
+      <td style="padding: 6px;"><code>27b7329</code></td>
+      <td style="padding: 6px;">Captura de Swagger: POST api/v1/stock-movements sumando stock.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US22:</strong> Salida rápida</td>
+      <td style="padding: 6px;"><strong>T18:</strong> Servicio de registro de salidas</td>
+      <td style="padding: 6px;">Luciana Ravello</td>
+      <td style="padding: 6px;"><code>27b7329</code></td>
+      <td style="padding: 6px;">Captura de Swagger: POST api/v1/stock-movements restando stock.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US23:</strong> Conciliación manual</td>
+      <td style="padding: 6px;"><strong>T19:</strong> Servicio de conciliación de stock</td>
+      <td style="padding: 6px;">Luciana Ravello</td>
+      <td style="padding: 6px;"><code>27b7329</code></td>
+      <td style="padding: 6px;">Captura de Swagger guardando el ajuste manual con justificación obligatoria.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US24:</strong> Dashboard inventario</td>
+      <td style="padding: 6px;"><strong>T20:</strong> Consulta de inventario y movimientos</td>
+      <td style="padding: 6px;">Luciana Ravello</td>
+      <td style="padding: 6px;"><code>27b7329</code></td>
+      <td style="padding: 6px;">Captura de Swagger: GET api/v1/products listando el stock actual.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US03:</strong> Auditoría de discrepancias</td>
+      <td style="padding: 6px;"><strong>T21:</strong> Servicio de alertas de seguridad</td>
+      <td style="padding: 6px;">Luciana Ravello</td>
+      <td style="padding: 6px;"><code>6d45bf3</code></td>
+      <td style="padding: 6px;">Captura de Swagger listando alertas de seguridad registradas.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US07:</strong> Justificar falsas alarmas</td>
+      <td style="padding: 6px;"><strong>T22:</strong> Gestión de falsas alarmas</td>
+      <td style="padding: 6px;">Luciana Ravello</td>
+      <td style="padding: 6px;"><code>6d45bf3</code></td>
+      <td style="padding: 6px;">Captura demostrando el flujo de conciliación de una alerta.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US07:</strong> Justificar falsas alarmas</td>
+      <td style="padding: 6px;"><strong>T23:</strong> Actualización de alertas (POST de dominio)</td>
+      <td style="padding: 6px;">Luciana Ravello</td>
+      <td style="padding: 6px;"><code>6d45bf3</code></td>
+      <td style="padding: 6px;">Captura de Swagger: Comandos específicos (/reconciliation, /false-alarm) en lugar de PUT.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US20:</strong> Catálogo de productos</td>
+      <td style="padding: 6px;"><strong>T24:</strong> Pruebas unitarias inventario/alertas</td>
+      <td style="padding: 6px;">Luciana Ravello</td>
+      <td style="padding: 6px;"><code>27b7329</code></td>
+      <td style="padding: 6px;">Captura de consola JUnit mostrando tests de Inventory y Alerts en verde.</td>
+    </tr>
+    <!-- Tareas de Liz (Profiles, Subscriptions & Reporting) -->
+    <tr">
+      <td style="padding: 6px;"><strong>US16:</strong> Suscripción y Facturación</td>
+      <td style="padding: 6px;"><strong>T25:</strong> Servicio de registro de empresas</td>
+      <td style="padding: 6px;">Liz Anahua</td>
+      <td style="padding: 6px;"><code>9a8452e</code></td>
+      <td style="padding: 6px;">Captura de Swagger: POST api/v1/companies .</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US15:</strong> Comparativa de Planes</td>
+      <td style="padding: 6px;"><strong>T26:</strong> Servicio de catálogo de planes</td>
+      <td style="padding: 6px;">Liz Anahua</td>
+      <td style="padding: 6px;"><code>9a8452e</code></td>
+      <td style="padding: 6px;">Captura de Swagger: GET api/v1/subscription-plans (Endpoint observado como pendiente).</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US16:</strong> Suscripción y Facturación</td>
+      <td style="padding: 6px;"><strong>T27:</strong> Servicio de suscripciones</td>
+      <td style="padding: 6px;">Liz Anahua</td>
+      <td style="padding: 6px;"><code>9a8452e</code></td>
+      <td style="padding: 6px;">Captura de Swagger validando la activación de una suscripción.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US16:</strong> Suscripción y Facturación</td>
+      <td style="padding: 6px;"><strong>T28:</strong> Servicio de facturación</td>
+      <td style="padding: 6px;">Liz Anahua</td>
+      <td style="padding: 6px;"><code>9a8452e</code></td>
+      <td style="padding: 6px;">Captura de la "Billing" en la sección de suscripciones.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US08:</strong> Trazabilidad inalterable</td>
+      <td style="padding: 6px;"><strong>T29:</strong> Registro automático de trazabilidad</td>
+      <td style="padding: 6px;">Liz Anahua</td>
+      <td style="padding: 6px;"><code>9a8452e</code></td>
+      <td style="padding: 6px;">Captura demostrando inmutabilidad (sin acceso a borrar eventos en BD).</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US10:</strong> Filtros avanzados</td>
+      <td style="padding: 6px;"><strong>T30:</strong> Consulta y filtros de trazabilidad</td>
+      <td style="padding: 6px;">Liz Anahua</td>
+      <td style="padding: 6px;"><code>9a8452e</code></td>
+      <td style="padding: 6px;">Captura de Swagger filtrando la trazabilidad.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>US11:</strong> Reporte de incidentes</td>
+      <td style="padding: 6px;"><strong>T31:</strong> Servicio de reporte de incidentes</td>
+      <td style="padding: 6px;">Liz Anahua</td>
+      <td style="padding: 6px;"><code>9a8452e</code></td>
+      <td style="padding: 6px;">Captura de Swagger con el endpoint de POST api/v1/reporting and GET api/v1/reporting .</td>
+    </tr>
+    <tr style="background-color: #ffe6e6;">
+      <td style="padding: 6px;"><strong>US16:</strong> Suscripción y Facturación</td>
+      <td style="padding: 6px;"><strong>T32:</strong> Pruebas unitarias finales</td>
+      <td style="padding: 6px;">Liz Anahua</td>
+      <td style="padding: 6px;"><code>[Completar]</code></td>
+      <td style="padding: 6px;">Captura de JUnit para Company, Subscription y Traceability.</td>
+    </tr>
+  </tbody>
+</table>
+
 ---
+
 ### 5.2.3.4. Evidencia de desarrollo para la revisión del sprint.
 
 Durante el Sprint 3, el equipo trabajó colaborativamente en el repositorio **NodeSecure.Platform.BackEnd**, aplicando GitFlow y utilizando la convención de Conventional Commits para registrar los cambios realizados durante la implementación del servidor, la capa de persistencia y los módulos de dominio del backend.
@@ -4037,7 +4282,11 @@ Durante el Sprint 3, el equipo trabajó colaborativamente en el repositorio **No
 | NodeSecure.Platform.BackEnd | develop | `266b620` | `chore: keep shared wrapper fix out of warehouse scope` | — | `12-11-2026` |
 | NodeSecure.Platform.BackEnd | develop | `e607e21` | `build: handle local Maven cache in PowerShell wrapper` | — | `12-11-2026` |
 | NodeSecure.Platform.BackEnd | develop | `3ac37d2` | `refactor(inventory): keep problem mapping within module` | — | `12-11-2026` |
+
+
 Los commits se seleccionaron para mostrar cambios representativos del backend durante el Sprint 3. La tabla registra los identificadores y mensajes visibles en el historial del repositorio; para auditar la autoría de cada cambio, debe consultarse el detalle del commit en GitHub.  
+
+
 ---
 ### 5.2.3.5. Evidencia de ejecución para la revisión del sprint.
 
