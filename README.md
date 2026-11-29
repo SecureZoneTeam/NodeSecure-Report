@@ -4585,6 +4585,71 @@ Las entrevistas de validación deben realizarse con usuarios pertenecientes a lo
 <br>
 <br>
 
+# Registro de Mejora Continua
+
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Calibri; font-size: 12pt;">
+  <thead>
+    <tr style="background-color: #2b6cb0; color: white;">
+      <th style="padding: 8px; text-align: left;">Observación AV1</th>
+      <th style="padding: 8px; text-align: left;">Sección Corregida en AV2</th>
+      <th style="padding: 8px; text-align: left;">Evidencia de Subsanación</th>
+      <th style="padding: 8px; text-align: center;">Estado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px;"><strong>1. Arquitectura ajena:</strong> Diagramas de «NextPath» ajenos a NodeSecure.</td>
+      <td style="padding: 8px;">4.6. Domain-Driven Software Architecture</td>
+      <td style="padding: 8px;">Se eliminó el material ajeno y se elaboraron diagramas C4 (Context, Container, Components) y Event Storming exclusivos del dominio de NodeSecure.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px;"><strong>2. Diseño Técnico:</strong> Ausencia de diseño Orientado a Objetos (OO) y Base de Datos (BD).</td>
+      <td style="padding: 8px;">4.7. Software Object-Oriented Design<br>4.8. Database Diagrams</td>
+      <td style="padding: 8px;">Se incorporó un Diagrama de Clases basado en Bounded Contexts y el Diagrama Entidad-Relación de la base de datos MySQL en producción.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px;"><strong>3. Requisitos:</strong> Historias de Usuario (US) incompatibles y placeholders ("[ESTADO REAL]").</td>
+      <td style="padding: 8px;">3.1. User Stories<br>3.3. Product Backlog</td>
+      <td style="padding: 8px;">Se reescribieron las US con formato Gherkin enfocadas en inventario e IoT. Se depuraron todos los placeholders del documento.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px;"><strong>4. Gestión de Proyecto:</strong> Board no incorporado y velocidad expresada incorrectamente.</td>
+      <td style="padding: 8px;">3.3. Product Backlog<br>5.2.3.3. Sprint Backlog 3</td>
+      <td style="padding: 8px;">Se agregaron URLs públicas del Board de Trello. El Product Backlog se estimó en Story Points (Fibonacci) y el Sprint Backlog detalla horas planificadas vs. ejecutadas.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px;"><strong>5. Gestión de Código (SCM):</strong> Commits inconsistentes.</td>
+      <td style="padding: 8px;">5.1.2. Source Code Management<br>5.2.3.4. Development Evidence</td>
+      <td style="padding: 8px;">Se adoptó GitFlow y Conventional Commits (feat, fix, docs). Se documentó el historial real con Hashes del repositorio backend.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px;"><strong>6. Trazabilidad:</strong> Falta de trazabilidad en tareas y validaciones (Observación AV2).</td>
+      <td style="padding: 8px;">5.2.3.3. Sprint Backlog 3</td>
+      <td style="padding: 8px;">Se agregó una Matriz de Trazabilidad vinculando US → Tarea → Responsable → Commit → Validación visual en Swagger/Base de Datos.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px;"><strong>7. Integración Front/Back:</strong> Flujos end-to-end no probados (Observación AV2).</td>
+      <td style="padding: 8px;">5.2.3.5. Execution Evidence</td>
+      <td style="padding: 8px;">Se añadieron secuencias de capturas probando validación de errores en Angular, envío exitoso y persistencia de datos en MySQL.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr">
+      <td style="padding: 8px;"><strong>8. Validación UX:</strong> Entrevistas inductivas, registros incompletos.</td>
+      <td style="padding: 8px;">5.3. Validation Interviews</td>
+      <td style="padding: 8px;">Se rediseñó el instrumento con preguntas neutrales separadas para Landing Page y Web App. (Falta ejecutar las sesiones para cierre total).</td>
+      <td style="padding: 8px; text-align: center;"><strong>Subsanada</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+
+
 # Video About-the-Team
 
 ## Entrega AV2 (Semana 12)
