@@ -4215,7 +4215,7 @@ https://trello.com/b/7N3bqmPS/nodesecure-sprint-3
       <td style="padding: 6px;"><strong>T26:</strong> Servicio de catálogo de planes</td>
       <td style="padding: 6px;">Liz Anahua</td>
       <td style="padding: 6px;"><code>9a8452e</code></td>
-      <td style="padding: 6px;">Captura de Swagger: GET api/v1/subscription-plans (Endpoint observado como pendiente).</td>
+      <td style="padding: 6px;">Captura de Swagger: GET api/v1/subscriptions</td>
     </tr>
     <tr>
       <td style="padding: 6px;"><strong>US16:</strong> Suscripción y Facturación</td>
@@ -4261,6 +4261,268 @@ https://trello.com/b/7N3bqmPS/nodesecure-sprint-3
     </tr>
   </tbody>
 </table>
+
+<br>
+
+<br>
+
+**Capturas de evidencia:**
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia1.jpeg" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia2.jpeg" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia3.jpeg" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia4.jpeg" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia5.jpeg" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia6.jpeg" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia7.jpeg" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia8.jpeg" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia9.jpeg" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia10.jpeg" alt="Evidencia Liz av3">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/post-item-evidencia.png" alt="Evidencia Liz av2">
+  <img src="images/post-item-evidencia2.png" alt="Evidencia Liz av2">
+  <p><em>Evidencia de la tarea T16: Servicio de catálogo de productos </em></p>
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/post-stockmovement-evidencia.png" alt="Evidencia Liz av2">
+  <img src="images/post-stockmovement-evidencia2.png" alt="Evidencia Liz av2">
+  <p><em>Evidencia de la tarea T17: Servicio de registro de entradas </em></p>
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/post-stockmovement-restar-evidencia.png" alt="Evidencia Liz av2">
+  <img src="images/post-stockmovement-restar-evidencia2.png" alt="Evidencia Liz av2">
+  <p><em>Evidencia de la tarea T18: Servicio de registro de salidas </em></p>
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/post-stockmovement-manual-evidencia.png" alt="Evidencia Liz av2">
+  <p><em>Evidencia de la tarea T19: Servicio de conciliación de stock </em></p>
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/get-stock-evidencia.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/get-stock-evidencia2.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/get-alert-evidence.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/get-alert-evidence2.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/post-reconcilied-alert-evidence.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/post-reconcilied-alert-evidence2.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/post-company-evidence.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/post-company-evidence2.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/get-suscription-evidence.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/activacion-suscripcion-evidencia.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/activacion-suscripcion-evidencia2.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/billing-evidencia.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/trazabilidad-inmuno-evidencia.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/trazabilidad-filtros-evidencia.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/report-post-evidencia.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/report-post-evidencia2.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/report-get-evidencia.png" alt="Evidencia Liz av2">
+</div>
+
+<br>
+
 
 ---
 
