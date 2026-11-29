@@ -4146,6 +4146,8 @@ Prueba de ejecución y respuesta exitosa (`HTTP 200 OK` / `201 Created`) de los 
   <img src="images/5.2.3.2.3.png" alt="Pruebas de Endpoints REST">
 </div>
 
+
+
 **Figura 18.** Cuarta parte de las pruebas y respuestas de los servicios expuestos en el backend.
 
 <div align="center">
@@ -4161,6 +4163,218 @@ Prueba de ejecución y respuesta exitosa (`HTTP 200 OK` / `201 Created`) de los 
 **Figura 20.** Sexta parte de Pruebas y respuestas de los servicios expuestos en el Backend.
 
 <br>
+
+<br>
+
+<br>
+
+
+**EVIDENCIAS DE LOS ENDPOINT CLAVES INCLUYENDO MENSAJES DE ERROR Y RESPUESTAS**
+
+<br>
+
+**Endpoint de la categoría: Products**
+
+La imagen a continuación muestra la interfaz de swagger desplegada para el módulo de Products (Post). Se evidencia el cuerpo de solicitud (Request body) en formato JSON con los datos de prueba (companyId: 1, name: "Router TP Link Kawaii Edition", sku: "NET-ROUTER-AX2500", category: "NETWORKING", unit: "UNIT"), listo para ejecutarse.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-1-post-product.png" alt="Pruebas de Endpoints REST">
+</div>
+<br>
+
+
+<br>
+Se evidencia la respuesta satisfactoria del servidor con código de estado 201, retornando el objeto JSON creado con su identificador asignado (id: 8), stock inicial en 0 (currentStock: 0), marcas de tiempo (createdAt, updatedAt) y el usuario creador (createdBy: "admin01"), confirmando la persistencia correcta del producto.
+
+
+<div align="center">
+  <img src="images/evidencia-endpoint-2-post-product.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Validación de solicitud / 400 Bad Request: Prueba de validación sobre el endpoint POST /api/v1/products en la que el servidor responde con estado 400 Bad Request, evidenciando el rechazo ante datos o parámetros inválidos/no conformes con la solicitud.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-3-post-product-badrequest.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Prueba de control de acceso sobre el mismo endpoint al ejecutarse sin token de autorización en la cabecera; el servidor responde correctamente con el estado 401 Unauthorized ("Trusted header is required"), demostrando que la ruta está protegida y exige autenticación válida antes de registrar datos.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-4-post-product-noautorizado.png" alt="Pruebas de Endpoints REST">
+</div>
+
+
+<br>
+
+<br>
+
+**Endpoint de la categoría: Warehouses**
+
+Creación exitosa (201 Created): Se envía una petición POST autenticada con un payload válido (name: "Logistic Products Central Warehouse", street: "Av. Primavera 1879", district: "Surco", city: "Lima", country: "PE"). El servidor responde con código 201 y devuelve el objeto creado con id: 4, companyId: 1, status: "ACTIVE" y zoneCount: 0.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-1-post-warehouse.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Validación de datos inválidos (400 Bad Request): Se ejecuta POST /api/v1/warehouses enviando campos vacíos (name: "", street: "") junto con district: "Miraflores", city: "Lima" y country: "PE". El backend rechaza la solicitud con código 400, evidenciando la validación de campos requeridos.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-post-warehouse-badrequest.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Sin autenticación (401 Unauthorized): Se realiza la petición POST /api/v1/warehouses con datos válidos pero sin token de autorización en la cabecera. El servidor responde con estado 401 ("A valid session is required."), confirmando la protección del endpoint.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-post-warehouse-noautorizado.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+
+Consulta exitosa (200 OK): Se consulta GET /api/v1/warehouses/{id} con id = 4 y autorización válida. El servidor responde con estado 200 y retorna el JSON del almacén registrado (name: "Almacen central", street: "Av. Primavera 1879", district: "Surco", city: "Lima", country: "PE", status: "ACTIVE", zoneCount: 0).
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-warehouses.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Recurso inexistente (404 Not Found): Se ejecuta GET /api/v1/warehouses/{id} con id = 1 y token válido. El servicio devuelve estado 404 con el detalle "No se encontró warehouse con id 1.", verificando el manejo adecuado de IDs inexistentes.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-warehouses-notfound.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Sin autenticación (401 Unauthorized): Se solicita GET /api/v1/warehouses/{id} con id = 4 sin incluir token de sesión. El backend responde con estado 401 ("A valid session is required."), comprobando que la lectura también requiere sesión válida.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-warehouses-noautorizado.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+**Endpoint de la categoría: Stock Movement**
+
+Registro exitoso (201 Created): Se envía una petición POST autenticada con un payload válido (productId: 8, warehouseId: 4, type: "ENTRY", quantity: 20, performedBy: "string", justification: "supplier delivery"). El servidor responde con código 201 y devuelve el movimiento registrado con id: 1, type: "ENTRY", quantity: 20 y justification: "supplier delivery", confirmando la persistencia correcta en el almacén.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-post-stockmovement-entry.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Regla de negocio / Validación (400 Bad Request): Se ejecuta POST /api/v1/stock-movements enviando los mismos parámetros (productId: 8, warehouseId: 4, type: "ENTRY", quantity: 20, justification: "supplier delivery"). El backend rechaza la solicitud con estado 400 indicando que el usuario autenticado no tiene el almacén asignado ("Acceso denegado: warehouse debe ser un almacén asignado al usuario"), evidenciando la validación de permisos por almacén.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-post-stockmovement-entry-badrequest.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Sin autenticación (401 Unauthorized): Se realiza la petición POST /api/v1/stock-movements con datos válidos pero sin token de sesión en la cabecera. El servidor responde con código 401 ("A valid session is required."), confirmando que el endpoint exige autenticación válida.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-post-stockmovement-entry-noautorizado.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+**Endpoint de la categoría: Security Alerts**
+
+Consulta exitosa con filtros (200 OK): Se ejecuta GET /api/v1/security-alerts autenticada con los parámetros status: "OPEN", severity: "CRITICAL" y warehouseId: 4. El servidor responde con estado 200 y retorna la alerta correspondiente (id: 1, warehouseId: 4, alertType: "UNAUTHORIZED_ACCESS", severity: "CRITICAL", status: "OPEN", "Unauthorized access detected outside scheduled operating hours.").
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-alerts.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Parámetro de estado inválido (400 Bad Request): Se consulta GET /api/v1/security-alerts con los parámetros status: "CLOSED", severity: "MINOR" y warehouseId: 1. El backend responde con estado 400 indicando que el valor de status no es válido ("Estado no válido. Valores permitidos: OPEN, RESOLVED, FALSE_ALARM."), comprobando la validación de filtros de consulta.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-alerts-badrequest.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Sin autenticación (401 Unauthorized): Se realiza la misma consulta GET /api/v1/security-alerts con los parámetros status: "CLOSED", severity: "MINOR" y warehouseId: 1 sin incluir token de sesión en la cabecera. El servidor responde con código 401 ("A valid session is required."), confirmando la protección del endpoint de alertas de seguridad.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-alerts-noautorizado.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+**Endpoint de la categoría: Tracability**
+
+Consulta exitosa (200 OK): Se ejecuta GET /api/v1/traceability/records autenticada con los filtros de consulta (eventType: "PRODUCT_CREATED", size: 20, direction: "desc"). El servidor responde con estado 200 y devuelve el objeto paginado (content, page, size, totalElements, totalPages, first, last) con los registros de trazabilidad correspondiente.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-tracability.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Almacén inexistente (404 Not Found): Se realiza la consulta GET /api/v1/traceability/records con sesión válida pasando warehouseId: 10 y direction: "desc". El servicio responde con estado 404 indicando que no se encontró el almacén solicitado ("No se encontró warehouse con id 10."), evidenciando el manejo de recursos inexistentes.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-tracability-notfound.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Sin autenticación (401 Unauthorized): Se ejecuta GET /api/v1/traceability/records con warehouseId: 10 y direction: "desc" sin incluir token de sesión en la cabecera. El backend responde con estado 401 ("A valid session is required."), confirmando que el endpoint de trazabilidad exige autenticación válida.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-tracability-noautorizado.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
 
 #### Persistencia en Base de Datos Relacional (MySQL)
 Verificación visual del esquema relacional generado mediante JPA/Hibernate y consultado desde phpMyAdmin. La captura documenta la estructura y los registros visibles en el momento de la revisión.
