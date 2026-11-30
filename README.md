@@ -5319,6 +5319,47 @@ Las entrevistas de validación deben realizarse con usuarios pertenecientes a lo
 
 **SEGMENTO 2: Jefes de Seguridad y Operaciones (Medianas y Grandes Corporaciones)**
 
+Entrevista 1 de validación de Landing Page:
+Entrevistador(a): Liz Maribel Anahua Ancachi
+
+Datos de la entrevistada:
+Nombre: Valeria
+Apellido: Morales
+Edad: 23 años
+Distrito: Villa El Salvador
+Timing: 0:10
+<br>
+
+<div align="center">
+  <img src="images/entrevista2landing.png" alt="Evidencia de entrevista2">
+  <p><em>Evidencia de entrevista de validación de Landing Page </em></p>
+</div>
+
+<br>
+Registro de Entrevistra
+Durante la entrevista de validación, la entrevistada señaló que desde la pantalla inicial queda claro en el título qué problema logístico resuelve el servicio, y que en la sección de planos se visualizan fácilmente las funciones IoT correspondientes a cada nivel, sus restricciones y las diferencias o beneficios frente a planos superiores. Asimismo, indicó que los testimonios y la presentación del equipo transmiten la confianza necesaria para crear una cuenta, que el flujo de adopción y los llamados a la acción resultan evidentes y didácticos, que la vista móvil se adapta bien y mantiene organizada la información, y que no considera que falte ningún dato técnico o clave comercial para avanzar con la implementación en su negocio.
+
+<br>
+Entrvista 1 de validación de Web Application
+Entrevistador(a): Liz Maribel Anahua Ancachi
+
+Datos de la entrevistada:
+Nombre: Valeria
+Apellido: Morales
+Edad: 23 años
+Distrito: Villa El Salvador
+Timing: 03:03
+<br>
+
+<div align="center">
+  <img src="images/entrevista2web.png" alt="Evidencia de entrevista2">
+  <p><em>Evidencia de entrevista de validación de Web Application </em></p>
+</div>
+
+<br>
+Registro de Entrevista
+Durante la sesión de validación, la entrevistada indicó que la plataforma permite visualizar con claridad el estado de los almacenes y sus zonas, y que el registro de almacenes, zonas y vinculación de sensores IoT (incluyendo la distinción entre estados conectados y desconectados para mejorar la trazabilidad) resulta comprensible. Asimismo, señaló que las alertas ayudan a identificar el motivo de lo ocurrido, que la información de inventario y movimientos permite ejecutar tareas operativas habituales como registrador de stock o salidas, y que el panel de control y los accesorios funcionan sin dificultades relevantes, considerándola una herramienta intuitiva, completa y útil sin cambios prioritarios pendientes por ahora.
+
 
 ---
 
