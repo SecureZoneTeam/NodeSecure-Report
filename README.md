@@ -5311,6 +5311,15 @@ Las entrevistas de validación deben realizarse con usuarios pertenecientes a lo
 7. ¿Qué parte del proceso en el panel de control le generó mayor dificultad?
 8. ¿Qué cambio priorizaría para mejorar la funcionalidad de la plataforma?
 
+<br>
+
+### 5.3.2 Registro de Entrevistas
+
+**SEGMENTO 1: Dueños y Administradores de PYMES (Retail, Tiendas y Pequeños Almacenes)**
+
+**SEGMENTO 2: Jefes de Seguridad y Operaciones (Medianas y Grandes Corporaciones)**
+
+
 ---
 
 # Conclusiones
