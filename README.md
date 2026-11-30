@@ -3786,35 +3786,65 @@ Aquí se le permirte al usuario visualizar los trabajadores y sus usuarios regis
 
 <h3>Collaboration Practices</h3>
 
+
 <table>
-  <tr>
-    <th>Aspect</th>
-    <th>Collaboration Practice</th>
-  </tr>
-  <tr>
-    <td>Task Distribution</td>
-    <td>Las actividades del Sprint fueron distribuidas entre los integrantes según los módulos de la aplicación web y la configuración de la Fake API.</td>
-  </tr>
-  <tr>
-    <td>Version Control</td>
-    <td>Se utilizó Git y GitHub para gestionar el control de versiones del código fuente del frontend y los esquemas de datos locales.</td>
-  </tr>
-  <tr>
-    <td>Branching</td>
-    <td>Se utilizaron ramas de tipo feature para desarrollar los componentes de la interfaz y la lógica de consumo HTTP de manera aislada antes de su integración.</td>
-  </tr> 
-  <tr>
-    <td>Commits</td>
-    <td>Se registraron los cambios utilizando Conventional Commits para mantener la trazabilidad de las tareas desarrolladas.</td>
-  </tr>
-  <tr>
-    <td>Integration</td>
-    <td>Los componentes desarrollados fueron integrados al flujo principal mediante revisiones de código y el flujo de trabajo establecido para el repositorio.</td>
-  </tr>
-  <tr>
-    <td>Deployment</td>
-    <td>El equipo coordinó la configuración, ejecución local y validación conjunta del servidor de datos (json-server) y la aplicación web.</td>
-  </tr>
+
+<tr>
+
+<th>Aspect</th>
+
+<th>Collaboration Practice</th>
+
+</tr>
+
+<tr>
+
+<td>Task Distribution</td>
+
+<td>Las actividades del Sprint fueron distribuidas entre los integrantes según los módulos de la aplicación web y la configuración de la Fake API.</td>
+
+</tr>
+
+<tr>
+
+<td>Version Control</td>
+
+<td>Se utilizó Git y GitHub para gestionar el control de versiones del código fuente del frontend y los esquemas de datos locales.</td>
+
+</tr>
+
+<tr>
+
+<td>Branching</td>
+
+<td>Se utilizaron ramas de tipo feature para desarrollar los componentes de la interfaz y la lógica de consumo HTTP de manera aislada antes de su integración.</td>
+
+</tr>
+
+<tr>
+
+<td>Commits</td>
+
+<td>Se registraron los cambios utilizando Conventional Commits para mantener la trazabilidad de las tareas desarrolladas.</td>
+
+</tr>
+
+<tr>
+
+<td>Integration</td>
+
+<td>Los componentes desarrollados fueron integrados al flujo principal mediante revisiones de código y el flujo de trabajo establecido para el repositorio.</td>
+
+</tr>
+
+<tr>
+
+<td>Deployment</td>
+
+<td>El equipo coordinó la configuración, ejecución local y validación conjunta del servidor de datos (json-server) y la aplicación web.</td>
+
+</tr>
+
 </table>
 
 <div style="page-break-after: always;"></div>
@@ -4801,15 +4831,15 @@ Durante la reunión de planificación del Sprint 4, el equipo de NodeSecure esta
     </tr>
     <tr>
       <td style="padding: 6px;"><strong>Sprint 4 Velocity</strong></td>
-      <td style="padding: 6px;">[COMPLETAR] Story Points.</td>
+      <td style="padding: 6px;">37 Story Points.</td>
     </tr>
     <tr>
       <td style="padding: 6px;"><strong>Sum of Story Points</strong></td>
-      <td style="padding: 6px;">[COMPLETAR] Story Points.</td>
+      <td style="padding: 6px;">37 Story Points.</td>
     </tr>
     <tr>
       <td style="padding: 6px;"><strong>Esfuerzo / Capacidad</strong></td>
-      <td style="padding: 6px;">[COMPLETAR] horas.</td>
+      <td style="padding: 6px;">80 horas.</td>
     </tr>
   </tbody>
 </table>
@@ -4879,7 +4909,7 @@ A continuación, se presenta el Sprint Backlog correspondiente al Sprint 4, con 
       <th style="padding: 5px;">Task ID</th>
       <th style="padding: 5px;">Task Title</th>
       <th style="padding: 5px;">Task Description</th>
-      <th style="padding: 5px;">Est. (Hours)</th>
+      <th style="padding: 5px; text-align: center;">Est. (Hours)</th>
       <th style="padding: 5px;">Assigned To</th>
       <th style="padding: 5px;">Status</th>
     </tr>
@@ -4890,9 +4920,9 @@ A continuación, se presenta el Sprint Backlog correspondiente al Sprint 4, con 
       <td style="padding: 5px;"><strong>US13</strong></td>
       <td style="padding: 5px;">Autenticación Segura</td>
       <td style="padding: 5px;"><strong>T33</strong></td>
-      <td style="padding: 5px;">Integración y manejo de errores de Sesión</td>
-      <td style="padding: 5px;">Corregir URL de entorno e interceptor de Angular para diferenciar errores 401, 404, 5xx y fallos de red en el inicio de sesión.</td>
-      <td style="padding: 5px; text-align: center;">[HR]</td>
+      <td style="padding: 5px;">Integración y errores de Sesión</td>
+      <td style="padding: 5px;">Corregir URL de entorno e interceptor de Angular para diferenciar errores 401, 404, 5xx y fallos de red.</td>
+      <td style="padding: 5px; text-align: center;"><strong>14</strong></td>
       <td style="padding: 5px;">Fernando Pérez</td>
       <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
     </tr>
@@ -4902,8 +4932,8 @@ A continuación, se presenta el Sprint Backlog correspondiente al Sprint 4, con 
       <td style="padding: 5px;">Suscripción y Facturación</td>
       <td style="padding: 5px;"><strong>T34</strong></td>
       <td style="padding: 5px;">Restricción de Cuotas SaaS (Backend)</td>
-      <td style="padding: 5px;">Validar límites de almacenes, sensores y usuarios mediante <code>SubscriptionContextFacade</code> devolviendo HTTP 409 ante excesos.</td>
-      <td style="padding: 5px; text-align: center;">[HR]</td>
+      <td style="padding: 5px;">Validar límites de almacenes, sensores y usuarios mediante <code>SubscriptionContextFacade</code> devolviendo HTTP 409.</td>
+      <td style="padding: 5px; text-align: center;"><strong>18</strong></td>
       <td style="padding: 5px;">Liz Anahua</td>
       <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
     </tr>
@@ -4913,9 +4943,9 @@ A continuación, se presenta el Sprint Backlog correspondiente al Sprint 4, con 
       <td style="padding: 5px;">Comparativa de Planes</td>
       <td style="padding: 5px;"><strong>T35</strong></td>
       <td style="padding: 5px;">Catálogo dinámico Frontend</td>
-      <td style="padding: 5px;">Conectar el catálogo de planes al backend, integrando alertas de límites y redirección a selección de planes post-registro.</td>
-      <td style="padding: 5px; text-align: center;">[HR]</td>
-      <td style="padding: 5px;">Liz Anahua</td>
+      <td style="padding: 5px;">Conectar catálogo al backend, integrando alertas de límites y redirección a selección de planes post-registro.</td>
+      <td style="padding: 5px; text-align: center;"><strong>16</strong></td>
+      <td style="padding: 5px;">Kelber Sandoval</td>
       <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
     </tr>
     <tr>
@@ -4924,9 +4954,9 @@ A continuación, se presenta el Sprint Backlog correspondiente al Sprint 4, con 
       <td style="padding: 5px;">Suscripción y Facturación</td>
       <td style="padding: 5px;"><strong>T36</strong></td>
       <td style="padding: 5px;">Flujo de Checkout sin pasarela</td>
-      <td style="padding: 5px;">Implementar el cambio/activación de plan en frontend con facturación <code>ISSUED</code> y aviso explícito de cobro externo.</td>
-      <td style="padding: 5px; text-align: center;">[HR]</td>
-      <td style="padding: 5px;">Liz Anahua</td>
+      <td style="padding: 5px;">Implementar el cambio/activación de plan en frontend con facturación <code>ISSUED</code> y aviso de cobro externo.</td>
+      <td style="padding: 5px; text-align: center;"><strong>18</strong></td>
+      <td style="padding: 5px;">Kelber Sandoval</td>
       <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
     </tr>
     <tr>
@@ -4935,8 +4965,8 @@ A continuación, se presenta el Sprint Backlog correspondiente al Sprint 4, con 
       <td style="padding: 5px;">Gestión de Perfil</td>
       <td style="padding: 5px;"><strong>T37</strong></td>
       <td style="padding: 5px;">Settings y Perfil de Usuario</td>
-      <td style="padding: 5px;">Crear endpoints <code>GET/PATCH /profile</code> y <code>PUT /profile/password</code>, y la vista frontend de configuración del administrador.</td>
-      <td style="padding: 5px; text-align: center;">[HR]</td>
+      <td style="padding: 5px;">Crear endpoints <code>GET/PATCH /profile</code> y la vista frontend de configuración del administrador.</td>
+      <td style="padding: 5px; text-align: center;"><strong>8</strong></td>
       <td style="padding: 5px;">Fernando Pérez</td>
       <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
     </tr>
@@ -4945,10 +4975,10 @@ A continuación, se presenta el Sprint Backlog correspondiente al Sprint 4, con 
       <td style="padding: 5px;"><strong>US24</strong></td>
       <td style="padding: 5px;">Experiencia de Usuario (UX)</td>
       <td style="padding: 5px;"><strong>T38</strong></td>
-      <td style="padding: 5px;">Internacionalización (i18n) y Estados UX</td>
-      <td style="padding: 5px;">Configurar archivos de idioma (es.json/en.json) y diseñar los estados de carga, error y vacío para el catálogo dinámico.</td>
-      <td style="padding: 5px; text-align: center;">[HR]</td>
-      <td style="padding: 5px;">Kelber Sandoval</td>
+      <td style="padding: 5px;">Internacionalización y Estados UX</td>
+      <td style="padding: 5px;">Configurar archivos de idioma y diseñar los estados de carga, error y vacío para el catálogo dinámico.</td>
+      <td style="padding: 5px; text-align: center;"><strong>6</strong></td>
+      <td style="padding: 5px;">Luciana Ravello</td>
       <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
     </tr>
   </tbody>
@@ -4975,7 +5005,23 @@ Durante el Sprint 4, el desarrollo se centró en la aplicación de los flujos de
       <td style="padding: 6px; text-align: center;">main</td>
       <td style="padding: 6px;"><code>cf1c993</code></td>
       <td style="padding: 6px;">feat: enforce SaaS plan limits and add self-service profile</td>
-      <td style="padding: 6px;">29 archivos (+933 / -24) Implementación de validaciones de cuota, excepciones de plan y gestión de perfil.</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">NodeSecure.Platform.BackEnd</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>c03950f</code></td>
+      <td style="padding: 6px;">feat: add limits on plans</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">NodeSecure.Platform.BackEnd</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>9a8452e</code></td>
+      <td style="padding: 6px;">feat: complete T25-T31 (companies, plans, subscriptions, invoices, traceability, reports)</td>
+      <td style="padding: 6px;">-</td>
       <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
     </tr>
     <tr>
@@ -4983,7 +5029,7 @@ Durante el Sprint 4, el desarrollo se centró en la aplicación de los flujos de
       <td style="padding: 6px; text-align: center;">main</td>
       <td style="padding: 6px;"><code>c20ebbb</code></td>
       <td style="padding: 6px;">fix: point development to the Spring Boot API and keep sessions on network errors</td>
-      <td style="padding: 6px;">4 archivos (+122 / -22) Corrección de environment y lógica del interceptor.</td>
+      <td style="padding: 6px;">-</td>
       <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
     </tr>
     <tr>
@@ -4991,7 +5037,23 @@ Durante el Sprint 4, el desarrollo se centró en la aplicación de los flujos de
       <td style="padding: 6px; text-align: center;">main</td>
       <td style="padding: 6px;"><code>3507a59</code></td>
       <td style="padding: 6px;">feat: dynamic plan catalog, plan-limit alerts and settings screen</td>
-      <td style="padding: 6px;">23 archivos (+1180 / -315) Interfaces de configuración, suscripciones y alertas de cuota en frontend.</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">SafeZone-website</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>ce4ba71</code></td>
+      <td style="padding: 6px;">feat: fix iam problems</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">SafeZone-website</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>3554478</code></td>
+      <td style="padding: 6px;">feat: fix subscription style</td>
+      <td style="padding: 6px;">-</td>
       <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
     </tr>
   </tbody>
@@ -5033,6 +5095,63 @@ Durante este sprint, la validación se realizó priorizando pruebas automatizada
 </table>
 
 *Nota: La ejecución con la instancia MySQL local del equipo arrojó errores de credenciales (`Access denied for user root@localhost`), lo que validó la efectividad de las pruebas en contenedores aislados y la necesidad de configurar variables de entorno para producción.*
+
+<br>
+
+
+**EVIDENCIAS DE EJECUCIÓN DE LAS NUEVAS FUNCIONES IMPLEMENTADAS**
+
+<div align="center">
+  <img src="images/evidencia-cuota-limite-409.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de límites de cuota por suscripción</em></p>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-password-update.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de la actualización de la contraseña </em></p>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-profile-update.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de la actualización del perfil </em></p>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-suscriptions-get.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de la vista del catálogo de suscripciones disponibles </em></p>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-ingles.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de la internacionalización (vista en idioma Inglés) </em></p>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-español.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de la internacionalización (vista en idioma Español) </em></p>
+</div>
+
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-compilar-proyecto.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta compilación del proyecto </em></p>
+</div>
+
+<br>
+
+
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
@@ -5077,15 +5196,83 @@ Se incorporaron nuevos endpoints críticos para el modelo de negocio SaaS, orien
 
 *Nota: Todas las creaciones de recursos base (`POST /warehouses`, `POST /sensor-nodes`) fueron actualizadas para incorporar validación de capacidad, devolviendo HTTP 409 `SUBSCRIPTION_REQUIRED` o `PLAN_LIMIT_REACHED` cuando se excede la cuota.*
 
+**NOTA: Las evidencias de todos estos endpoints se encuentran en la sección anterior.**
+
+<br>
+
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
 Para este Sprint, el enfoque se mantuvo en la validación local (Localhost) y la estabilización del código en la rama `main`. El despliegue automatizado hacia los entornos de producción en Render y GitHub Pages será ejecutado una vez que se validen manualmente las interfaces de facturación simulada en el entorno de pre-producción.
+
+| Componente | Repositorio | Tecnología | Plataforma | URL |
+|---|---|---|---|---|
+| Landing Page | NodeSecure-Landing-Page | HTML5, CSS3, JavaScript | GitHub Pages | [NodeSecure Landing Page](https://securezoneteam.github.io/NodeSecure-Landing-Page/) |
+| Frontend Web Application | SafeZone-website | Angular, TypeScript, Angular Material | GitHub Pages | [NodeSecure Web Application](https://securezoneteam.github.io/SafeZone-website/) |
+| RESTful Web Services | NodeSecure Platform Backend | Java 21, Spring Boot 3.5.7, Spring Data JPA | Render | [NodeSecure Backend](https://nodesecure-backend.onrender.com) |
+| Database | MySQL | PhPAdmin (Postgre SQL) | PhPAdmin | [Base de Datos SQL](https://pma.freedb.tech/?server=1)
+
+
+<br>
+
+En caso de presentar dificultades con el vínculo proporcionado para el NodeSecure Backend, intentar con el siguiente link:
+
+https://nodesecure-backend.onrender.com/swagger-ui/index.html?
+
+
+**Para acceder a la base de datos**
+
+Usuario: u_JbIRMT
+
+Contraseña: nodesecure123456
+
+<br>
+
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
 Durante el Sprint 4, el equipo debió coordinar estrechamente para resolver la divergencia encontrada entre los contratos del Frontend (que apuntaban erróneamente a un servidor Mock) y el Backend de Spring Boot. 
 
 El trabajo colaborativo se enfocó en unificar los entornos de desarrollo, aislando los componentes mediante pruebas automatizadas (141 en backend y 16 en frontend) para evitar regresiones. La separación de dominios permitió que, mientras un equipo ajustaba el interceptor de sesiones y el manejo de errores HTTP (401, 403, 404) en Angular, otro equipo pudiera bloquear los recursos compartidos en base de datos (`SELECT ... FOR UPDATE`) desde los servicios de aplicación en Java para garantizar el respeto de las cuotas de suscripción ante peticiones concurrentes.
+
+
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Calibri; font-size: 12pt;">
+  <thead>
+    <tr style="background-color: #2b6cb0; color: white;">
+      <th style="padding: 8px; text-align: left; width: 25%;">Aspect</th>
+      <th style="padding: 8px; text-align: left;">Collaboration Practice</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Task Distribution</td>
+      <td style="padding: 8px;">Las tareas del Sprint 4 se distribuyeron enfocándose en la integración de los dominios (IAM y Suscripciones) y el aseguramiento de calidad (QA) entre la Web App y el Backend.</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Version Control</td>
+      <td style="padding: 8px;">Se utilizó Git para gestionar el código fuente de los repositorios del backend (<code>NodeSecure.Platform.BackEnd</code>) y frontend (<code>SafeZone-website</code>), con sus respectivos commits consolidados.</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Branching</td>
+      <td style="padding: 8px;">Se utilizaron ramas de tipo feature para desarrollar los componentes del sprint y la lógica respectiva de manera aislada antes de su integración.</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Commits</td>
+      <td style="padding: 8px;">Se aplicó el estándar de <em>Conventional Commits</em> (ej. <code>feat</code>, <code>fix</code>) para registrar la implementación de cuotas SaaS, configuración de perfil y correcciones de rutas.</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Integration</td>
+      <td style="padding: 8px;">Se verificó la integración aislando los componentes mediante contenedores efímeros (Docker/Testcontainers) y realizando comprobaciones HTTP End-to-End contra una base MySQL desechable.</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Testing</td>
+      <td style="padding: 8px;">Se ejecutaron pruebas en backend y en frontend sin fallos reportados, asegurando la estabilidad del código antes de su publicación.</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Deployment</td>
+      <td style="padding: 8px;">El despliegue hacia Render y GitHub Pages se planificó como un paso posterior, priorizando la validación local de las restricciones comerciales de la plataforma.</td>
+    </tr>
+  </tbody>
+</table>
 
 ## 5.3. Validation Interviews
 
