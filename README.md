@@ -16,7 +16,7 @@ NRC<br>
 
 <br>
 
-## Informe del Trabajo Final
+### Informe del Trabajo Final
 
 <br>
 
