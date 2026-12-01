@@ -201,6 +201,7 @@
       - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
       - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
       - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
+  - [5.4. Video About-the-Product](#54-video-about-the-product)
   - [Conclusiones](#conclusiones)
   - [Bibliografía](#bibliografía)
   - [Anexos](#anexos)
@@ -5430,62 +5431,324 @@ Las entrevistas de validación deben realizarse con usuarios pertenecientes a lo
 
 ### 5.3.2 Registro de Entrevistas
 
-**SEGMENTO 1: Dueños y Administradores de PYMES (Retail, Tiendas y Pequeños Almacenes)**
+En esta sección se documentan las sesiones de validación realizadas con participantes de los segmentos objetivo de NodeSecure. Cada participante revisó la Landing Page y la Web Application. Se registran sus datos, el material audiovisual, el tiempo de inicio, la duración y un resumen de las principales apreciaciones obtenidas durante las tareas.
 
-**SEGMENTO 2: Jefes de Seguridad y Operaciones (Medianas y Grandes Corporaciones)**
+#### Segmento 1: Dueños y Administradores de PYMES (Retail, Tiendas y Pequeños Almacenes)
 
-**Entrevista 1 de validación de Landing Page:**
+  ##### Participante 1: Jorge Paredes
 
-Entrevistador(a): Liz Maribel Anahua Ancachi
+**Datos del participante**
 
-Datos de la entrevistada:<br>
-Nombre: Valeria<br>
-Apellido: Morales<br>
-Edad: 23 años<br>
-Distrito: Villa El Salvador<br>
-Timing: 0:10
-<br>
+- **Nombre y apellido:** Jorge Paredes.
+- **Edad:** 46 años.
+- **Distrito:** Los Olivos, Lima.
+- **Ocupación:** Administrador de una ferretería.
+- **Entrevistador:** Kelber Yamir Sandoval Aiquipa.
 
-<div align="center">
-  <img src="images/entrevista2landing.png" alt="Evidencia de entrevista2">
-  <p><em>Evidencia de entrevista de validación de Landing Page </em></p>
-</div>
+**Entrevista de validación de Landing Page**
 
-<br>
-Registro de Entrevistra
-Durante la entrevista de validación, la entrevistada señaló que desde la pantalla inicial queda claro en el título qué problema logístico resuelve el servicio, y que en la sección de planos se visualizan fácilmente las funciones IoT correspondientes a cada nivel, sus restricciones y las diferencias o beneficios frente a planos superiores. Asimismo, indicó que los testimonios y la presentación del equipo transmiten la confianza necesaria para crear una cuenta, que el flujo de adopción y los llamados a la acción resultan evidentes y didácticos, que la vista móvil se adapta bien y mantiene organizada la información, y que no considera que falte ningún dato técnico o clave comercial para avanzar con la implementación en su negocio.
-
-<br>
-
-<br>
-
-**Entrvista 1 de validación de Web Application**
-
-Entrevistador(a): Liz Maribel Anahua Ancachi
-
-Datos de la entrevistada:<br>
-Nombre: Valeria<br>
-Apellido: Morales<br>
-Edad: 23 años<br>
-Distrito: Villa El Salvador<br>
-Timing: 03:03<br>
-<br>
+- **Inicio de la entrevista:** 00:00:06.
+- **Duración:** 00:03:33.
+- **URL del video en OneDrive:** [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQAef8dvKGNkRaZZLUuj0qRdAZfKusr5WC1KDXy1OUi8IaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Zt6N4O)
 
 <div align="center">
-  <img src="images/entrevista2web.png" alt="Evidencia de entrevista2">
-  <p><em>Evidencia de entrevista de validación de Web Application </em></p>
+  <img src="images/validation/landing-jorge-paredes.jpg" alt="Evidencia de la entrevista de Jorge Paredes sobre la Landing Page" width="85%">
+  <p><em>Figura 5.3.2.1. Evidencia de la validación de la Landing Page con Jorge Paredes.</em></p>
 </div>
 
-<br>
-Registro de Entrevista
-Durante la sesión de validación, la entrevistada indicó que la plataforma permite visualizar con claridad el estado de los almacenes y sus zonas, y que el registro de almacenes, zonas y vinculación de sensores IoT (incluyendo la distinción entre estados conectados y desconectados para mejorar la trazabilidad) resulta comprensible. Asimismo, señaló que las alertas ayudan a identificar el motivo de lo ocurrido, que la información de inventario y movimientos permite ejecutar tareas operativas habituales como registrador de stock o salidas, y que el panel de control y los accesorios funcionan sin dificultades relevantes, considerándola una herramienta intuitiva, completa y útil sin cambios prioritarios pendientes por ahora.
+**Registro de entrevista**
 
-<br>
+El participante comprendió la propuesta de NodeSecure y destacó como aspecto interesante la relación entre los movimientos digitales del inventario y los eventos físicos detectados por los sensores. Encontró la información sobre la integración IoT y pudo reconocer las diferencias generales entre los planes. No obstante, recomendó presentar una comparación más directa de los límites de cada plan, especialmente la cantidad de almacenes y dispositivos que se pueden utilizar. La sección de testimonios le transmitió una primera impresión favorable, aunque consideró que los casos de implementación y la información sobre la protección de datos ayudarían a generar mayor confianza. Identificó sin dificultad la opción para comenzar y señaló que la página se adapta al celular, aunque podría mejorar la separación entre algunos bloques de texto. También solicitó información sobre los requisitos de instalación, los costos adicionales del hardware y el soporte técnico disponible.
+
+**Entrevista de validación de Web Application**
+
+- **Inicio de la entrevista:** 00:03:38 .
+- **Duración:** 00:04:21.
+- **URL del video en OneDrive:** [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQAef8dvKGNkRaZZLUuj0qRdAZfKusr5WC1KDXy1OUi8IaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Zt6N4O)
+
+<div align="center">
+  <img src="images/validation/webapp-jorge-paredes.jpg" alt="Evidencia de la entrevista de Jorge Paredes sobre la Web Application" width="85%">
+  <p><em>Figura 5.3.2.2. Evidencia de la validación de la Web Application con Jorge Paredes.</em></p>
+</div>
+
+**Registro de entrevista**
+
+El participante identificó el estado de los almacenes y sus zonas, y consideró que el registro de infraestructura es directo. Indicó que sería conveniente mostrar una confirmación más visible después de completar un registro. En la sección de sensores comprendió la relación entre el dispositivo, el almacén y la zona, pero recomendó incluir una guía para completar los datos técnicos solicitados. Los indicadores de conexión le permitieron distinguir los dispositivos desconectados. Al revisar las alertas pudo reconocer el tipo de evento y su ubicación; sin embargo, propuso destacar con mayor claridad qué acción debería realizar el administrador. La información del inventario y de los movimientos le resultó comprensible. Como mejoras prioritarias, mencionó una guía para la configuración de sensores y la posibilidad de consultar reportes de movimientos.
+
+##### Participante 2: Carlos Medina
+
+**Datos del participante**
+
+- **Nombre y apellido:** Carlos Medina.
+- **Edad:** 38 años.
+- **Distrito:** Ate, Lima.
+- **Ocupación:** Dueño de un minimarket.
+- **Entrevistador:** Kelber Yamir Sandoval Aiquipa.
+
+**Entrevista de validación de Landing Page**
+
+- **Inicio de la entrevista:** 00:08:00.
+- **Duración:** 00:04:18.
+- **URL del video en OneDrive:** [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQAef8dvKGNkRaZZLUuj0qRdAZfKusr5WC1KDXy1OUi8IaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Zt6N4O)
+
+<div align="center">
+  <img src="images/validation/landing-carlos-medina.jpg" alt="Evidencia de la entrevista de Carlos Medina sobre la Landing Page" width="85%">
+  <p><em>Figura 5.3.2.3. Evidencia de la validación de la Landing Page con Carlos Medina.</em></p>
+</div>
+
+**Registro de entrevista**
+
+Durante la revisión, el participante identificó que NodeSecure permite controlar los productos y reducir pérdidas dentro de un almacén. Al explorar la página comprendió la relación entre los sensores IoT y los movimientos registrados en el sistema, aunque señaló que esta explicación requiere revisar más de una sección. La comparación de los planes le permitió reconocer sus diferencias generales, pero solicitó que se indiquen con mayor precisión los límites de sensores y los costos asociados al hardware. La presentación del equipo y los testimonios le generaron una primera impresión de confianza; sin embargo, consideró útil incorporar ejemplos de negocios que hayan implementado la solución. También identificó el botón para comenzar, aunque pidió que se expliquen los pasos posteriores al registro. Finalmente, indicó que la lectura desde el celular resulta cómoda, pero que sería útil conocer los requisitos de instalación y los equipos adicionales necesarios.
+
+**Entrevista de validación de Web Application**
+
+- **Inicio de la entrevista:** 00:12:18.
+- **Duración:** 00:04:33.
+- **URL del video en OneDrive:** [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQAef8dvKGNkRaZZLUuj0qRdAZfKusr5WC1KDXy1OUi8IaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Zt6N4O)
+
+<div align="center">
+  <img src="images/validation/webapp-carlos-medina.jpg" alt="Evidencia de la entrevista de Carlos Medina sobre la Web Application" width="85%">
+  <p><em>Figura 5.3.2.4. Evidencia de la validación de la Web Application con Carlos Medina.</em></p>
+</div>
+
+**Registro de entrevista**
+
+El participante pudo identificar la sección de almacenes y consultar la información de sus zonas, aunque al inicio necesitó explorar las opciones del menú. Consideró que el registro de almacenes y zonas es comprensible, pero sugirió incluir indicaciones breves en los campos del formulario. La vinculación de sensores fue la parte que le exigió mayor atención, principalmente por los datos técnicos solicitados. Por otro lado, reconoció los estados de conexión de los dispositivos y comprendió la información general de las alertas. Como mejora, propuso explicar de manera más directa qué acción puede realizar después de revisar una alerta. La consulta del inventario y de los movimientos le resultó más familiar y sencilla. Su recomendación principal fue incorporar ayudas contextuales para las funciones técnicas y orientar mejor los siguientes pasos ante una incidencia.
+
+#### Segmento 2: Jefes de Seguridad y Operaciones (Medianas y Grandes Corporaciones)
+
+##### Participante registrado: Valeria Morales
+
+**Datos de la participante**
+
+- **Nombre y apellido:** Valeria Morales.
+- **Edad:** 23 años.
+- **Distrito:** Villa El Salvador.
+- **Entrevistadora:** Liz Maribel Anahua Ancachi.
+
+**Entrevista de validación de Landing Page**
+
+- **Inicio de la entrevista:** 00:16:56.
+- **Duración:** 00:02:47.
+- **URL del video en OneDrive:** [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQAef8dvKGNkRaZZLUuj0qRdAZfKusr5WC1KDXy1OUi8IaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Zt6N4O)
+
+<div align="center">
+  <img src="images/entrevista2landing.png" alt="Evidencia de la entrevista de Valeria Morales sobre la Landing Page" width="85%">
+  <p><em>Figura 5.3.2.5. Evidencia de la validación de la Landing Page con Valeria Morales.</em></p>
+</div>
+
+**Registro de entrevista**
+
+Durante la entrevista de validación, la participante señaló que desde la pantalla inicial queda claro qué problema logístico resuelve el servicio. También indicó que en la sección de planes se visualizan las funciones IoT correspondientes a cada nivel, sus restricciones y las diferencias frente a los planes superiores. Asimismo, comentó que los testimonios y la presentación del equipo transmiten confianza, que los llamados a la acción resultan evidentes y que la vista móvil mantiene la información organizada. Finalmente, señaló que no identificó información técnica o comercial adicional que necesitara para comprender la propuesta.
+
+**Entrevista de validación de Web Application**
+
+- **Inicio de la entrevista:** 00:19:43.
+- **Duración:** 00:03:00.
+- **URL del video en OneDrive:** [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQAef8dvKGNkRaZZLUuj0qRdAZfKusr5WC1KDXy1OUi8IaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Zt6N4O)
+
+<div align="center">
+  <img src="images/entrevista2web.png" alt="Evidencia de la entrevista de Valeria Morales sobre la Web Application" width="85%">
+  <p><em>Figura 5.3.2.6. Evidencia de la validación de la Web Application con Valeria Morales.</em></p>
+</div>
+
+**Registro de entrevista**
+
+Durante la sesión, la participante indicó que la plataforma permite visualizar con claridad el estado de los almacenes y sus zonas. También consideró comprensibles el registro de almacenes, zonas y la vinculación de sensores IoT, incluida la distinción entre estados conectados y desconectados. Señaló que las alertas ayudan a identificar el motivo del evento y que la información de inventario y movimientos permite realizar tareas habituales, como registrar entradas de stock y salidas. En términos generales, consideró que el panel de control resulta intuitivo y útil.
 
 ---
 
-# Conclusiones
+### 5.3.3 Evaluaciones según heurísticas
 
+La evaluación se organizó a partir de las observaciones realizadas durante las sesiones de validación de la Landing Page y la Web Application. Se consideraron principios de usabilidad, arquitectura de información y diseño inclusivo, siguiendo la estructura del Anexo E: identificación de tareas, escala de severidad, tabla resumen, descripción de problemas y recomendaciones.
+
+**Datos generales de la evaluación**
+
+- **Carrera:** Ingeniería de Software.
+- **Curso:** Desarrollo de Aplicaciones Open Source.
+- **NRC:** 7800.
+- **Profesor:** Iván Robles Fernández.
+- **Auditor:** Equipo SafeZone – NodeSecure.
+- **Clientes participantes considerados:** Carlos Medina, Jorge Paredes y Valeria Morales.
+
+#### 5.3.3.1 Evaluación de la Landing Page
+
+**SITE O APP A EVALUAR:** Landing Page de NodeSecure.
+
+**TAREAS A EVALUAR:**
+
+1. Identificar la propuesta de valor de NodeSecure desde la pantalla inicial.
+2. Encontrar la explicación sobre la integración de sensores IoT.
+3. Revisar y comparar los planes disponibles.
+4. Identificar las opciones para iniciar el registro o solicitar información.
+5. Revisar la información del equipo y los testimonios.
+6. Consultar la página desde un dispositivo móvil y valorar la legibilidad del contenido.
+
+**TAREAS NO INCLUIDAS EN ESTA EVALUACIÓN:**
+
+1. Completar el registro de una empresa y activar una suscripción real.
+2. Realizar pagos o contratar un plan.
+3. Instalar sensores físicos o comprobar su funcionamiento en un almacén real.
+4. Evaluar procesos comerciales posteriores a la solicitud de contacto.
+
+**ESCALA DE SEVERIDAD**
+
+| Nivel | Descripción |
+|---:|---|
+| 1 | Problema superficial, fácil de superar y de poca frecuencia. No requiere corrección inmediata. |
+| 2 | Problema menor que puede generar dudas o esfuerzo adicional. Se recomienda asignarle prioridad baja para el siguiente lanzamiento. |
+| 3 | Problema mayor que ocurre con frecuencia o dificulta completar una tarea. Requiere prioridad alta. |
+| 4 | Problema muy grave que impide continuar utilizando la herramienta. Debe corregirse antes del lanzamiento. |
+
+**TABLA RESUMEN**
+
+| # | Problema | Escala de severidad | Heurística/Principio violado(a) |
+|---:|---|:---:|---|
+| 1 | La sección de planes no precisa de forma cuantificable los límites de sensores o dispositivos incluidos en cada alternativa. | 2 | Information Architecture: Is it findable? / Is it usable? |
+| 2 | La información sobre instalación, hardware adicional, soporte y ejemplos de implementación no se encuentra desarrollada con el detalle solicitado por los participantes. | 2 | Usability: Help and documentation / Information Architecture: Is it findable? |
+| 3 | El llamado a la acción se identifica, pero los pasos posteriores al inicio del registro podrían explicarse con mayor claridad. | 2 | Usability: Help and documentation / Information Architecture: Is it usable? |
+
+**DESCRIPCIÓN DE PROBLEMAS**
+
+**PROBLEMA #1: Los planes no muestran límites cuantificables de sensores o dispositivos**
+
+- **Severidad:** 2.
+- **Heurística violada:** Information Architecture – Is it findable? / Is it usable?
+- **Problema:** Los participantes pudieron diferenciar los planes Básico, Premium y Corporativo, pero solicitaron conocer con mayor precisión cuántos almacenes o dispositivos pueden administrar con cada alternativa. La descripción actual comunica beneficios generales, aunque no facilita una comparación cuantitativa para decidir qué plan se ajusta a un negocio pequeño.
+
+<div align="center">
+  <img src="images/validation/landing-planes-carlos.jpg" alt="Comparación de planes de NodeSecure" width="85%">
+  <p><em>Figura 5.3.3.1. Sección de planes revisada durante la validación.</em></p>
+</div>
+
+- **Recomendación:** Incorporar una tabla comparativa que detalle los límites de almacenes, zonas y sensores por plan, además de indicar si se requiere adquirir hardware adicional.
+
+**PROBLEMA #2: Falta información práctica sobre implementación y soporte**
+
+- **Severidad:** 2.
+- **Heurística violada:** Usability – Help and documentation / Information Architecture – Is it findable?
+- **Problema:** Los participantes solicitaron información complementaria sobre los requisitos de instalación de sensores, costos adicionales de hardware, soporte técnico y ejemplos de implementación en negocios. Aunque la Landing Page presenta la propuesta y testimonios, estas referencias no responden por completo las dudas prácticas que pueden surgir antes de contratar el servicio.
+
+<div align="center">
+  <img src="images/validation/landing-testimonios-jorge.jpg" alt="Sección de testimonios de NodeSecure" width="85%">
+  <p><em>Figura 5.3.3.2. Sección de testimonios revisada durante la validación.</em></p>
+</div>
+
+- **Recomendación:** Añadir una sección de preguntas frecuentes sobre instalación, requisitos técnicos, soporte y costos de hardware. También se recomienda incluir casos de uso o ejemplos de implementación claramente identificados.
+
+**PROBLEMA #3: Los pasos posteriores al llamado a la acción pueden explicarse mejor**
+
+- **Severidad:** 2.
+- **Heurística violada:** Usability – Help and documentation / Information Architecture – Is it usable?
+- **Problema:** Los participantes identificaron las opciones para registrarse o revisar los planes. Sin embargo, uno de ellos señaló que le gustaría saber qué ocurrirá después de seleccionar el botón para comenzar y si deberá registrar primero su empresa o contactar con el equipo.
+
+<div align="center">
+  <img src="images/validation/landing-carlos-medina.jpg" alt="Pantalla inicial y llamados a la acción de NodeSecure" width="85%">
+  <p><em>Figura 5.3.3.3. Llamados a la acción disponibles en la pantalla inicial.</em></p>
+</div>
+
+- **Recomendación:** Incluir una breve descripción del proceso que sigue al registro y diferenciar el flujo de creación de cuenta de la opción para contactar al equipo comercial.
+
+**Evaluación de diseño inclusivo:** Los participantes indicaron que la página puede consultarse desde dispositivos móviles y que el contenido mantiene una lectura comprensible. Uno de ellos recomendó aumentar la separación entre algunos bloques de texto. Esta observación se considera una oportunidad de mejora visual de baja prioridad. La sesión no incluyó pruebas específicas con lectores de pantalla, navegación exclusiva por teclado ni herramientas automatizadas de accesibilidad; por ello, esos aspectos quedan fuera del alcance de esta evaluación.
+
+#### 5.3.3.2 Evaluación de la Web Application
+
+**SITE O APP A EVALUAR:** Web Application de NodeSecure.
+
+**TAREAS A EVALUAR:**
+
+1. Consultar el estado de los almacenes y sus zonas.
+2. Localizar el proceso de registro de un almacén o una zona.
+3. Revisar el formulario para registrar y vincular un sensor IoT.
+4. Identificar los estados de conexión de los dispositivos.
+5. Consultar las alertas y reconocer el evento, la ubicación y las acciones disponibles.
+6. Consultar productos y movimientos de inventario.
+
+**TAREAS NO INCLUIDAS EN ESTA EVALUACIÓN:**
+
+1. Instalar físicamente un dispositivo IoT o modificar su conexión eléctrica.
+2. Comprobar la transmisión de eventos desde un sensor físico durante la entrevista.
+3. Ejecutar movimientos reales de inventario en un negocio operativo.
+4. Realizar conciliaciones o cambios que afecten información real de una empresa.
+
+**ESCALA DE SEVERIDAD**
+
+| Nivel | Descripción |
+|---:|---|
+| 1 | Problema superficial, fácil de superar y de poca frecuencia. No requiere corrección inmediata. |
+| 2 | Problema menor que puede generar dudas o esfuerzo adicional. Se recomienda asignarle prioridad baja para el siguiente lanzamiento. |
+| 3 | Problema mayor que ocurre con frecuencia o dificulta completar una tarea. Requiere prioridad alta. |
+| 4 | Problema muy grave que impide continuar utilizando la herramienta. Debe corregirse antes del lanzamiento. |
+
+**TABLA RESUMEN**
+
+| # | Problema | Escala de severidad | Heurística/Principio violado(a) |
+|---:|---|:---:|---|
+| 1 | El formulario de vinculación de sensores solicita datos técnicos sin ofrecer suficiente orientación para obtenerlos o completarlos. | 2 | Usability: Recognition rather than recall / Help and documentation |
+| 2 | La información de las alertas puede complementarse con una explicación más directa sobre la acción recomendada para cada evento. | 2 | Usability: Match between system and the real world / Help and documentation |
+| 3 | La confirmación posterior al registro de un recurso podría destacarse con mayor claridad. | 2 | Usability: Visibility of system status |
+
+**DESCRIPCIÓN DE PROBLEMAS**
+
+**PROBLEMA #1: El formulario de vinculación de sensores requiere mayor orientación**
+
+- **Severidad:** 2.
+- **Heurística violada:** Usability – Recognition rather than recall / Help and documentation.
+- **Problema:** Los participantes comprendieron que el sensor debe asociarse con un almacén y una zona, pero señalaron que algunos datos solicitados son técnicos y no necesariamente conocidos por todos los administradores. La dirección MAC, el tipo de sensor y la selección de ubicación podrían generar dudas si el usuario no cuenta con una guía previa.
+
+<div align="center">
+  <img src="images/validation/webapp-vincular-sensor-jorge.jpg" alt="Formulario para vincular un dispositivo IoT" width="85%">
+  <p><em>Figura 5.3.3.4. Formulario de vinculación de dispositivos IoT.</em></p>
+</div>
+
+- **Recomendación:** Añadir textos de ayuda junto a los campos técnicos, explicar dónde encontrar la dirección MAC y mostrar ejemplos de los valores esperados. También se recomienda mantener una descripción breve de la relación entre dispositivo, almacén y zona.
+
+**PROBLEMA #2: Las alertas pueden orientar mejor la siguiente acción**
+
+- **Severidad:** 2.
+- **Heurística violada:** Usability – Match between system and the real world / Help and documentation.
+- **Problema:** Los participantes lograron identificar el tipo de evento y consultar su información. Sin embargo, solicitaron que el sistema explique de manera más directa qué debería hacer el administrador después de revisar una alerta. Las opciones disponibles, como conciliar una alerta o marcarla como falsa alarma, pueden acompañarse de una explicación breve para facilitar la decisión.
+
+<div align="center">
+  <img src="images/validation/webapp-alertas-carlos.jpg" alt="Registro de alertas de seguridad de NodeSecure" width="85%">
+  <p><em>Figura 5.3.3.5. Registro de alertas y acciones disponibles.</em></p>
+</div>
+
+- **Recomendación:** Incorporar una descripción breve para cada acción disponible y destacar la zona y el almacén involucrados. Así, el usuario podrá comprender mejor las consecuencias de cada alternativa antes de seleccionarla.
+
+**PROBLEMA #3: La confirmación posterior al registro puede ser más visible**
+
+- **Severidad:** 2.
+- **Heurística violada:** Usability – Visibility of system status.
+- **Problema:** Durante la revisión del flujo de registro de infraestructura, un participante indicó que sería útil recibir una confirmación más visible cuando el registro se complete correctamente. La retroalimentación inmediata permite diferenciar una operación finalizada de una acción que aún está en proceso.
+
+<div align="center">
+  <img src="images/validation/webapp-almacen-carlos.jpg" alt="Vista de almacenes de NodeSecure" width="85%">
+  <p><em>Figura 5.3.3.6. Vista de consulta de almacenes.</em></p>
+</div>
+
+- **Recomendación:** Mostrar una notificación de éxito después de crear o actualizar un almacén, zona o dispositivo, y mantener un mensaje de error claro cuando la operación no pueda completarse.
+
+**Evaluación de diseño inclusivo y arquitectura de información:** Los participantes pudieron localizar las secciones principales de almacenes, inventario, dispositivos IoT y alertas. También identificaron los estados de conexión de los sensores mediante sus indicadores visuales. Como mejora, se recomienda mantener textos directos, nombres consistentes y ayudas junto a los campos técnicos. La sesión fue una evaluación cualitativa; no incluyó pruebas formales de contraste, lectores de pantalla ni navegación por teclado.
+
+**Conclusión de las evaluaciones heurísticas**
+
+Las sesiones permitieron identificar que la propuesta de valor de NodeSecure y las funciones principales de consulta son comprensibles para los participantes. En la Landing Page, las oportunidades de mejora se concentran en detallar los límites de los planes, ampliar la información de implementación y explicar los pasos posteriores al registro. En la Web Application, los principales puntos de atención son la orientación para registrar sensores, la explicación de las acciones disponibles en las alertas y la confirmación de las operaciones. Los problemas identificados se clasificaron principalmente con severidad 2, por lo que se recomienda atenderlos como mejoras de prioridad baja antes de ampliar las pruebas con más usuarios.
+
+---
+
+
+## 5.4. Video About-the-Product
+
+Como parte de la presentación de NodeSecure, se elaboró un video que complementa la documentación del producto y permite conocer de manera audiovisual la propuesta de valor de SafeZone. Este material corresponde al Sprint 4 y se encuentra publicado en Microsoft Stream, mediante SharePoint.
+
+**Video:** [Ver video About-the-Product – SafeZone](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQBFKlpSBiUpQLHumCv45lDbAbriPCpm2CTgViKe5b0LT_s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=ipOkn6)
+
+**Duración:** 06:46 minutos.
+
+**Fecha de publicación:** 30 de noviembre de 2026.
+
+# Conclusiones
 1. **Problemática y propuesta de valor.** El análisis de los segmentos objetivo permitió identificar dificultades relacionadas con las mermas no explicadas, la revisión manual de evidencias y la falta de correspondencia entre los registros de inventario y los eventos físicos del almacén. NodeSecure plantea atender esta problemática mediante la integración de la gestión de inventario con información procedente de sensores IoT.
 
 2. **Investigación y requisitos.** Las entrevistas exploratorias y los artefactos de Needfinding permitieron organizar necesidades diferenciadas para administradores y personal operativo. Estas necesidades se tradujeron en historias de usuario relacionadas con la supervisión de almacenes, el registro de movimientos, la conexión de sensores y la trazabilidad. Las métricas de impacto planteadas en Lean UX deben tratarse como hipótesis hasta ser validadas con resultados medidos.
