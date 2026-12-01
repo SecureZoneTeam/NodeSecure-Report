@@ -201,6 +201,7 @@
       - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
       - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
       - [5.3.3. Evaluaciones según heurísticas](#533-evaluaciones-según-heurísticas)
+  - [5.4. Video About-the-Product](#54-video-about-the-product)
   - [Conclusiones](#conclusiones)
   - [Bibliografía](#bibliografía)
   - [Anexos](#anexos)
@@ -3240,10 +3241,79 @@ El objetivo principal del Sprint 1 es implementar y desplegar la primera versió
 
   La siguiente evidencia demuestra el comportamiento responsive de la Landing Page en dispositivos con diferentes tamaños de pantalla.
 
+  **Vista desde un celular**:
 
   <div align="center">
-    <img src="images/cap 5/7.png" alt="repositorio">
+    <img src="images/Landing1.jpg" alt="repositorio">
+    <img src="images/Landing2.jpg" alt="repositorio">
+    <img src="images/Landing3.jpg" alt="repositorio">
+    <img src="images/Landing4.jpg" alt="repositorio">
+    <img src="images/Landing5.jpg" alt="repositorio">
+    <img src="images/Landing6.jpg" alt="repositorio">
+    <img src="images/Landing7.jpg" alt="repositorio">
+    <img src="images/Landing8.jpg" alt="repositorio">
+    <img src="images/Landing9.jpg" alt="repositorio">
+    <img src="images/Landing10.jpg" alt="repositorio">
+    <img src="images/Landing11.jpg" alt="repositorio">
+    <img src="images/Landing12.jpg" alt="repositorio">
+    <img src="images/Landing13.jpg" alt="repositorio">
+    <img src="images/Landing14.jpg" alt="repositorio">
+    <img src="images/Landing15.jpg" alt="repositorio">
   </div>
+
+  <br>
+  <br>
+
+
+   **Vista desde una tablet**:
+
+   <div align="center">
+    <img src="images/Landing1tablet.jpg" alt="repositorio">
+    <img src="images/Landing2tablet.jpg" alt="repositorio">
+    <img src="images/Landing3tablet.jpg" alt="repositorio">
+    <img src="images/Landing4tablet.jpg" alt="repositorio">
+    <img src="images/Landing5tablet.jpg" alt="repositorio">
+    <img src="images/Landing6tablet.jpg" alt="repositorio">
+    <img src="images/Landing7tablet.jpg" alt="repositorio">
+    <img src="images/Landing8tablet.jpg" alt="repositorio">
+    <img src="images/Landing9tablet.jpg" alt="repositorio">
+    <img src="images/Landing10tablet.jpg" alt="repositorio">
+  </div>
+
+  <br>
+
+  <br>
+
+
+
+  #### Navegación hacia el servicio
+
+  En esta sección se muestra y evidencia la navegación desde la Landing Page hacia el servicio (nuestra Web Application).
+
+  <div align="center">
+  <img src="images/navegacion1.jpg" alt="Evidencia Liz av2">
+  <p><em>La flecha roja fue editada a la captura con fines de guía solo para esta sección. En el producto real no se incluye la flecha.</em></p>
+  </div>
+
+  <br>
+
+  Luego de llenar tus datos, te puedes registrar.
+
+  <div align="center">
+  <img src="images/navegacion2.jpg" alt="Evidencia Liz av2">
+  <p><em>La flecha roja fue editada a la captura con fines de guía solo para esta sección. En el producto real no se incluye la flecha.</em></p>
+  </div>
+
+  <br>
+
+
+  <div align="center">
+  <img src="images/navegacion3.png" alt="Evidencia Liz av2">
+  <p><em></em></p>
+  </div>
+
+
+
 
 
   ### 5.2.1.6. Services Documentation Evidence for Sprint Review
@@ -3717,35 +3787,65 @@ Aquí se le permirte al usuario visualizar los trabajadores y sus usuarios regis
 
 <h3>Collaboration Practices</h3>
 
+
 <table>
-  <tr>
-    <th>Aspect</th>
-    <th>Collaboration Practice</th>
-  </tr>
-  <tr>
-    <td>Task Distribution</td>
-    <td>Las actividades del Sprint fueron distribuidas entre los integrantes según los módulos de la aplicación web y la configuración de la Fake API.</td>
-  </tr>
-  <tr>
-    <td>Version Control</td>
-    <td>Se utilizó Git y GitHub para gestionar el control de versiones del código fuente del frontend y los esquemas de datos locales.</td>
-  </tr>
-  <tr>
-    <td>Branching</td>
-    <td>Se utilizaron ramas de tipo feature para desarrollar los componentes de la interfaz y la lógica de consumo HTTP de manera aislada antes de su integración.</td>
-  </tr> 
-  <tr>
-    <td>Commits</td>
-    <td>Se registraron los cambios utilizando Conventional Commits para mantener la trazabilidad de las tareas desarrolladas.</td>
-  </tr>
-  <tr>
-    <td>Integration</td>
-    <td>Los componentes desarrollados fueron integrados al flujo principal mediante revisiones de código y el flujo de trabajo establecido para el repositorio.</td>
-  </tr>
-  <tr>
-    <td>Deployment</td>
-    <td>El equipo coordinó la configuración, ejecución local y validación conjunta del servidor de datos (json-server) y la aplicación web.</td>
-  </tr>
+
+<tr>
+
+<th>Aspect</th>
+
+<th>Collaboration Practice</th>
+
+</tr>
+
+<tr>
+
+<td>Task Distribution</td>
+
+<td>Las actividades del Sprint fueron distribuidas entre los integrantes según los módulos de la aplicación web y la configuración de la Fake API.</td>
+
+</tr>
+
+<tr>
+
+<td>Version Control</td>
+
+<td>Se utilizó Git y GitHub para gestionar el control de versiones del código fuente del frontend y los esquemas de datos locales.</td>
+
+</tr>
+
+<tr>
+
+<td>Branching</td>
+
+<td>Se utilizaron ramas de tipo feature para desarrollar los componentes de la interfaz y la lógica de consumo HTTP de manera aislada antes de su integración.</td>
+
+</tr>
+
+<tr>
+
+<td>Commits</td>
+
+<td>Se registraron los cambios utilizando Conventional Commits para mantener la trazabilidad de las tareas desarrolladas.</td>
+
+</tr>
+
+<tr>
+
+<td>Integration</td>
+
+<td>Los componentes desarrollados fueron integrados al flujo principal mediante revisiones de código y el flujo de trabajo establecido para el repositorio.</td>
+
+</tr>
+
+<tr>
+
+<td>Deployment</td>
+
+<td>El equipo coordinó la configuración, ejecución local y validación conjunta del servidor de datos (json-server) y la aplicación web.</td>
+
+</tr>
+
 </table>
 
 <div style="page-break-after: always;"></div>
@@ -3925,7 +4025,7 @@ https://trello.com/b/7N3bqmPS/nodesecure-sprint-3
 | Sprint 3 | US19 | Vincular Sensor IoT a Zona | T11 | Servicio de vinculación de sensores | Implementar los endpoints /api/v1/sensor-nodes para vincular un sensor ESP32 a una zona mediante su dirección MAC única. | 3 | Sandoval Aiquipa, Kelber Yamir | Done |
 | Sprint 3 | US02 | Monitorear estado de conexión IoT | T12 | Estado de conexión de sensores | Registrar el último ping de cada sensor y exponer su estado Online u Offline. | 2 | Sandoval Aiquipa, Kelber Yamir | Done |
 | Sprint 3 | TS09 | Recepción de payloads IoT (API) | T13 | Endpoint de recepción de eventos IoT | Implementar el endpoint POST /api/v1/physical-events que recibe y almacena los eventos enviados por el ESP32. | 3 | Sandoval Aiquipa, Kelber Yamir | Done |
-| Sprint 3 | TS09 | Recepción de payloads IoT (API) | T14 | Consulta de eventos físicos | Implementar GET /api/v1/physical-events para que la Web Application liste los eventos registrados. | 2 | Sandoval Aiquipa, Kelber Yamir | In Progress |
+| Sprint 3 | TS09 | Recepción de payloads IoT (API) | T14 | Consulta de eventos físicos | Implementar GET /api/v1/physical-events para que la Web Application liste los eventos registrados. | 2 | Sandoval Aiquipa, Kelber Yamir | Done |
 | Sprint 3 | US04 | Registrar nueva infraestructura | T15 | Pruebas unitarias de almacenes y sensores | Desarrollar pruebas unitarias de Warehouse, OperatingShift, SensorNode, MacAddress y PhysicalEvent. | 2 | Sandoval Aiquipa, Kelber Yamir | Done |
 | Sprint 3 | US20 | Crear catálogo de productos | T16 | Servicio de catálogo de productos | Implementar los endpoints /api/v1/products para registrar, consultar y actualizar productos con SKU único. | 3 | Ravello Cárdenas, Luciana Angielina | Done |
 | Sprint 3 | US21 | Registro ágil de entradas de stock | T17 | Servicio de registro de entradas | Registrar ingresos de mercadería en /api/v1/stock-movements calculando el stock resultante en el servidor. | 2 | Ravello Cárdenas, Luciana Angielina | Done |
@@ -3934,16 +4034,16 @@ https://trello.com/b/7N3bqmPS/nodesecure-sprint-3
 | Sprint 3 | US24 | Dashboard de estado de inventario | T20 | Consulta de inventario y movimientos | Implementar la consulta de productos y del historial de movimientos de stock para el dashboard. | 2 | Ravello Cárdenas, Luciana Angielina | Done |
 | Sprint 3 | US03 | Auditoría de discrepancias en tiempo real | T21 | Servicio de alertas de seguridad | Implementar los endpoints /api/v1/security-alerts para registrar y consultar alertas de seguridad. | 3 | Ravello Cárdenas, Luciana Angielina | Done |
 | Sprint 3 | US07 | Justificar / Descartar falsas alarmas | T22 | Gestión de falsas alarmas | Implementar las operaciones para marcar una alerta como falsa alarma o conciliarla con su justificación. | 2 | Ravello Cárdenas, Luciana Angielina | Done |
-| Sprint 3 | US07 | Justificar / Descartar falsas alarmas | T23 | Actualización de alertas desde la Web App | Implementar PUT /api/v1/security-alerts/{id} para que la Web Application actualice el estado y la justificación de una alerta. | 2 | Ravello Cárdenas, Luciana Angielina | In Progress |
+| Sprint 3 | US07 | Justificar / Descartar falsas alarmas | T23 | Actualización de alertas desde la Web App | Implementar PUT /api/v1/security-alerts/{id} para que la Web Application actualice el estado y la justificación de una alerta. | 2 | Ravello Cárdenas, Luciana Angielina | Done |
 | Sprint 3 | US20 | Crear catálogo de productos | T24 | Pruebas unitarias de inventario y alertas | Desarrollar pruebas unitarias de Product, Sku, StockMovement, SecurityAlert y sus servicios de comandos. | 2 | Ravello Cárdenas, Luciana Angielina | Done |
-| Sprint 3 | US16 | Suscripción y Facturación | T25 | Servicio de registro de empresas | Implementar los endpoints /api/v1/companies para registrar y consultar empresas con RUC único. | 3 | Anahua Ancachi, Liz Maribel | In Progress |
-| Sprint 3 | US15 | Comparativa de Planes SaaS | T26 | Servicio de catálogo de planes | Implementar GET /api/v1/subscription-plans con precios y límites de almacenes, sensores y usuarios. | 3 | Anahua Ancachi, Liz Maribel | In Progress |
-| Sprint 3 | US16 | Suscripción y Facturación | T27 | Servicio de suscripciones | Implementar los endpoints /api/v1/subscriptions para activar, cambiar de plan y cancelar una suscripción. | 3 | Anahua Ancachi, Liz Maribel | In Progress |
-| Sprint 3 | US16 | Suscripción y Facturación | T28 | Servicio de facturación | Implementar GET /api/v1/invoices y generar la factura al activar una suscripción. | 2 | Anahua Ancachi, Liz Maribel | In Progress |
-| Sprint 3 | US08 | Bitácora de trazabilidad inalterable | T29 | Registro automático de trazabilidad | Registrar en la bitácora los eventos de dominio de usuarios, sensores, inventario y alertas, sin permitir su modificación. | 3 | Anahua Ancachi, Liz Maribel | In Progress |
-| Sprint 3 | US10 | Filtros avanzados de auditoría | T30 | Consulta y filtros de trazabilidad | Implementar GET /api/v1/traceability-records con filtros por almacén, tipo de evento y rango de fechas. | 3 | Anahua Ancachi, Liz Maribel | In Progress |
-| Sprint 3 | US11 | Exportar reporte de incidentes | T31 | Servicio de reporte de incidentes | Generar el reporte de incidentes a partir de la bitácora de trazabilidad. | 2 | Anahua Ancachi, Liz Maribel | In Progress |
-| Sprint 3 | US16 | Suscripción y Facturación | T32 | Pruebas unitarias de empresas, suscripciones y trazabilidad | Desarrollar pruebas unitarias de Company, TaxId, Subscription, Money, PlanLimits y TraceabilityRecord. | 1 | Anahua Ancachi, Liz Maribel | To Do |
+| Sprint 3 | US16 | Suscripción y Facturación | T25 | Servicio de registro de empresas | Implementar los endpoints /api/v1/companies para registrar y consultar empresas con RUC único. | 3 | Anahua Ancachi, Liz Maribel | Done |
+| Sprint 3 | US15 | Comparativa de Planes SaaS | T26 | Servicio de catálogo de planes | Implementar GET /api/v1/subscription-plans con precios y límites de almacenes, sensores y usuarios. | 3 | Anahua Ancachi, Liz Maribel | Done |
+| Sprint 3 | US16 | Suscripción y Facturación | T27 | Servicio de suscripciones | Implementar los endpoints /api/v1/subscriptions para activar, cambiar de plan y cancelar una suscripción. | 3 | Anahua Ancachi, Liz Maribel | Done |
+| Sprint 3 | US16 | Suscripción y Facturación | T28 | Servicio de facturación | Implementar GET /api/v1/invoices y generar la factura al activar una suscripción. | 2 | Anahua Ancachi, Liz Maribel | Done |
+| Sprint 3 | US08 | Bitácora de trazabilidad inalterable | T29 | Registro automático de trazabilidad | Registrar en la bitácora los eventos de dominio de usuarios, sensores, inventario y alertas, sin permitir su modificación. | 3 | Anahua Ancachi, Liz Maribel | Done |
+| Sprint 3 | US10 | Filtros avanzados de auditoría | T30 | Consulta y filtros de trazabilidad | Implementar GET /api/v1/traceability-records con filtros por almacén, tipo de evento y rango de fechas. | 3 | Anahua Ancachi, Liz Maribel | Done |
+| Sprint 3 | US11 | Exportar reporte de incidentes | T31 | Servicio de reporte de incidentes | Generar el reporte de incidentes a partir de la bitácora de trazabilidad. | 2 | Anahua Ancachi, Liz Maribel | Done |
+| Sprint 3 | US16 | Suscripción y Facturación | T32 | Pruebas unitarias de empresas, suscripciones y trazabilidad | Desarrollar pruebas unitarias de Company, TaxId, Subscription, Money, PlanLimits y TraceabilityRecord. | 1 | Anahua Ancachi, Liz Maribel | Done |
 
 **Resumen del estado del backlog:** de acuerdo con la tabla registrada, se planificaron 32 tareas y 80 horas: 22 tareas (56 horas) figuran como Done, 9 tareas (23 horas) como In Progress y 1 tarea (1 hora) como To Do. Estos estados deben actualizarse desde el Board si hubo cambios posteriores a la captura.
 
@@ -4077,6 +4177,8 @@ Prueba de ejecución y respuesta exitosa (`HTTP 200 OK` / `201 Created`) de los 
   <img src="images/5.2.3.2.3.png" alt="Pruebas de Endpoints REST">
 </div>
 
+
+
 **Figura 18.** Cuarta parte de las pruebas y respuestas de los servicios expuestos en el backend.
 
 <div align="center">
@@ -4093,15 +4195,275 @@ Prueba de ejecución y respuesta exitosa (`HTTP 200 OK` / `201 Created`) de los 
 
 <br>
 
+<br>
+
+<br>
+
+
+**EVIDENCIAS DE LOS ENDPOINT CLAVES INCLUYENDO MENSAJES DE ERROR Y RESPUESTAS**
+
+<br>
+
+**Endpoint de la categoría: Products**
+
+La imagen a continuación muestra la interfaz de swagger desplegada para el módulo de Products (Post). Se evidencia el cuerpo de solicitud (Request body) en formato JSON con los datos de prueba (companyId: 1, name: "Router TP Link Kawaii Edition", sku: "NET-ROUTER-AX2500", category: "NETWORKING", unit: "UNIT"), listo para ejecutarse.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-1-post-product.png" alt="Pruebas de Endpoints REST">
+</div>
+<br>
+
+
+<br>
+Se evidencia la respuesta satisfactoria del servidor con código de estado 201, retornando el objeto JSON creado con su identificador asignado (id: 8), stock inicial en 0 (currentStock: 0), marcas de tiempo (createdAt, updatedAt) y el usuario creador (createdBy: "admin01"), confirmando la persistencia correcta del producto.
+
+
+<div align="center">
+  <img src="images/evidencia-endpoint-2-post-product.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Validación de solicitud / 400 Bad Request: Prueba de validación sobre el endpoint POST /api/v1/products en la que el servidor responde con estado 400 Bad Request, evidenciando el rechazo ante datos o parámetros inválidos/no conformes con la solicitud.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-3-post-product-badrequest.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Prueba de control de acceso sobre el mismo endpoint al ejecutarse sin token de autorización en la cabecera; el servidor responde correctamente con el estado 401 Unauthorized ("Trusted header is required"), demostrando que la ruta está protegida y exige autenticación válida antes de registrar datos.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-4-post-product-noautorizado.png" alt="Pruebas de Endpoints REST">
+</div>
+
+
+<br>
+
+<br>
+
+**Endpoint de la categoría: Warehouses**
+
+Creación exitosa (201 Created): Se envía una petición POST autenticada con un payload válido (name: "Logistic Products Central Warehouse", street: "Av. Primavera 1879", district: "Surco", city: "Lima", country: "PE"). El servidor responde con código 201 y devuelve el objeto creado con id: 4, companyId: 1, status: "ACTIVE" y zoneCount: 0.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-1-post-warehouse.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Validación de datos inválidos (400 Bad Request): Se ejecuta POST /api/v1/warehouses enviando campos vacíos (name: "", street: "") junto con district: "Miraflores", city: "Lima" y country: "PE". El backend rechaza la solicitud con código 400, evidenciando la validación de campos requeridos.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-post-warehouse-badrequest.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Sin autenticación (401 Unauthorized): Se realiza la petición POST /api/v1/warehouses con datos válidos pero sin token de autorización en la cabecera. El servidor responde con estado 401 ("A valid session is required."), confirmando la protección del endpoint.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-post-warehouse-noautorizado.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+
+Consulta exitosa (200 OK): Se consulta GET /api/v1/warehouses/{id} con id = 4 y autorización válida. El servidor responde con estado 200 y retorna el JSON del almacén registrado (name: "Almacen central", street: "Av. Primavera 1879", district: "Surco", city: "Lima", country: "PE", status: "ACTIVE", zoneCount: 0).
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-warehouses.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Recurso inexistente (404 Not Found): Se ejecuta GET /api/v1/warehouses/{id} con id = 1 y token válido. El servicio devuelve estado 404 con el detalle "No se encontró warehouse con id 1.", verificando el manejo adecuado de IDs inexistentes.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-warehouses-notfound.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Sin autenticación (401 Unauthorized): Se solicita GET /api/v1/warehouses/{id} con id = 4 sin incluir token de sesión. El backend responde con estado 401 ("A valid session is required."), comprobando que la lectura también requiere sesión válida.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-warehouses-noautorizado.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+**Endpoint de la categoría: Stock Movement**
+
+Registro exitoso (201 Created): Se envía una petición POST autenticada con un payload válido (productId: 8, warehouseId: 4, type: "ENTRY", quantity: 20, performedBy: "string", justification: "supplier delivery"). El servidor responde con código 201 y devuelve el movimiento registrado con id: 1, type: "ENTRY", quantity: 20 y justification: "supplier delivery", confirmando la persistencia correcta en el almacén.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-post-stockmovement-entry.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Regla de negocio / Validación (400 Bad Request): Se ejecuta POST /api/v1/stock-movements enviando los mismos parámetros (productId: 8, warehouseId: 4, type: "ENTRY", quantity: 20, justification: "supplier delivery"). El backend rechaza la solicitud con estado 400 indicando que el usuario autenticado no tiene el almacén asignado ("Acceso denegado: warehouse debe ser un almacén asignado al usuario"), evidenciando la validación de permisos por almacén.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-post-stockmovement-entry-badrequest.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Sin autenticación (401 Unauthorized): Se realiza la petición POST /api/v1/stock-movements con datos válidos pero sin token de sesión en la cabecera. El servidor responde con código 401 ("A valid session is required."), confirmando que el endpoint exige autenticación válida.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-post-stockmovement-entry-noautorizado.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+**Endpoint de la categoría: Security Alerts**
+
+Consulta exitosa con filtros (200 OK): Se ejecuta GET /api/v1/security-alerts autenticada con los parámetros status: "OPEN", severity: "CRITICAL" y warehouseId: 4. El servidor responde con estado 200 y retorna la alerta correspondiente (id: 1, warehouseId: 4, alertType: "UNAUTHORIZED_ACCESS", severity: "CRITICAL", status: "OPEN", "Unauthorized access detected outside scheduled operating hours.").
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-alerts.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Parámetro de estado inválido (400 Bad Request): Se consulta GET /api/v1/security-alerts con los parámetros status: "CLOSED", severity: "MINOR" y warehouseId: 1. El backend responde con estado 400 indicando que el valor de status no es válido ("Estado no válido. Valores permitidos: OPEN, RESOLVED, FALSE_ALARM."), comprobando la validación de filtros de consulta.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-alerts-badrequest.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Sin autenticación (401 Unauthorized): Se realiza la misma consulta GET /api/v1/security-alerts con los parámetros status: "CLOSED", severity: "MINOR" y warehouseId: 1 sin incluir token de sesión en la cabecera. El servidor responde con código 401 ("A valid session is required."), confirmando la protección del endpoint de alertas de seguridad.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-alerts-noautorizado.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+**Endpoint de la categoría: Tracability**
+
+Consulta exitosa (200 OK): Se ejecuta GET /api/v1/traceability/records autenticada con los filtros de consulta (eventType: "PRODUCT_CREATED", size: 20, direction: "desc"). El servidor responde con estado 200 y devuelve el objeto paginado (content, page, size, totalElements, totalPages, first, last) con los registros de trazabilidad correspondiente.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-tracability.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Almacén inexistente (404 Not Found): Se realiza la consulta GET /api/v1/traceability/records con sesión válida pasando warehouseId: 10 y direction: "desc". El servicio responde con estado 404 indicando que no se encontró el almacén solicitado ("No se encontró warehouse con id 10."), evidenciando el manejo de recursos inexistentes.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-tracability-notfound.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+Sin autenticación (401 Unauthorized): Se ejecuta GET /api/v1/traceability/records con warehouseId: 10 y direction: "desc" sin incluir token de sesión en la cabecera. El backend responde con estado 401 ("A valid session is required."), confirmando que el endpoint de trazabilidad exige autenticación válida.
+
+<div align="center">
+  <img src="images/evidencia-endpoint-get-tracability-noautorizado.png" alt="Pruebas de Endpoints REST">
+</div>
+
+<br>
+
+<br>
+
+
 #### Persistencia en Base de Datos Relacional (MySQL)
 Verificación visual del esquema relacional generado mediante JPA/Hibernate y consultado desde phpMyAdmin. La captura documenta la estructura y los registros visibles en el momento de la revisión.
 
 <div align="center">
-  <img src="images/5.2.3.3.jpeg" alt="Estructura de la base de datos consultada en phpMyAdmin">
+  <img src="images/5.2.3.3.jpeg" alt="Evidencia Liz av2">
+  <p><em>Figura 21. Tablas generadas y registros visualizados en phpMyAdmin</em></p>
 </div>
 
-**Figura 21.** Tablas generadas y registros visualizados en phpMyAdmin.
 ---
+
+### Evidencia de flujo de despliegue
+
+En esta sección se demuestra el funcionamiento de la aplicación web desplegada, así como la correcta persistencia de la información en la base de datos asociada.
+
+El flujo del proceso detallado a continuación corresponde al registro de almacenes dentro del sistema.
+
+El procedimiento inicia con el inicio de sesión del usuario en la plataforma, seguido de la visualización del panel principal (Dashboard). Posteriormente, se navega hacia la vista de “Warehouses” y se selecciona el botón “Register Warehouse”. A continuación, se efectúa el ingreso de los datos requeridos del almacén y se procede con la confirmación mediante el botón “Save”, finalizando de este modo el registro del almacén de manera completa.
+
+<div align="center">
+  <img src="images/flujo1.png" alt="Evidencia Liz av2">
+  <p><em>Figura 22. Dashboard Principal luego de iniciar sesión</em></p>
+</div>
+
+<div align="center">
+  <img src="images/flujo2.png" alt="Evidencia Liz av2">
+  <p><em>Figura 23. Formulario de registro de almacén</em></p>
+</div>
+
+<div align="center">
+  <img src="images/flujo3.png" alt="Evidencia Liz av2">
+  <p><em>Figura 24. Formulario de registro con datos ya llenos</em></p>
+</div>
+
+<div align="center">
+  <img src="images/flujo4.png" alt="Evidencia Liz av2">
+  <p><em>Figura 25. Vista de almacenes registrados. Se puede observar al nuevo almacén correctamente creado</em></p>
+</div>
+
+<div align="center">
+  <img src="images/flujo5.png" alt="Evidencia Liz av2">
+  <p><em>Figura 26. Evidencia de persistencia en la base de datos desplegada donde muestra el nuevo almacén "Almacén Secundario" ya registrado</em></p>
+</div>
+
+<br>
+
+<br>
+
+**Prueba de validación de errores: Campos obligatorios vacíos**<br>
+En el formulario de registro de almacenes, si el usuario omite la información de uno o más campos obligatorios, el sistema despliega mensajes de advertencia legibles en texto rojo especificando la necesidad de completar dichos datos.
+
+<div align="center">
+  <img src="images/flujo-error.png" alt="Evidencia Liz av2">
+  <p><em>Figura 26. Evidencia de mensajes de error por campos vacíos</em></p>
+</div>
+
+
+
 
 ### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
@@ -4406,39 +4768,987 @@ En conjunto, estas evidencias permiten observar la distribución de responsabili
 
 La colaboración desarrollada durante el Sprint 3 permitió establecer una primera versión estructurada de los servicios backend de NodeSecure, sentando las bases para su integración con la Frontend Web Application.
 
+<br>
+
+<br>
+
+---
+
+### 5.2.4. Sprint 4
+
+El Sprint 4 tuvo como objetivo consolidar la integración entre la Frontend Web Application y el Backend RESTful, completando los flujos administrativos y operativos del modelo de negocio SaaS de NodeSecure. Durante este sprint se implementaron y verificaron localmente los módulos de suscripciones, control de cuotas de uso (almacenes, sensores, usuarios) y la configuración de perfil del administrador, asegurando que la arquitectura responda adecuadamente a las restricciones del servicio.
+
+#### 5.2.4.1. Sprint Planning 4
+
+Durante la reunión de planificación del Sprint 4, el equipo de NodeSecure estableció como objetivo principal estabilizar la autenticación e integración Frontend-Backend, y completar los flujos comerciales y de configuración requeridos para operar el modelo SaaS.
+
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Calibri; font-size: 12pt;">
+  <thead>
+    <tr style="background-color: #f2f2f2;">
+      <th style="padding: 6px; text-align: left; width: 25%;">Campo</th>
+      <th style="padding: 6px; text-align: left;">Información</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 6px;"><strong>Sprint #</strong></td>
+      <td style="padding: 6px;">Sprint 4</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Sprint Planning Background</strong></td>
+      <td style="padding: 6px;">Continuidad del backend REST y su integración con la Web Application. Enfoque en autenticación/sesión, suscripciones SaaS, control de cuotas operativas y configuración del perfil administrador. Desarrollo del flujo core automatizado: Detección IoT → Alerta Automática → Reconciliación en Web App.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Date</strong></td>
+      <td style="padding: 6px;">16-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Time</strong></td>
+      <td style="padding: 6px;">18:00</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Location</strong></td>
+      <td style="padding: 6px;">Modalidad a distancia mediante Google Meet</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Prepared By</strong></td>
+      <td style="padding: 6px;">Fernando Sebastián Pérez Bellido</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Attendees</strong></td>
+      <td style="padding: 6px;">Pérez Bellido Fernando, Anahua Ancachi Liz, Sandoval Aiquipa Kelber, Ravello Cárdenas Luciana</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Sprint 3 Review Summary</strong></td>
+      <td style="padding: 6px;">Se logró la primera versión backend Java 21 / Spring Boot 3.5.7 con MySQL, JWT, Swagger/OpenAPI. Se implementaron los contextos IAM, Warehouses, Sensor Integration, Inventory y Alerts. Se requiere integrar estos servicios con la Web App.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Sprint 3 Retrospective Summary</strong></td>
+      <td style="padding: 6px;">Se detectó la necesidad de mejorar los contratos Frontend-Backend, diferenciar los errores HTTP (especialmente 401, 403 y 404) de los errores de red, y sostener pruebas automatizadas reproducibles antes del despliegue final.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Sprint 4 Goal</strong></td>
+      <td style="padding: 6px;">Estabilizar la autenticación e integración Frontend-Backend y completar flujos SaaS de suscripciones, cuotas restrictivas y configuración de usuario. Además, desarrollar el flujo de las alertas IoT y su reconciliación desde el Frontend.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Sprint 4 Velocity</strong></td>
+      <td style="padding: 6px;">55 Story Points.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Sum of Story Points</strong></td>
+      <td style="padding: 6px;">55 Story Points.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Esfuerzo / Capacidad</strong></td>
+      <td style="padding: 6px;">110 horas.</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+
+Para el Sprint 4 se estableció una distribución de responsabilidades enfocada en la integración y la finalización de los módulos comerciales.
+
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif; font-size: 10pt; text-align: center;">
+  <thead>
+    <tr style="background-color: #f2f2f2;">
+      <th style="padding: 6px; text-align: left;">Team Member</th>
+      <th style="padding: 6px; text-align: left;">GitHub Username</th>
+      <th style="padding: 6px;">Integration & Auth</th>
+      <th style="padding: 6px;">Subscriptions & Quotas</th>
+      <th style="padding: 6px;">Profile & Settings</th>
+      <th style="padding: 6px;">IoT & Event-Driven</th>
+      <th style="padding: 6px;">Alerts UI & Traceability</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 6px; text-align: left;">Fernando Sebastián Pérez</td>
+      <td style="padding: 6px; text-align: left;">Fern.bellido22</td>
+      <td style="padding: 6px;"><strong>L</strong></td>
+      <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;"><strong>L</strong></td>
+      <td style="padding: 6px;"><strong>L</strong></td>
+      <td style="padding: 6px;">C</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px; text-align: left;">Liz Maribel Anahua Ancachi</td>
+      <td style="padding: 6px; text-align: left;">lizzanahua-rgb</td>
+      <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;"><strong>L</strong></td>
+      <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;">C</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px; text-align: left;">Kelber Yamir Sandoval</td>
+      <td style="padding: 6px; text-align: left;">Kyesei</td>
+      <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;"><strong>L</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 6px; text-align: left;">Luciana Angielina Ravello</td>
+      <td style="padding: 6px; text-align: left;">Lucyrcar-ID</td>
+      <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;"><strong>L</strong></td>
+    </tr>
+  </tbody>
+</table>
+<p><em>(Leyenda: L = Aspect Leader, C = Collaborator)</em></p>
+
+
+
+#### 5.2.4.3. Sprint Backlog 4
+
+A continuación, se presenta el Sprint Backlog correspondiente al Sprint 4, con las historias y tareas derivadas enfocadas en suscripciones, perfil y control de cuotas.
+
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif; font-size: 9pt;">
+  <thead>
+    <tr style="background-color: #2b6cb0; color: white;">
+      <th style="padding: 5px;">US ID</th>
+      <th style="padding: 5px;">User Story Title</th>
+      <th style="padding: 5px;">Task ID</th>
+      <th style="padding: 5px;">Task Title</th>
+      <th style="padding: 5px;">Task Description</th>
+      <th style="padding: 5px; text-align: center;">Hrs</th>
+      <th style="padding: 5px;">Assigned To</th>
+      <th style="padding: 5px;">Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 5px;"><strong>US13</strong></td>
+      <td style="padding: 5px;">Autenticación</td>
+      <td style="padding: 5px;"><strong>T33</strong></td>
+      <td style="padding: 5px;">Manejo de errores Sesión</td>
+      <td style="padding: 5px;">Corregir URL de entorno e interceptor para diferenciar errores 401, 404 y red.</td>
+      <td style="padding: 5px; text-align: center;"><strong>10</strong></td>
+      <td style="padding: 5px;">Fernando Pérez</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr>
+      <td style="padding: 5px;"><strong>US16</strong></td>
+      <td style="padding: 5px;">Suscripción SaaS</td>
+      <td style="padding: 5px;"><strong>T34</strong></td>
+      <td style="padding: 5px;">Restricción de Cuotas</td>
+      <td style="padding: 5px;">Validar límites de almacenes y sensores en backend devolviendo HTTP 409.</td>
+      <td style="padding: 5px; text-align: center;"><strong>12</strong></td>
+      <td style="padding: 5px;">Liz Anahua</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr>
+      <td style="padding: 5px;"><strong>US15</strong></td>
+      <td style="padding: 5px;">Planes y Catálogo</td>
+      <td style="padding: 5px;"><strong>T35</strong></td>
+      <td style="padding: 5px;">Catálogo Front y Alertas</td>
+      <td style="padding: 5px;">Conectar el catálogo SaaS dinámico y añadir alertas visuales de límites.</td>
+      <td style="padding: 5px; text-align: center;"><strong>12</strong></td>
+      <td style="padding: 5px;">Liz Anahua</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr>
+      <td style="padding: 5px;"><strong>US16</strong></td>
+      <td style="padding: 5px;">Suscripción SaaS</td>
+      <td style="padding: 5px;"><strong>T36</strong></td>
+      <td style="padding: 5px;">Flujo de Checkout UI</td>
+      <td style="padding: 5px;">Implementar activación de plan con aviso de facturación externa (sin pasarela).</td>
+      <td style="padding: 5px; text-align: center;"><strong>10</strong></td>
+      <td style="padding: 5px;">Liz Anahua</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr>
+      <td style="padding: 5px;"><strong>US17</strong></td>
+      <td style="padding: 5px;">Gestión de Perfil</td>
+      <td style="padding: 5px;"><strong>T37</strong></td>
+      <td style="padding: 5px;">Settings de Usuario</td>
+      <td style="padding: 5px;">Crear endpoints de perfil y vista frontend para actualización de contraseña.</td>
+      <td style="padding: 5px; text-align: center;"><strong>10</strong></td>
+      <td style="padding: 5px;">Fernando Pérez</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr>
+      <td style="padding: 5px;"><strong>US24</strong></td>
+      <td style="padding: 5px;">UX e Interfaz</td>
+      <td style="padding: 5px;"><strong>T38</strong></td>
+      <td style="padding: 5px;">Internacionalización</td>
+      <td style="padding: 5px;">Diseñar estados de carga y adaptar los archivos <code>es.json/en.json</code> del panel.</td>
+      <td style="padding: 5px; text-align: center;"><strong>8</strong></td>
+      <td style="padding: 5px;">Kelber Sandoval</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr;">
+      <td style="padding: 5px;"><strong>US07</strong></td>
+      <td style="padding: 5px;">Auditoría Alertas</td>
+      <td style="padding: 5px;"><strong>T39</strong></td>
+      <td style="padding: 5px;">UI de Alertas Web App</td>
+      <td style="padding: 5px;">Desarrollar la pantalla <code>/alerts</code> conectada a los registros reales de trazabilidad.</td>
+      <td style="padding: 5px; text-align: center;"><strong>14</strong></td>
+      <td style="padding: 5px;">Kelber Sandoval</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr">
+      <td style="padding: 5px;"><strong>US03</strong></td>
+      <td style="padding: 5px;">Eventos IoT</td>
+      <td style="padding: 5px;"><strong>T40</strong></td>
+      <td style="padding: 5px;">Motor Event-Driven</td>
+      <td style="padding: 5px;">Configurar el <code>@EventListener</code> en Spring Boot para generar alertas automáticas.</td>
+      <td style="padding: 5px; text-align: center;"><strong>14</strong></td>
+      <td style="padding: 5px;">Fernando Pérez</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr">
+      <td style="padding: 5px;"><strong>US23</strong></td>
+      <td style="padding: 5px;">Conciliación</td>
+      <td style="padding: 5px;"><strong>T41</strong></td>
+      <td style="padding: 5px;">Integración Front-Back</td>
+      <td style="padding: 5px;">Adaptar el diálogo de reconciliación en Angular para cerrar la alerta en BD.</td>
+      <td style="padding: 5px; text-align: center;"><strong>15</strong></td>
+      <td style="padding: 5px;">Luciana Ravello</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr">
+      <td style="padding: 5px;"><strong>TS09</strong></td>
+      <td style="padding: 5px;">Phisical Iot Events</td>
+      <td style="padding: 5px;"><strong>T42</strong></td>
+      <td style="padding: 5px;">API Eventos Físicos</td>
+      <td style="padding: 5px;">Exponer el endpoint <code>GET /physical-events</code> para consumo desde el Dashboard.</td>
+      <td style="padding: 5px; text-align: center;"><strong>5</strong></td>
+      <td style="padding: 5px;">Luciana Ravello</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+Durante el Sprint 4, el desarrollo se centró en la aplicación de los flujos de integración y cuotas. Los siguientes commits evidencian el trabajo técnico integrado en la rama principal (`main`) de los repositorios.
+
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Calibri; font-size: 12pt;">
+  <thead>
+    <tr style="background-color: #f2f2f2;">
+      <th style="padding: 6px;">Repository</th>
+      <th style="padding: 6px;">Branch</th>
+      <th style="padding: 6px;">Commit ID</th>
+      <th style="padding: 6px;">Commit Message</th>
+      <th style="padding: 6px;">Commit Message Body</th>
+      <th style="padding: 6px;">Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 6px;">NodeSecure.Platform.BackEnd</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>cf1c993</code></td>
+      <td style="padding: 6px;">feat: enforce SaaS plan limits and add self-service profile</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">NodeSecure.Platform.BackEnd</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>c03950f</code></td>
+      <td style="padding: 6px;">feat: add limits on plans</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">NodeSecure.Platform.BackEnd</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>9a8452e</code></td>
+      <td style="padding: 6px;">feat: complete T25-T31 (companies, plans, subscriptions, invoices, traceability, reports)</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">SafeZone-website</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>c20ebbb</code></td>
+      <td style="padding: 6px;">fix: point development to the Spring Boot API and keep sessions on network errors</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">SafeZone-website</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>3507a59</code></td>
+      <td style="padding: 6px;">feat: dynamic plan catalog, plan-limit alerts and settings screen</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">SafeZone-website</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>ce4ba71</code></td>
+      <td style="padding: 6px;">feat: fix iam problems</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">SafeZone-website</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>3554478</code></td>
+      <td style="padding: 6px;">feat: fix subscription style</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">NodeSecure.Platform.BackEnd</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>d1cb62c</code></td>
+      <td style="padding: 6px;">feat: raise security alerts automatically from IoT physical events</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">30-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">NodeSecure.Platform.BackEnd</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>04d243e</code></td>
+      <td style="padding: 6px;">fix: allow reconciling alerts linked to a foreign physical event</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">30-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">SafeZone-website</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>ecedbbd</code></td>
+      <td style="padding: 6px;">feat: security alerts page, real traceability log and level 3 screens</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">30-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">SafeZone-website</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>45d9ca9</code></td>
+      <td style="padding: 6px;">fix: show the real cause of alert action errors and confirm success</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">30-11-2026</td>
+    </tr>
+    <tr">
+      <td style="padding: 6px;">SafeZone-website</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>8746185</code></td>
+      <td style="padding: 6px;">fix: make the stock reconciliation confirm button visible</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">30-11-2026</td>
+    </tr>
+  </tbody>
+</table>
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+Durante este sprint, la validación se realizó priorizando pruebas automatizadas y comprobaciones E2E (End-to-End) contra contenedores efímeros (Docker/Testcontainers) para aislar la lógica de negocio.
+
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Calibri; font-size: 12pt;">
+  <thead>
+    <tr style="background-color: #f2f2f2;">
+      <th style="padding: 6px;">Funcionalidad / Escenario</th>
+      <th style="padding: 6px;">Objetivo y pasos</th>
+      <th style="padding: 6px;">Resultado obtenido</th>
+      <th style="padding: 6px; text-align: center;">Estado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 6px;"><strong>E2E HTTP (Validación de API)</strong></td>
+      <td style="padding: 6px;">Realizar peticiones directas a la API para validar CORS, catálogo, cuotas SaaS, perfil y cambio de contraseña.</td>
+      <td style="padding: 6px;">Comprobaciones OK. Los rechazos por límite de cuota devolvieron HTTP 409 estructurado correctamente.</td>
+      <td style="padding: 6px; text-align: center; color: green; font-weight: bold;">Passed</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Frontend: Internacionalización y UX</strong></td>
+      <td style="padding: 6px;">Alternar idiomas (en/es) y simular latencia de red para forzar las pantallas de carga.</td>
+      <td style="padding: 6px;">Los textos se tradujeron correctamente y los estados de carga/vacío mejoraron la retroalimentación al usuario.</td>
+      <td style="padding: 6px; text-align: center; color: green; font-weight: bold;">Passed</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Frontend: Build Production</strong></td>
+      <td style="padding: 6px;">Ejecutar <code>ng build</code> para compilar la aplicación Angular y generar el artefacto de despliegue.</td>
+      <td style="padding: 6px;">Build finalizado exitosamente, optimizado para entorno de producción.</td>
+      <td style="padding: 6px; text-align: center; color: green; font-weight: bold;">Passed</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Integración Core: IoT a Reconciliación</strong></td>
+      <td style="padding: 6px;">Simular una anomalía física (ej. puerta abierta fuera de turno) y gestionarla desde la interfaz de la Web App.</td>
+      <td style="padding: 6px;">El motor de eventos generó la alerta, la interfaz la listó en <code>/alerts</code> y el diálogo la cerró correctamente como <code>RECONCILED</code>.</td>
+      <td style="padding: 6px; text-align: center; color: green; font-weight: bold;">Passed</td>
+    </tr>
+  </tbody>
+</table>
+
+*Nota: La ejecución con la instancia MySQL local del equipo arrojó errores de credenciales (`Access denied for user root@localhost`), lo que validó la efectividad de las pruebas en contenedores aislados y la necesidad de configurar variables de entorno para producción.*
+
+<br>
+
+
+**EVIDENCIAS DE EJECUCIÓN DE LAS NUEVAS FUNCIONES IMPLEMENTADAS**
+
+<div align="center">
+  <img src="images/evidencia-cuota-limite-409.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de límites de cuota por suscripción</em></p>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-password-update.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de la actualización de la contraseña </em></p>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-profile-update.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de la actualización del perfil </em></p>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-suscriptions-get.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de la vista del catálogo de suscripciones disponibles </em></p>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-ingles.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de la internacionalización (vista en idioma Inglés) </em></p>
+</div>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-español.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de la internacionalización (vista en idioma Español) </em></p>
+</div>
+
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-compilar-proyecto.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta compilación del proyecto </em></p>
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-evento-iot-get.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia de la vista de los eventos relacionados a los sensores IoT disponibles </em></p>
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-post-reconciliation.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de la reconciliación de alertas </em></p>
+</div>
+
+<br>
+
+
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Se incorporaron nuevos endpoints críticos para el modelo de negocio SaaS, orientados al consumo de la aplicación web y a la gestión del perfil propio.
+
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif; font-size: 10pt;">
+  <thead>
+    <tr style="background-color: #f2f2f2;">
+      <th style="padding: 6px;">Método y Ruta</th>
+      <th style="padding: 6px;">Acceso (Auth)</th>
+      <th style="padding: 6px;">Comportamiento Implementado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 6px;"><code>GET /api/v1/subscriptions/current/usage</code></td>
+      <td style="padding: 6px;"><code>subscriptions.view</code></td>
+      <td style="padding: 6px;">Devuelve plan, precio, estado y uso/límite de recursos operativos; 404 cuando no existe suscripción activa.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><code>GET /api/v1/profile</code></td>
+      <td style="padding: 6px;">Autenticado</td>
+      <td style="padding: 6px;">Devuelve perfil del usuario propio sin contraseña ni hash.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><code>PATCH /api/v1/profile</code></td>
+      <td style="padding: 6px;">Autenticado</td>
+      <td style="padding: 6px;">Actualiza nombre, correo y username; rechaza con HTTP 409 si los datos ya existen.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><code>PUT /api/v1/profile/password</code></td>
+      <td style="padding: 6px;">Autenticado</td>
+      <td style="padding: 6px;">Exige contraseña actual, aplica BCrypt, revoca tokens anteriores e inyecta un nuevo JWT.</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><code>POST /api/v1/subscriptions</code><br><code>PATCH /api/v1/subscriptions/{id}/plan</code></td>
+      <td style="padding: 6px;">Permisos existentes</td>
+      <td style="padding: 6px;">Activación o cambio de plan. Se rechaza con HTTP 409 <code>PLAN_USAGE_EXCEEDS_LIMITS</code> cuando el consumo actual excede los límites del nuevo plan elegido.</td>
+    </tr>
+    <tr">
+      <td style="padding: 6px;"><code>GET /api/v1/physical-events</code></td>
+      <td style="padding: 6px;">Autenticado</td>
+      <td style="padding: 6px;">Expone el historial de eventos físicos detectados por los sensores IoT filtrados por almacén.</td>
+    </tr>
+    <tr">
+      <td style="padding: 6px;"><code>POST /api/v1/alerts/reconciliation</code></td>
+      <td style="padding: 6px;">Autenticado</td>
+      <td style="padding: 6px;">Endpoint de dominio que recibe la conciliación desde la UI y actualiza el estado de la alerta a <code>RECONCILED</code>.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+*Nota: Todas las creaciones de recursos base (`POST /warehouses`, `POST /sensor-nodes`) fueron actualizadas para incorporar validación de capacidad, devolviendo HTTP 409 `SUBSCRIPTION_REQUIRED` o `PLAN_LIMIT_REACHED` cuando se excede la cuota.*
+
+**NOTA: Las evidencias de todos estos endpoints se encuentran en la sección anterior.**
+
+<br>
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+Para este Sprint, el enfoque se mantuvo en la validación local (Localhost) y la estabilización del código en la rama `main`. El despliegue automatizado hacia los entornos de producción en Render y GitHub Pages será ejecutado una vez que se validen manualmente las interfaces de facturación simulada en el entorno de pre-producción.
+
+| Componente | Repositorio | Tecnología | Plataforma | URL |
+|---|---|---|---|---|
+| Landing Page | NodeSecure-Landing-Page | HTML5, CSS3, JavaScript | GitHub Pages | [NodeSecure Landing Page](https://securezoneteam.github.io/NodeSecure-Landing-Page/) |
+| Frontend Web Application | SafeZone-website | Angular, TypeScript, Angular Material | GitHub Pages | [NodeSecure Web Application](https://securezoneteam.github.io/SafeZone-website/) |
+| RESTful Web Services | NodeSecure Platform Backend | Java 21, Spring Boot 3.5.7, Spring Data JPA | Render | [NodeSecure Backend](https://nodesecure-backend.onrender.com) |
+| Database | MySQL | PhPAdmin (Postgre SQL) | PhPAdmin | [Base de Datos SQL](https://pma.freedb.tech/?server=1)
+
+
+<br>
+
+En caso de presentar dificultades con el vínculo proporcionado para el NodeSecure Backend, intentar con el siguiente link:
+
+https://nodesecure-backend.onrender.com/swagger-ui/index.html?
+
+
+**Para acceder a la base de datos**
+
+Usuario: u_JbIRMT
+
+Contraseña: nodesecure123456
+
+<br>
+
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Durante el Sprint 4, el equipo debió coordinar estrechamente para resolver la divergencia encontrada entre los contratos del Frontend (que apuntaban erróneamente a un servidor Mock) y el Backend de Spring Boot. 
+
+El trabajo colaborativo se enfocó en unificar los entornos de desarrollo, aislando los componentes mediante pruebas automatizadas (141 en backend y 16 en frontend) para evitar regresiones. La separación de dominios permitió que, mientras un equipo ajustaba el interceptor de sesiones y el manejo de errores HTTP (401, 403, 404) en Angular, otro equipo pudiera bloquear los recursos compartidos en base de datos (`SELECT ... FOR UPDATE`) desde los servicios de aplicación en Java para garantizar el respeto de las cuotas de suscripción ante peticiones concurrentes.
+
+
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Calibri; font-size: 12pt;">
+  <thead>
+    <tr style="background-color: #2b6cb0; color: white;">
+      <th style="padding: 8px; text-align: left; width: 25%;">Aspect</th>
+      <th style="padding: 8px; text-align: left;">Collaboration Practice</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Task Distribution</td>
+      <td style="padding: 8px;">Las tareas del Sprint 4 se distribuyeron enfocándose en la integración de los dominios (IAM y Suscripciones) y el aseguramiento de calidad (QA) entre la Web App y el Backend.</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Version Control</td>
+      <td style="padding: 8px;">Se utilizó Git para gestionar el código fuente de los repositorios del backend (<code>NodeSecure.Platform.BackEnd</code>) y frontend (<code>SafeZone-website</code>), con sus respectivos commits consolidados.</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Branching</td>
+      <td style="padding: 8px;">Se utilizaron ramas de tipo feature para desarrollar los componentes del sprint y la lógica respectiva de manera aislada antes de su integración.</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Commits</td>
+      <td style="padding: 8px;">Se aplicó el estándar de <em>Conventional Commits</em> (ej. <code>feat</code>, <code>fix</code>) para registrar la implementación de cuotas SaaS, configuración de perfil y correcciones de rutas.</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Integration</td>
+      <td style="padding: 8px;">Se verificó la integración aislando los componentes mediante contenedores efímeros (Docker/Testcontainers) y realizando comprobaciones HTTP End-to-End contra una base MySQL desechable.</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Testing</td>
+      <td style="padding: 8px;">Se ejecutaron pruebas en backend y en frontend sin fallos reportados, asegurando la estabilidad del código antes de su publicación.</td>
+    </tr>
+    <tr>
+      <td style="padding: 8px; font-weight: bold;">Deployment</td>
+      <td style="padding: 8px;">El despliegue hacia Render y GitHub Pages se planificó como un paso posterior, priorizando la validación local de las restricciones comerciales de la plataforma.</td>
+    </tr>
+  </tbody>
+</table>
+
 ## 5.3. Validation Interviews
 
 La validación de NodeSecure busca comprobar si la solución responde a las necesidades identificadas durante el proceso de investigación y si los usuarios pueden completar las tareas previstas de manera comprensible. Esta etapa contempla entrevistas de validación y una evaluación de usabilidad mediante las heurísticas de Nielsen.
 
-**Estado de la evidencia en esta versión del informe:** el archivo proporcionado contiene el diseño de las preguntas y la matriz de evaluación, pero no incluye fechas, registros completos de entrevistas ni resultados documentados de las evaluaciones heurísticas. Por tanto, esta sección describe el instrumento de validación y deja explícito qué información falta; no se presentan resultados ficticios.
-
 ### 5.3.1. Diseño de Entrevistas
 
-Las entrevistas de validación deben realizarse con usuarios pertenecientes a los segmentos objetivo de NodeSecure, utilizando una versión identificable de la Web Application. Se recomienda registrar la versión probada, las tareas que ejecutó cada participante, los problemas observados y sus comentarios posteriores.
+Las entrevistas de validación deben realizarse con usuarios pertenecientes a los segmentos objetivo de NodeSecure, utilizando una versión identificable de la **Landing Page** y de la **Web Application**. Se recomienda registrar la versión probada, las tareas que ejecutó cada participante, los problemas observados y sus comentarios posteriores.
 
 **Objetivos:**
 
-- Evaluar la facilidad de navegación por la Web Application.
-- Validar la comprensión de las funcionalidades principales.
+- Evaluar la facilidad de navegación y comprensión de la propuesta comercial en la Landing Page.
+- Validar la comprensión de las funcionalidades operativas en la Web Application.
 - Identificar dificultades durante el registro y consulta de almacenes, zonas y sensores.
-- Evaluar si la información de estado y las alertas resultan comprensibles.
+- Evaluar si la información de estado, planes de suscripción y alertas resultan comprensibles.
 - Recopilar oportunidades de mejora y priorizarlas según su impacto.
 
-#### Preguntas de validación
+#### Preguntas de validación - Landing Page
+
+1. **Propuesta de valor:** Al ver la pantalla inicial, ¿le queda claro de inmediato qué problema logístico resuelve NodeSecure para su negocio?
+2. **Navegación y estructura:** Al desplazarse por la página, ¿le resultó fácil encontrar la información sobre cómo funciona la integración física con los sensores IoT?
+3. **Claridad de precios (Pricing):** Al revisar la sección de planes, ¿comprende claramente los límites de hardware y beneficios que diferencian al plan Básico, el Premium y el Enterprise?
+4. **Credibilidad:** ¿Siente que la sección de testimonios y la presentación del equipo de desarrollo le transmiten la confianza necesaria para adquirir este servicio B2B?
+5. **Llamado a la acción (Call to Action):** Si decidiera probar la plataforma en este momento, ¿le resulta evidente qué botón presionar y los pasos a seguir para iniciar su prueba?
+6. **Experiencia responsiva:** (Si el usuario realiza la prueba desde un celular) ¿Siente que la distribución del texto y las imágenes se adapta bien a su pantalla y permite una lectura cómoda?
+7. **Impresión general:** ¿Considera que falta algún dato técnico o comercial vital en esta página que usted necesitaría saber antes de animarse a crear una cuenta?
+
+#### Preguntas de validación - Web Application
 
 1. ¿La plataforma permite comprender fácilmente el estado de los almacenes y sus zonas?
 2. ¿El proceso de registro de un almacén o de una zona resulta claro?
 3. ¿El proceso para registrar y vincular un sensor IoT es comprensible?
 4. ¿La información de conexión del sensor permite identificar si está disponible o desconectado?
 5. ¿La visualización de alertas permite comprender qué ocurrió y qué acción se debe realizar?
-6. ¿La información de inventario y movimientos permite completar las tareas previstas?
-7. ¿Qué parte del proceso le generó mayor dificultad?
-8. ¿Qué cambio priorizaría para mejorar la plataforma?
+6. ¿La información de inventario y movimientos permite completar las tareas operativas previstas?
+7. ¿Qué parte del proceso en el panel de control le generó mayor dificultad?
+8. ¿Qué cambio priorizaría para mejorar la funcionalidad de la plataforma?
+
+<br>
+
+### 5.3.2 Registro de Entrevistas
+
+En esta sección se documentan las sesiones de validación realizadas con participantes de los segmentos objetivo de NodeSecure. Cada participante revisó la Landing Page y la Web Application. Se registran sus datos, el material audiovisual, el tiempo de inicio, la duración y un resumen de las principales apreciaciones obtenidas durante las tareas.
+
+#### Segmento 1: Dueños y Administradores de PYMES (Retail, Tiendas y Pequeños Almacenes)
+
+  ##### Participante 1: Jorge Paredes
+
+**Datos del participante**
+
+- **Nombre y apellido:** Jorge Paredes.
+- **Edad:** 46 años.
+- **Distrito:** Los Olivos, Lima.
+- **Ocupación:** Administrador de una ferretería.
+- **Entrevistador:** Kelber Yamir Sandoval Aiquipa.
+
+**Entrevista de validación de Landing Page**
+
+- **Inicio de la entrevista:** 00:00:06.
+- **Duración:** 00:03:33.
+- **URL del video en OneDrive:** [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQAef8dvKGNkRaZZLUuj0qRdAZfKusr5WC1KDXy1OUi8IaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Zt6N4O)
+
+<div align="center">
+  <img src="images/validation/landing-jorge-paredes.jpg" alt="Evidencia de la entrevista de Jorge Paredes sobre la Landing Page" width="85%">
+  <p><em>Figura 5.3.2.1. Evidencia de la validación de la Landing Page con Jorge Paredes.</em></p>
+</div>
+
+**Registro de entrevista**
+
+El participante comprendió la propuesta de NodeSecure y destacó como aspecto interesante la relación entre los movimientos digitales del inventario y los eventos físicos detectados por los sensores. Encontró la información sobre la integración IoT y pudo reconocer las diferencias generales entre los planes. No obstante, recomendó presentar una comparación más directa de los límites de cada plan, especialmente la cantidad de almacenes y dispositivos que se pueden utilizar. La sección de testimonios le transmitió una primera impresión favorable, aunque consideró que los casos de implementación y la información sobre la protección de datos ayudarían a generar mayor confianza. Identificó sin dificultad la opción para comenzar y señaló que la página se adapta al celular, aunque podría mejorar la separación entre algunos bloques de texto. También solicitó información sobre los requisitos de instalación, los costos adicionales del hardware y el soporte técnico disponible.
+
+**Entrevista de validación de Web Application**
+
+- **Inicio de la entrevista:** 00:03:38 .
+- **Duración:** 00:04:21.
+- **URL del video en OneDrive:** [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQAef8dvKGNkRaZZLUuj0qRdAZfKusr5WC1KDXy1OUi8IaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Zt6N4O)
+
+<div align="center">
+  <img src="images/validation/webapp-jorge-paredes.jpg" alt="Evidencia de la entrevista de Jorge Paredes sobre la Web Application" width="85%">
+  <p><em>Figura 5.3.2.2. Evidencia de la validación de la Web Application con Jorge Paredes.</em></p>
+</div>
+
+**Registro de entrevista**
+
+El participante identificó el estado de los almacenes y sus zonas, y consideró que el registro de infraestructura es directo. Indicó que sería conveniente mostrar una confirmación más visible después de completar un registro. En la sección de sensores comprendió la relación entre el dispositivo, el almacén y la zona, pero recomendó incluir una guía para completar los datos técnicos solicitados. Los indicadores de conexión le permitieron distinguir los dispositivos desconectados. Al revisar las alertas pudo reconocer el tipo de evento y su ubicación; sin embargo, propuso destacar con mayor claridad qué acción debería realizar el administrador. La información del inventario y de los movimientos le resultó comprensible. Como mejoras prioritarias, mencionó una guía para la configuración de sensores y la posibilidad de consultar reportes de movimientos.
+
+##### Participante 2: Carlos Medina
+
+**Datos del participante**
+
+- **Nombre y apellido:** Carlos Medina.
+- **Edad:** 38 años.
+- **Distrito:** Ate, Lima.
+- **Ocupación:** Dueño de un minimarket.
+- **Entrevistador:** Kelber Yamir Sandoval Aiquipa.
+
+**Entrevista de validación de Landing Page**
+
+- **Inicio de la entrevista:** 00:08:00.
+- **Duración:** 00:04:18.
+- **URL del video en OneDrive:** [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQAef8dvKGNkRaZZLUuj0qRdAZfKusr5WC1KDXy1OUi8IaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Zt6N4O)
+
+<div align="center">
+  <img src="images/validation/landing-carlos-medina.jpg" alt="Evidencia de la entrevista de Carlos Medina sobre la Landing Page" width="85%">
+  <p><em>Figura 5.3.2.3. Evidencia de la validación de la Landing Page con Carlos Medina.</em></p>
+</div>
+
+**Registro de entrevista**
+
+Durante la revisión, el participante identificó que NodeSecure permite controlar los productos y reducir pérdidas dentro de un almacén. Al explorar la página comprendió la relación entre los sensores IoT y los movimientos registrados en el sistema, aunque señaló que esta explicación requiere revisar más de una sección. La comparación de los planes le permitió reconocer sus diferencias generales, pero solicitó que se indiquen con mayor precisión los límites de sensores y los costos asociados al hardware. La presentación del equipo y los testimonios le generaron una primera impresión de confianza; sin embargo, consideró útil incorporar ejemplos de negocios que hayan implementado la solución. También identificó el botón para comenzar, aunque pidió que se expliquen los pasos posteriores al registro. Finalmente, indicó que la lectura desde el celular resulta cómoda, pero que sería útil conocer los requisitos de instalación y los equipos adicionales necesarios.
+
+**Entrevista de validación de Web Application**
+
+- **Inicio de la entrevista:** 00:12:18.
+- **Duración:** 00:04:33.
+- **URL del video en OneDrive:** [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQAef8dvKGNkRaZZLUuj0qRdAZfKusr5WC1KDXy1OUi8IaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Zt6N4O)
+
+<div align="center">
+  <img src="images/validation/webapp-carlos-medina.jpg" alt="Evidencia de la entrevista de Carlos Medina sobre la Web Application" width="85%">
+  <p><em>Figura 5.3.2.4. Evidencia de la validación de la Web Application con Carlos Medina.</em></p>
+</div>
+
+**Registro de entrevista**
+
+El participante pudo identificar la sección de almacenes y consultar la información de sus zonas, aunque al inicio necesitó explorar las opciones del menú. Consideró que el registro de almacenes y zonas es comprensible, pero sugirió incluir indicaciones breves en los campos del formulario. La vinculación de sensores fue la parte que le exigió mayor atención, principalmente por los datos técnicos solicitados. Por otro lado, reconoció los estados de conexión de los dispositivos y comprendió la información general de las alertas. Como mejora, propuso explicar de manera más directa qué acción puede realizar después de revisar una alerta. La consulta del inventario y de los movimientos le resultó más familiar y sencilla. Su recomendación principal fue incorporar ayudas contextuales para las funciones técnicas y orientar mejor los siguientes pasos ante una incidencia.
+
+#### Segmento 2: Jefes de Seguridad y Operaciones (Medianas y Grandes Corporaciones)
+
+##### Participante registrado: Valeria Morales
+
+**Datos de la participante**
+
+- **Nombre y apellido:** Valeria Morales.
+- **Edad:** 23 años.
+- **Distrito:** Villa El Salvador.
+- **Entrevistadora:** Liz Maribel Anahua Ancachi.
+
+**Entrevista de validación de Landing Page**
+
+- **Inicio de la entrevista:** 00:16:56.
+- **Duración:** 00:02:47.
+- **URL del video en OneDrive:** [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQAef8dvKGNkRaZZLUuj0qRdAZfKusr5WC1KDXy1OUi8IaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Zt6N4O)
+
+<div align="center">
+  <img src="images/entrevista2landing.png" alt="Evidencia de la entrevista de Valeria Morales sobre la Landing Page" width="85%">
+  <p><em>Figura 5.3.2.5. Evidencia de la validación de la Landing Page con Valeria Morales.</em></p>
+</div>
+
+**Registro de entrevista**
+
+Durante la entrevista de validación, la participante señaló que desde la pantalla inicial queda claro qué problema logístico resuelve el servicio. También indicó que en la sección de planes se visualizan las funciones IoT correspondientes a cada nivel, sus restricciones y las diferencias frente a los planes superiores. Asimismo, comentó que los testimonios y la presentación del equipo transmiten confianza, que los llamados a la acción resultan evidentes y que la vista móvil mantiene la información organizada. Finalmente, señaló que no identificó información técnica o comercial adicional que necesitara para comprender la propuesta.
+
+**Entrevista de validación de Web Application**
+
+- **Inicio de la entrevista:** 00:19:43.
+- **Duración:** 00:03:00.
+- **URL del video en OneDrive:** [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQAef8dvKGNkRaZZLUuj0qRdAZfKusr5WC1KDXy1OUi8IaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Zt6N4O)
+
+<div align="center">
+  <img src="images/entrevista2web.png" alt="Evidencia de la entrevista de Valeria Morales sobre la Web Application" width="85%">
+  <p><em>Figura 5.3.2.6. Evidencia de la validación de la Web Application con Valeria Morales.</em></p>
+</div>
+
+**Registro de entrevista**
+
+Durante la sesión, la participante indicó que la plataforma permite visualizar con claridad el estado de los almacenes y sus zonas. También consideró comprensibles el registro de almacenes, zonas y la vinculación de sensores IoT, incluida la distinción entre estados conectados y desconectados. Señaló que las alertas ayudan a identificar el motivo del evento y que la información de inventario y movimientos permite realizar tareas habituales, como registrar entradas de stock y salidas. En términos generales, consideró que el panel de control resulta intuitivo y útil.
 
 ---
 
-# Conclusiones
+### 5.3.3 Evaluaciones según heurísticas
 
+La evaluación se organizó a partir de las observaciones realizadas durante las sesiones de validación de la Landing Page y la Web Application. Se consideraron principios de usabilidad, arquitectura de información y diseño inclusivo, siguiendo la estructura del Anexo E: identificación de tareas, escala de severidad, tabla resumen, descripción de problemas y recomendaciones.
+
+**Datos generales de la evaluación**
+
+- **Carrera:** Ingeniería de Software.
+- **Curso:** Desarrollo de Aplicaciones Open Source.
+- **NRC:** 7800.
+- **Profesor:** Iván Robles Fernández.
+- **Auditor:** Equipo SafeZone – NodeSecure.
+- **Clientes participantes considerados:** Carlos Medina, Jorge Paredes y Valeria Morales.
+
+#### 5.3.3.1 Evaluación de la Landing Page
+
+**SITE O APP A EVALUAR:** Landing Page de NodeSecure.
+
+**TAREAS A EVALUAR:**
+
+1. Identificar la propuesta de valor de NodeSecure desde la pantalla inicial.
+2. Encontrar la explicación sobre la integración de sensores IoT.
+3. Revisar y comparar los planes disponibles.
+4. Identificar las opciones para iniciar el registro o solicitar información.
+5. Revisar la información del equipo y los testimonios.
+6. Consultar la página desde un dispositivo móvil y valorar la legibilidad del contenido.
+
+**TAREAS NO INCLUIDAS EN ESTA EVALUACIÓN:**
+
+1. Completar el registro de una empresa y activar una suscripción real.
+2. Realizar pagos o contratar un plan.
+3. Instalar sensores físicos o comprobar su funcionamiento en un almacén real.
+4. Evaluar procesos comerciales posteriores a la solicitud de contacto.
+
+**ESCALA DE SEVERIDAD**
+
+| Nivel | Descripción |
+|---:|---|
+| 1 | Problema superficial, fácil de superar y de poca frecuencia. No requiere corrección inmediata. |
+| 2 | Problema menor que puede generar dudas o esfuerzo adicional. Se recomienda asignarle prioridad baja para el siguiente lanzamiento. |
+| 3 | Problema mayor que ocurre con frecuencia o dificulta completar una tarea. Requiere prioridad alta. |
+| 4 | Problema muy grave que impide continuar utilizando la herramienta. Debe corregirse antes del lanzamiento. |
+
+**TABLA RESUMEN**
+
+| # | Problema | Escala de severidad | Heurística/Principio violado(a) |
+|---:|---|:---:|---|
+| 1 | La sección de planes no precisa de forma cuantificable los límites de sensores o dispositivos incluidos en cada alternativa. | 2 | Information Architecture: Is it findable? / Is it usable? |
+| 2 | La información sobre instalación, hardware adicional, soporte y ejemplos de implementación no se encuentra desarrollada con el detalle solicitado por los participantes. | 2 | Usability: Help and documentation / Information Architecture: Is it findable? |
+| 3 | El llamado a la acción se identifica, pero los pasos posteriores al inicio del registro podrían explicarse con mayor claridad. | 2 | Usability: Help and documentation / Information Architecture: Is it usable? |
+
+**DESCRIPCIÓN DE PROBLEMAS**
+
+**PROBLEMA #1: Los planes no muestran límites cuantificables de sensores o dispositivos**
+
+- **Severidad:** 2.
+- **Heurística violada:** Information Architecture – Is it findable? / Is it usable?
+- **Problema:** Los participantes pudieron diferenciar los planes Básico, Premium y Corporativo, pero solicitaron conocer con mayor precisión cuántos almacenes o dispositivos pueden administrar con cada alternativa. La descripción actual comunica beneficios generales, aunque no facilita una comparación cuantitativa para decidir qué plan se ajusta a un negocio pequeño.
+
+<div align="center">
+  <img src="images/validation/landing-planes-carlos.jpg" alt="Comparación de planes de NodeSecure" width="85%">
+  <p><em>Figura 5.3.3.1. Sección de planes revisada durante la validación.</em></p>
+</div>
+
+- **Recomendación:** Incorporar una tabla comparativa que detalle los límites de almacenes, zonas y sensores por plan, además de indicar si se requiere adquirir hardware adicional.
+
+**PROBLEMA #2: Falta información práctica sobre implementación y soporte**
+
+- **Severidad:** 2.
+- **Heurística violada:** Usability – Help and documentation / Information Architecture – Is it findable?
+- **Problema:** Los participantes solicitaron información complementaria sobre los requisitos de instalación de sensores, costos adicionales de hardware, soporte técnico y ejemplos de implementación en negocios. Aunque la Landing Page presenta la propuesta y testimonios, estas referencias no responden por completo las dudas prácticas que pueden surgir antes de contratar el servicio.
+
+<div align="center">
+  <img src="images/validation/landing-testimonios-jorge.jpg" alt="Sección de testimonios de NodeSecure" width="85%">
+  <p><em>Figura 5.3.3.2. Sección de testimonios revisada durante la validación.</em></p>
+</div>
+
+- **Recomendación:** Añadir una sección de preguntas frecuentes sobre instalación, requisitos técnicos, soporte y costos de hardware. También se recomienda incluir casos de uso o ejemplos de implementación claramente identificados.
+
+**PROBLEMA #3: Los pasos posteriores al llamado a la acción pueden explicarse mejor**
+
+- **Severidad:** 2.
+- **Heurística violada:** Usability – Help and documentation / Information Architecture – Is it usable?
+- **Problema:** Los participantes identificaron las opciones para registrarse o revisar los planes. Sin embargo, uno de ellos señaló que le gustaría saber qué ocurrirá después de seleccionar el botón para comenzar y si deberá registrar primero su empresa o contactar con el equipo.
+
+<div align="center">
+  <img src="images/validation/landing-carlos-medina.jpg" alt="Pantalla inicial y llamados a la acción de NodeSecure" width="85%">
+  <p><em>Figura 5.3.3.3. Llamados a la acción disponibles en la pantalla inicial.</em></p>
+</div>
+
+- **Recomendación:** Incluir una breve descripción del proceso que sigue al registro y diferenciar el flujo de creación de cuenta de la opción para contactar al equipo comercial.
+
+**Evaluación de diseño inclusivo:** Los participantes indicaron que la página puede consultarse desde dispositivos móviles y que el contenido mantiene una lectura comprensible. Uno de ellos recomendó aumentar la separación entre algunos bloques de texto. Esta observación se considera una oportunidad de mejora visual de baja prioridad. La sesión no incluyó pruebas específicas con lectores de pantalla, navegación exclusiva por teclado ni herramientas automatizadas de accesibilidad; por ello, esos aspectos quedan fuera del alcance de esta evaluación.
+
+#### 5.3.3.2 Evaluación de la Web Application
+
+**SITE O APP A EVALUAR:** Web Application de NodeSecure.
+
+**TAREAS A EVALUAR:**
+
+1. Consultar el estado de los almacenes y sus zonas.
+2. Localizar el proceso de registro de un almacén o una zona.
+3. Revisar el formulario para registrar y vincular un sensor IoT.
+4. Identificar los estados de conexión de los dispositivos.
+5. Consultar las alertas y reconocer el evento, la ubicación y las acciones disponibles.
+6. Consultar productos y movimientos de inventario.
+
+**TAREAS NO INCLUIDAS EN ESTA EVALUACIÓN:**
+
+1. Instalar físicamente un dispositivo IoT o modificar su conexión eléctrica.
+2. Comprobar la transmisión de eventos desde un sensor físico durante la entrevista.
+3. Ejecutar movimientos reales de inventario en un negocio operativo.
+4. Realizar conciliaciones o cambios que afecten información real de una empresa.
+
+**ESCALA DE SEVERIDAD**
+
+| Nivel | Descripción |
+|---:|---|
+| 1 | Problema superficial, fácil de superar y de poca frecuencia. No requiere corrección inmediata. |
+| 2 | Problema menor que puede generar dudas o esfuerzo adicional. Se recomienda asignarle prioridad baja para el siguiente lanzamiento. |
+| 3 | Problema mayor que ocurre con frecuencia o dificulta completar una tarea. Requiere prioridad alta. |
+| 4 | Problema muy grave que impide continuar utilizando la herramienta. Debe corregirse antes del lanzamiento. |
+
+**TABLA RESUMEN**
+
+| # | Problema | Escala de severidad | Heurística/Principio violado(a) |
+|---:|---|:---:|---|
+| 1 | El formulario de vinculación de sensores solicita datos técnicos sin ofrecer suficiente orientación para obtenerlos o completarlos. | 2 | Usability: Recognition rather than recall / Help and documentation |
+| 2 | La información de las alertas puede complementarse con una explicación más directa sobre la acción recomendada para cada evento. | 2 | Usability: Match between system and the real world / Help and documentation |
+| 3 | La confirmación posterior al registro de un recurso podría destacarse con mayor claridad. | 2 | Usability: Visibility of system status |
+
+**DESCRIPCIÓN DE PROBLEMAS**
+
+**PROBLEMA #1: El formulario de vinculación de sensores requiere mayor orientación**
+
+- **Severidad:** 2.
+- **Heurística violada:** Usability – Recognition rather than recall / Help and documentation.
+- **Problema:** Los participantes comprendieron que el sensor debe asociarse con un almacén y una zona, pero señalaron que algunos datos solicitados son técnicos y no necesariamente conocidos por todos los administradores. La dirección MAC, el tipo de sensor y la selección de ubicación podrían generar dudas si el usuario no cuenta con una guía previa.
+
+<div align="center">
+  <img src="images/validation/webapp-vincular-sensor-jorge.jpg" alt="Formulario para vincular un dispositivo IoT" width="85%">
+  <p><em>Figura 5.3.3.4. Formulario de vinculación de dispositivos IoT.</em></p>
+</div>
+
+- **Recomendación:** Añadir textos de ayuda junto a los campos técnicos, explicar dónde encontrar la dirección MAC y mostrar ejemplos de los valores esperados. También se recomienda mantener una descripción breve de la relación entre dispositivo, almacén y zona.
+
+**PROBLEMA #2: Las alertas pueden orientar mejor la siguiente acción**
+
+- **Severidad:** 2.
+- **Heurística violada:** Usability – Match between system and the real world / Help and documentation.
+- **Problema:** Los participantes lograron identificar el tipo de evento y consultar su información. Sin embargo, solicitaron que el sistema explique de manera más directa qué debería hacer el administrador después de revisar una alerta. Las opciones disponibles, como conciliar una alerta o marcarla como falsa alarma, pueden acompañarse de una explicación breve para facilitar la decisión.
+
+<div align="center">
+  <img src="images/validation/webapp-alertas-carlos.jpg" alt="Registro de alertas de seguridad de NodeSecure" width="85%">
+  <p><em>Figura 5.3.3.5. Registro de alertas y acciones disponibles.</em></p>
+</div>
+
+- **Recomendación:** Incorporar una descripción breve para cada acción disponible y destacar la zona y el almacén involucrados. Así, el usuario podrá comprender mejor las consecuencias de cada alternativa antes de seleccionarla.
+
+**PROBLEMA #3: La confirmación posterior al registro puede ser más visible**
+
+- **Severidad:** 2.
+- **Heurística violada:** Usability – Visibility of system status.
+- **Problema:** Durante la revisión del flujo de registro de infraestructura, un participante indicó que sería útil recibir una confirmación más visible cuando el registro se complete correctamente. La retroalimentación inmediata permite diferenciar una operación finalizada de una acción que aún está en proceso.
+
+<div align="center">
+  <img src="images/validation/webapp-almacen-carlos.jpg" alt="Vista de almacenes de NodeSecure" width="85%">
+  <p><em>Figura 5.3.3.6. Vista de consulta de almacenes.</em></p>
+</div>
+
+- **Recomendación:** Mostrar una notificación de éxito después de crear o actualizar un almacén, zona o dispositivo, y mantener un mensaje de error claro cuando la operación no pueda completarse.
+
+**Evaluación de diseño inclusivo y arquitectura de información:** Los participantes pudieron localizar las secciones principales de almacenes, inventario, dispositivos IoT y alertas. También identificaron los estados de conexión de los sensores mediante sus indicadores visuales. Como mejora, se recomienda mantener textos directos, nombres consistentes y ayudas junto a los campos técnicos. La sesión fue una evaluación cualitativa; no incluyó pruebas formales de contraste, lectores de pantalla ni navegación por teclado.
+
+**Conclusión de las evaluaciones heurísticas**
+
+Las sesiones permitieron identificar que la propuesta de valor de NodeSecure y las funciones principales de consulta son comprensibles para los participantes. En la Landing Page, las oportunidades de mejora se concentran en detallar los límites de los planes, ampliar la información de implementación y explicar los pasos posteriores al registro. En la Web Application, los principales puntos de atención son la orientación para registrar sensores, la explicación de las acciones disponibles en las alertas y la confirmación de las operaciones. Los problemas identificados se clasificaron principalmente con severidad 2, por lo que se recomienda atenderlos como mejoras de prioridad baja antes de ampliar las pruebas con más usuarios.
+
+---
+
+
+## 5.4. Video About-the-Product
+
+Como parte de la presentación de NodeSecure, se elaboró un video que complementa la documentación del producto y permite conocer de manera audiovisual la propuesta de valor de SafeZone. Este material corresponde al Sprint 4 y se encuentra publicado en Microsoft Stream, mediante SharePoint.
+
+**Video:** [Ver video About-the-Product – SafeZone](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQBFKlpSBiUpQLHumCv45lDbAbriPCpm2CTgViKe5b0LT_s?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=ipOkn6)
+
+**Duración:** 06:46 minutos.
+
+**Fecha de publicación:** 30 de noviembre de 2026.
+
+# Conclusiones
 1. **Problemática y propuesta de valor.** El análisis de los segmentos objetivo permitió identificar dificultades relacionadas con las mermas no explicadas, la revisión manual de evidencias y la falta de correspondencia entre los registros de inventario y los eventos físicos del almacén. NodeSecure plantea atender esta problemática mediante la integración de la gestión de inventario con información procedente de sensores IoT.
 
 2. **Investigación y requisitos.** Las entrevistas exploratorias y los artefactos de Needfinding permitieron organizar necesidades diferenciadas para administradores y personal operativo. Estas necesidades se tradujeron en historias de usuario relacionadas con la supervisión de almacenes, el registro de movimientos, la conexión de sensores y la trazabilidad. Las métricas de impacto planteadas en Lean UX deben tratarse como hipótesis hasta ser validadas con resultados medidos.
@@ -4456,6 +5766,204 @@ Las entrevistas de validación deben realizarse con usuarios pertenecientes a lo
 8. **Despliegue e integración.** La Landing Page y la Web Application se encuentran publicadas en GitHub Pages, mientras que el backend está desplegado en Render y utiliza una base de datos MySQL. La configuración del frontend apunta a la URL pública del backend. Esta configuración constituye un paso de integración, pero la validación end-to-end de cada flujo debe sustentarse con pruebas funcionales específicas.
 
 9. **Colaboración y continuidad.** La distribución del trabajo por bounded contexts y el uso de Git/GitHub facilitaron el desarrollo paralelo y el registro de cambios. Para el siguiente ciclo se recomienda priorizar la finalización de las tareas en progreso, ampliar las pruebas de integración y completar la validación con usuarios, registrando observaciones reales y mejoras derivadas de la evaluación.
+
+10. Sprint 4 — Integración SaaS y Motor Event-Driven. Durante el último sprint, se estabilizó la integración entre la Web Application y el backend, completando los flujos comerciales del modelo SaaS mediante el control de cuotas operativas, el catálogo dinámico de planes y la configuración de perfil. Asimismo, se logró implementar el núcleo tecnológico de NodeSecure mediante una arquitectura dirigida por eventos (Event-Driven), automatizando la generación de alertas de seguridad a partir de eventos físicos IoT y permitiendo su conciliación directa desde la interfaz web. La validación funcional de estos flujos y la incorporación de internacionalización (i18n) aseguraron la estabilidad y usabilidad de la plataforma, consolidando el producto para su entorno de producción.
+
+<br>
+<br>
+
+# Registro de Mejora Continua
+
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Calibri; font-size: 12pt;">
+  <thead>
+    <tr style="background-color: #2b6cb0; color: white;">
+      <th style="padding: 8px; text-align: left;">Observación AV1</th>
+      <th style="padding: 8px; text-align: left;">Sección Corregida en AV2</th>
+      <th style="padding: 8px; text-align: left;">Evidencia de Subsanación</th>
+      <th style="padding: 8px; text-align: center;">Estado</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="padding: 8px;"><strong>1. Arquitectura ajena:</strong> Diagramas de «NextPath» ajenos a NodeSecure.</td>
+      <td style="padding: 8px;">4.6. Domain-Driven Software Architecture</td>
+      <td style="padding: 8px;">Se eliminó el material ajeno y se elaboraron diagramas C4 (Context, Container, Components) y Event Storming exclusivos del dominio de NodeSecure.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px;"><strong>2. Diseño Técnico:</strong> Ausencia de diseño Orientado a Objetos (OO) y Base de Datos (BD).</td>
+      <td style="padding: 8px;">4.7. Software Object-Oriented Design<br>4.8. Database Diagrams</td>
+      <td style="padding: 8px;">Se incorporó un Diagrama de Clases basado en Bounded Contexts y el Diagrama Entidad-Relación de la base de datos MySQL en producción.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px;"><strong>3. Requisitos:</strong> Historias de Usuario (US) incompatibles y placeholders ("[ESTADO REAL]").</td>
+      <td style="padding: 8px;">3.1. User Stories<br>3.3. Product Backlog</td>
+      <td style="padding: 8px;">Se reescribieron las US con formato Gherkin enfocadas en inventario e IoT. Se depuraron todos los placeholders del documento.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px;"><strong>4. Gestión de Proyecto:</strong> Board no incorporado y velocidad expresada incorrectamente.</td>
+      <td style="padding: 8px;">3.3. Product Backlog<br>5.2.3.3. Sprint Backlog 3</td>
+      <td style="padding: 8px;">Se agregaron URLs públicas del Board de Trello. El Product Backlog se estimó en Story Points (Fibonacci) y el Sprint Backlog detalla horas planificadas vs. ejecutadas.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px;"><strong>5. Gestión de Código (SCM):</strong> Commits inconsistentes.</td>
+      <td style="padding: 8px;">5.1.2. Source Code Management<br>5.2.3.4. Development Evidence</td>
+      <td style="padding: 8px;">Se adoptó GitFlow y Conventional Commits (feat, fix, docs). Se documentó el historial real con Hashes del repositorio backend.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px;"><strong>6. Trazabilidad:</strong> Falta de trazabilidad en tareas y validaciones (Observación AV2).</td>
+      <td style="padding: 8px;">5.2.3.3. Sprint Backlog 3</td>
+      <td style="padding: 8px;">Se agregó una Matriz de Trazabilidad vinculando US → Tarea → Responsable → Commit → Validación visual en Swagger/Base de Datos.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr>
+      <td style="padding: 8px;"><strong>7. Integración Front/Back:</strong> Flujos end-to-end no probados (Observación AV2).</td>
+      <td style="padding: 8px;">5.2.3.5. Execution Evidence</td>
+      <td style="padding: 8px;">Se añadieron secuencias de capturas probando validación de errores en Angular, envío exitoso y persistencia de datos en MySQL.</td>
+      <td style="padding: 8px; text-align: center; color: green;"><strong>Subsanada</strong></td>
+    </tr>
+    <tr">
+      <td style="padding: 8px;"><strong>8. Validación UX:</strong> Entrevistas inductivas, registros incompletos.</td>
+      <td style="padding: 8px;">5.3. Validation Interviews</td>
+      <td style="padding: 8px;">Se rediseñó el instrumento con preguntas neutrales separadas para Landing Page y Web App. (Falta ejecutar las sesiones para cierre total).</td>
+      <td style="padding: 8px; text-align: center;"><strong>Subsanada</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
+
+<br>
+
+
+# Video About-the-Team
+
+### Resumen de los aspectos más importantes
+
+**Contexto general del video**
+
+Equipo y proyecto: Nuestro equipo presenta los avances del Sprint 3 de su proyecto NodeSecure, desarrollado para el curso de Desarrollo de Aplicaciones Open Source.
+
+**Aportes por integrante**
+
+- **Liz Maribel Anahua Ancachi** 
+  - **Investigación y UX:** Moderó entrevistas con el segmento objetivo operativo (adaptando el lenguaje técnico a su contexto), realizó needfinding y elaboró artefactos como User Personas, Journey Maps y Empathy Maps.
+  - **Desarrollo Backend:** Modeló bajo Domain-Driven Design (DDD) los Bounded Contexts de Perfiles, Suscripciones y Reportes, y guió al equipo en la estructura inicial de datos simulados.
+  - **Gestión y seguimiento:** Contribuyó el análisis de rendimiento grupal y colaboró en la redacción del informe final para asegurar la trazabilidad y la mejora continua.
+
+<br>
+
+- **Fernando Sebastián Pérez Bellido**:
+  - **Desarrollo e integración:** Implementó el módulo de autenticación de usuarios y se encargó de integrar el código de todos los compañeros, verificando que el backend funcionara correctamente junto con el frontend.
+  - **Valoración del equipo:** Destacó la puntualidad en las entregas, la ausencia de complicaciones mayores y el cumplimiento de las expectativas iniciales.
+
+<br>
+
+- **Luciana Angielina Ravello Cárdenas Ravello:**
+  - **Desarrollo Backend:** Desarrolló el Bounded Context de Inventario, encargado de la gestión de inventarios, el registro de entradas y salidas, y la verificación de productos.
+  - **Fases previas y documentación:** Participó en el proceso Lean UX completo, las entrevistas y la documentación del planteamiento del Sprint.
+  - **Valoración:** Resaltó la buena comunicación oral y escrita del equipo, el cumplimiento de los outcomes del curso y el valor del proyecto para adquirir y reforzar conocimientos.
+
+<br>
+
+- **Kelber Yamir Sandoval Aiquipa:**
+  - **Diseño y despliegue (fases iniciales)**: Creó user flows, wireframes y mockups para asegurar una navegación clara; realizó correcciones UX/UI, explicó el despliegue de la aplicación web al equipo y configuró el enrutamiento para publicar el frontend en producción.
+  - **Desarrollo Backend**: Implementó los Bounded Contexts de Warehouse Management y Sensor Integration, permitiendo gestionar almacenes y zonas operativas.
+  - **Coordinación técnica:** Apoyó en la documentación técnica y coordinó los cambios en Git y GitHub para facilitar la integración entre módulos.
+
+<br>
+
+<br>
+
+
+**Tecnologías, metodologías y conclusiones clave**
+
+- **Recursos/metodologías usados mencionados en el video:** 
+  - Domain-Driven Design (DDD con Bounded Contexts)
+  - Lean UX
+  - Java
+  - Spring Boot
+  - APIs REST
+  - Git y GitHub.
+  
+<br>
+
+<br>
+
+
+**Conclusión del equipo:**
+<br>Todos coinciden en que lograron una colaboración efectiva y cumplieron los objetivos del sprint. En el cierre destacan que desarrollar un buen producto no consiste solo en programar funcionalidades, sino en diseñar pensando en el usuario, comunicar bien las decisiones técnicas y trabajar coordinadamente hacia una meta común.
+
+<br>
+
+### Pauta de secuencias de contenido
+
+#### SECCIONES
+
+A continuación, se lista cada sección del video dedicada al testimonio de cada estudiante. Además de su respectivo timestamp (siguiendo el formato de hh:mm:ss) y su respectiva evidencia. Finalmente, se adjunta el link del video publicado en Microsoft Stream (actualmente integrado en Microsoft SharePoint y Microsoft Climpchamp).
+
+**Estudiante 1: Liz Maribel Anahua Ancachi**
+- Timing (inicio): 00:00:03
+- Timing (final): 00:01:30
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-abouttheteam-liz-av2.png" alt="Evidencia Liz av2">
+  <p><em>Cuadro de video extraído del 00:01:00</em></p>
+</div>
+
+<br>
+<br>
+
+**Estudiante 2: Fernando Sebastian Perez Bellido**
+- Timing (inicio): 00:01:31
+- Timing (final): 00:02:09
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-abouttheteam-sebas-av2.png" alt="Evidencia Liz av2">
+  <p><em>Cuadro de video extraído del 00:02:07</em></p>
+</div>
+
+<br>
+<br>
+
+**Estudiante 3: Luciana Angielina Ravello Cárdenas**
+- Timing (inicio): 00:02:10
+- Timing (final): 00:03:07
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-abouttheteam-luciana-av2.png" alt="Evidencia Liz av2">
+  <p><em>Cuadro de video extraído del 00:02:27</em></p>
+</div>
+
+<br>
+<br>
+
+**Estudiante 4: Kelber Yamir Sandoval Aiquipa**
+- Timing (inicio): 00:03:07
+- Timing (final): 00:05:26
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-abouttheteam-kerbel-av2.png" alt="Evidencia Liz av2">
+  <p><em>Cuadro de video extraído del 00:03:22</em></p>
+</div>
+
+<br>
+
+### Link del video publicado
+
+**URL del video publicado en Microsoft Stream:** https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221f887_upc_edu_pe/IQACl8CsL3HOS6mADS02fTelAeWhU9P3esBGSRMGkZ9oN4Y?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=hI3NMO
 
 # Bibliografía
 
