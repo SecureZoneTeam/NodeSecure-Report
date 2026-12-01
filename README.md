@@ -5434,14 +5434,15 @@ Las entrevistas de validación deben realizarse con usuarios pertenecientes a lo
 
 **SEGMENTO 2: Jefes de Seguridad y Operaciones (Medianas y Grandes Corporaciones)**
 
-Entrevista 1 de validación de Landing Page:
+**Entrevista 1 de validación de Landing Page:**
+
 Entrevistador(a): Liz Maribel Anahua Ancachi
 
-Datos de la entrevistada:
-Nombre: Valeria
-Apellido: Morales
-Edad: 23 años
-Distrito: Villa El Salvador
+Datos de la entrevistada:<br>
+Nombre: Valeria<br>
+Apellido: Morales<br>
+Edad: 23 años<br>
+Distrito: Villa El Salvador<br>
 Timing: 0:10
 <br>
 
@@ -5455,15 +5456,19 @@ Registro de Entrevistra
 Durante la entrevista de validación, la entrevistada señaló que desde la pantalla inicial queda claro en el título qué problema logístico resuelve el servicio, y que en la sección de planos se visualizan fácilmente las funciones IoT correspondientes a cada nivel, sus restricciones y las diferencias o beneficios frente a planos superiores. Asimismo, indicó que los testimonios y la presentación del equipo transmiten la confianza necesaria para crear una cuenta, que el flujo de adopción y los llamados a la acción resultan evidentes y didácticos, que la vista móvil se adapta bien y mantiene organizada la información, y que no considera que falte ningún dato técnico o clave comercial para avanzar con la implementación en su negocio.
 
 <br>
-Entrvista 1 de validación de Web Application
+
+<br>
+
+**Entrvista 1 de validación de Web Application**
+
 Entrevistador(a): Liz Maribel Anahua Ancachi
 
-Datos de la entrevistada:
-Nombre: Valeria
-Apellido: Morales
-Edad: 23 años
-Distrito: Villa El Salvador
-Timing: 03:03
+Datos de la entrevistada:<br>
+Nombre: Valeria<br>
+Apellido: Morales<br>
+Edad: 23 años<br>
+Distrito: Villa El Salvador<br>
+Timing: 03:03<br>
 <br>
 
 <div align="center">
@@ -5475,6 +5480,7 @@ Timing: 03:03
 Registro de Entrevista
 Durante la sesión de validación, la entrevistada indicó que la plataforma permite visualizar con claridad el estado de los almacenes y sus zonas, y que el registro de almacenes, zonas y vinculación de sensores IoT (incluyendo la distinción entre estados conectados y desconectados para mejorar la trazabilidad) resulta comprensible. Asimismo, señaló que las alertas ayudan a identificar el motivo de lo ocurrido, que la información de inventario y movimientos permite ejecutar tareas operativas habituales como registrador de stock o salidas, y que el panel de control y los accesorios funcionan sin dificultades relevantes, considerándola una herramienta intuitiva, completa y útil sin cambios prioritarios pendientes por ahora.
 
+<br>
 
 ---
 
@@ -5497,6 +5503,8 @@ Durante la sesión de validación, la entrevistada indicó que la plataforma per
 8. **Despliegue e integración.** La Landing Page y la Web Application se encuentran publicadas en GitHub Pages, mientras que el backend está desplegado en Render y utiliza una base de datos MySQL. La configuración del frontend apunta a la URL pública del backend. Esta configuración constituye un paso de integración, pero la validación end-to-end de cada flujo debe sustentarse con pruebas funcionales específicas.
 
 9. **Colaboración y continuidad.** La distribución del trabajo por bounded contexts y el uso de Git/GitHub facilitaron el desarrollo paralelo y el registro de cambios. Para el siguiente ciclo se recomienda priorizar la finalización de las tareas en progreso, ampliar las pruebas de integración y completar la validación con usuarios, registrando observaciones reales y mejoras derivadas de la evaluación.
+
+10. Sprint 4 — Integración SaaS y Motor Event-Driven. Durante el último sprint, se estabilizó la integración entre la Web Application y el backend, completando los flujos comerciales del modelo SaaS mediante el control de cuotas operativas, el catálogo dinámico de planes y la configuración de perfil. Asimismo, se logró implementar el núcleo tecnológico de NodeSecure mediante una arquitectura dirigida por eventos (Event-Driven), automatizando la generación de alertas de seguridad a partir de eventos físicos IoT y permitiendo su conciliación directa desde la interfaz web. La validación funcional de estos flujos y la incorporación de internacionalización (i18n) aseguraron la estabilidad y usabilidad de la plataforma, consolidando el producto para su entorno de producción.
 
 <br>
 <br>
@@ -5564,11 +5572,12 @@ Durante la sesión de validación, la entrevistada indicó que la plataforma per
   </tbody>
 </table>
 
+<br>
+
+<br>
 
 
 # Video About-the-Team
-
-## Entrega AV2 (Semana 12)
 
 ### Resumen de los aspectos más importantes
 
