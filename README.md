@@ -1,57 +1,57 @@
 <div align="center">
-  <img src="images/logo-upc.png" width="150" alt="Logo de la UPC"><br><br>
 
-  **UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS**<br>
-  **FACULTAD DE INGENIERÍA**<br>
-  **CARRERAS: INGENIERÍA DE SOFTWARE / INGENIERÍA DE SISTEMAS DE INFORMACIÓN**<br>
-  **Desarrollo de Aplicaciones Open Source - 7800**<br><br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png" width="70" alt="Logo UPC">
 
-  **DOCENTE**<br>
-  Iván Robles Fernández<br><br>
+<br>
 
-  **Informe AV2**<br><br>
+Universidad Peruana de Ciencias Aplicadas<br>
+Carrera de Ingeniería de Software
 
-  **Nombre de la Startup:** SafeZone<br>
-  **Nombre Producto:** NodeSecure<br><br>
+<br><br>
 
-  **2026-02**<br><br>
+**1ASI0729**
+### **Desarrollo de Aplicaciones Open Source**
+NRC<br>
+**7800**
 
-  **INTEGRANTES**<br><br>
+<br>
 
-  <table>
-    <thead>
-      <tr>
-        <th>Apellidos y Nombres</th>
-        <th>Código</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Anahua Ancachi, Liz Maribel</td>
-        <td>U202421123</td>
-      </tr>
-      <tr>
-        <td>Sandoval Aiquipa, Kelber Yamir</td>
-        <td>U202418645</td>
-      </tr>
-      <tr>
-        <td>Pérez Bellido, Fernando Sebastián</td>
-        <td>U202410420</td>
-      </tr>
-      <tr>
-        <td>Ravello Cárdenas, Luciana Angielina</td>
-        <td>U20221F887</td>
-      </tr>
-    </tbody>
-  </table>
-  <br>
+## Informe del Trabajo Final
 
-  **Lima, 13 de noviembre de 2026**
+<br>
 
-  </div>
-  <br><br><br><br><br><br>
+Docente<br>
+**Fernández, Iván Robles**
 
-  <div style="page-break-after: always;"></div>
+<br><br>
+
+Equipo<br>
+**SafeZone**
+
+<br><br>
+
+Proyecto<br>
+**NodeSecure**
+
+<br><br>
+
+**Integrantes**
+
+<br>
+
+| **Código** | **Apellidos y Nombres** |
+| :--- | :--- |
+| U202421123 | Anahua Ancachi, Liz Maribel |
+| U202418645 | Sandoval Aiquipa, Kelber Yamir |
+| U202410420 | Pérez Bellido, Fernando Sebastián |
+| U20221F887 | Ravello Cárdenas, Luciana Angielina |
+
+<br><br>
+
+**Período 202620**<br>
+**Diciembre  2026**
+
+</div>
   
   ## Registro de versiones del informe
 
