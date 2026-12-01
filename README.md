@@ -4795,7 +4795,7 @@ Durante la reunión de planificación del Sprint 4, el equipo de NodeSecure esta
     </tr>
     <tr>
       <td style="padding: 6px;"><strong>Sprint Planning Background</strong></td>
-      <td style="padding: 6px;">Continuidad del backend REST y su integración con la Web Application. Enfoque en autenticación/sesión, suscripciones SaaS, control de cuotas operativas y configuración del perfil administrador.</td>
+      <td style="padding: 6px;">Continuidad del backend REST y su integración con la Web Application. Enfoque en autenticación/sesión, suscripciones SaaS, control de cuotas operativas y configuración del perfil administrador. Desarrollo del flujo core automatizado: Detección IoT → Alerta Automática → Reconciliación en Web App.</td>
     </tr>
     <tr>
       <td style="padding: 6px;"><strong>Date</strong></td>
@@ -4827,19 +4827,19 @@ Durante la reunión de planificación del Sprint 4, el equipo de NodeSecure esta
     </tr>
     <tr>
       <td style="padding: 6px;"><strong>Sprint 4 Goal</strong></td>
-      <td style="padding: 6px;">Estabilizar la autenticación e integración Frontend-Backend y completar flujos SaaS de suscripciones, cuotas restrictivas y configuración de usuario.</td>
+      <td style="padding: 6px;">Estabilizar la autenticación e integración Frontend-Backend y completar flujos SaaS de suscripciones, cuotas restrictivas y configuración de usuario. Además, desarrollar el flujo de las alertas IoT y su reconciliación desde el Frontend.</td>
     </tr>
     <tr>
       <td style="padding: 6px;"><strong>Sprint 4 Velocity</strong></td>
-      <td style="padding: 6px;">37 Story Points.</td>
+      <td style="padding: 6px;">55 Story Points.</td>
     </tr>
     <tr>
       <td style="padding: 6px;"><strong>Sum of Story Points</strong></td>
-      <td style="padding: 6px;">37 Story Points.</td>
+      <td style="padding: 6px;">55 Story Points.</td>
     </tr>
     <tr>
       <td style="padding: 6px;"><strong>Esfuerzo / Capacidad</strong></td>
-      <td style="padding: 6px;">80 horas.</td>
+      <td style="padding: 6px;">110 horas.</td>
     </tr>
   </tbody>
 </table>
@@ -4848,7 +4848,7 @@ Durante la reunión de planificación del Sprint 4, el equipo de NodeSecure esta
 
 Para el Sprint 4 se estableció una distribución de responsabilidades enfocada en la integración y la finalización de los módulos comerciales.
 
-<table border="1" style="border-collapse: collapse; width: 100%; font-family: Calibri; font-size: 12pt; text-align: center;">
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif; font-size: 10pt; text-align: center;">
   <thead>
     <tr style="background-color: #f2f2f2;">
       <th style="padding: 6px; text-align: left;">Team Member</th>
@@ -4856,7 +4856,8 @@ Para el Sprint 4 se estableció una distribución de responsabilidades enfocada 
       <th style="padding: 6px;">Integration & Auth</th>
       <th style="padding: 6px;">Subscriptions & Quotas</th>
       <th style="padding: 6px;">Profile & Settings</th>
-      <th style="padding: 6px;">Internacionalización (i18n) y Estados de UX</th>
+      <th style="padding: 6px;">IoT & Event-Driven</th>
+      <th style="padding: 6px;">Alerts UI & Traceability</th>
     </tr>
   </thead>
   <tbody>
@@ -4865,6 +4866,7 @@ Para el Sprint 4 se estableció una distribución de responsabilidades enfocada 
       <td style="padding: 6px; text-align: left;">Fern.bellido22</td>
       <td style="padding: 6px;"><strong>L</strong></td>
       <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;"><strong>L</strong></td>
       <td style="padding: 6px;"><strong>L</strong></td>
       <td style="padding: 6px;">C</td>
     </tr>
@@ -4875,10 +4877,12 @@ Para el Sprint 4 se estableció una distribución de responsabilidades enfocada 
       <td style="padding: 6px;"><strong>L</strong></td>
       <td style="padding: 6px;">C</td>
       <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;">C</td>
     </tr>
     <tr>
       <td style="padding: 6px; text-align: left;">Kelber Yamir Sandoval</td>
       <td style="padding: 6px; text-align: left;">Kyesei</td>
+      <td style="padding: 6px;">C</td>
       <td style="padding: 6px;">C</td>
       <td style="padding: 6px;">C</td>
       <td style="padding: 6px;">C</td>
@@ -4890,94 +4894,130 @@ Para el Sprint 4 se estableció una distribución de responsabilidades enfocada 
       <td style="padding: 6px;">C</td>
       <td style="padding: 6px;">C</td>
       <td style="padding: 6px;">C</td>
+      <td style="padding: 6px;">C</td>
       <td style="padding: 6px;"><strong>L</strong></td>
     </tr>
   </tbody>
 </table>
 <p><em>(Leyenda: L = Aspect Leader, C = Collaborator)</em></p>
 
+
+
 #### 5.2.4.3. Sprint Backlog 4
 
 A continuación, se presenta el Sprint Backlog correspondiente al Sprint 4, con las historias y tareas derivadas enfocadas en suscripciones, perfil y control de cuotas.
 
-<table border="1" style="border-collapse: collapse; width: 100%; font-family: Calibri; font-size: 12pt;">
+<table border="1" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif; font-size: 9pt;">
   <thead>
     <tr style="background-color: #2b6cb0; color: white;">
-      <th style="padding: 5px;">Sprint #</th>
       <th style="padding: 5px;">US ID</th>
       <th style="padding: 5px;">User Story Title</th>
       <th style="padding: 5px;">Task ID</th>
       <th style="padding: 5px;">Task Title</th>
       <th style="padding: 5px;">Task Description</th>
-      <th style="padding: 5px; text-align: center;">Est. (Hours)</th>
+      <th style="padding: 5px; text-align: center;">Hrs</th>
       <th style="padding: 5px;">Assigned To</th>
       <th style="padding: 5px;">Status</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td style="padding: 5px;">Sprint 4</td>
       <td style="padding: 5px;"><strong>US13</strong></td>
-      <td style="padding: 5px;">Autenticación Segura</td>
+      <td style="padding: 5px;">Autenticación</td>
       <td style="padding: 5px;"><strong>T33</strong></td>
-      <td style="padding: 5px;">Integración y errores de Sesión</td>
-      <td style="padding: 5px;">Corregir URL de entorno e interceptor de Angular para diferenciar errores 401, 404, 5xx y fallos de red.</td>
-      <td style="padding: 5px; text-align: center;"><strong>14</strong></td>
+      <td style="padding: 5px;">Manejo de errores Sesión</td>
+      <td style="padding: 5px;">Corregir URL de entorno e interceptor para diferenciar errores 401, 404 y red.</td>
+      <td style="padding: 5px; text-align: center;"><strong>10</strong></td>
       <td style="padding: 5px;">Fernando Pérez</td>
       <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
     </tr>
     <tr>
-      <td style="padding: 5px;">Sprint 4</td>
       <td style="padding: 5px;"><strong>US16</strong></td>
-      <td style="padding: 5px;">Suscripción y Facturación</td>
+      <td style="padding: 5px;">Suscripción SaaS</td>
       <td style="padding: 5px;"><strong>T34</strong></td>
-      <td style="padding: 5px;">Restricción de Cuotas SaaS (Backend)</td>
-      <td style="padding: 5px;">Validar límites de almacenes, sensores y usuarios mediante <code>SubscriptionContextFacade</code> devolviendo HTTP 409.</td>
-      <td style="padding: 5px; text-align: center;"><strong>18</strong></td>
+      <td style="padding: 5px;">Restricción de Cuotas</td>
+      <td style="padding: 5px;">Validar límites de almacenes y sensores en backend devolviendo HTTP 409.</td>
+      <td style="padding: 5px; text-align: center;"><strong>12</strong></td>
       <td style="padding: 5px;">Liz Anahua</td>
       <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
     </tr>
     <tr>
-      <td style="padding: 5px;">Sprint 4</td>
       <td style="padding: 5px;"><strong>US15</strong></td>
-      <td style="padding: 5px;">Comparativa de Planes</td>
+      <td style="padding: 5px;">Planes y Catálogo</td>
       <td style="padding: 5px;"><strong>T35</strong></td>
-      <td style="padding: 5px;">Catálogo dinámico Frontend</td>
-      <td style="padding: 5px;">Conectar catálogo al backend, integrando alertas de límites y redirección a selección de planes post-registro.</td>
-      <td style="padding: 5px; text-align: center;"><strong>16</strong></td>
-      <td style="padding: 5px;">Kelber Sandoval</td>
+      <td style="padding: 5px;">Catálogo Front y Alertas</td>
+      <td style="padding: 5px;">Conectar el catálogo SaaS dinámico y añadir alertas visuales de límites.</td>
+      <td style="padding: 5px; text-align: center;"><strong>12</strong></td>
+      <td style="padding: 5px;">Liz Anahua</td>
       <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
     </tr>
     <tr>
-      <td style="padding: 5px;">Sprint 4</td>
       <td style="padding: 5px;"><strong>US16</strong></td>
-      <td style="padding: 5px;">Suscripción y Facturación</td>
+      <td style="padding: 5px;">Suscripción SaaS</td>
       <td style="padding: 5px;"><strong>T36</strong></td>
-      <td style="padding: 5px;">Flujo de Checkout sin pasarela</td>
-      <td style="padding: 5px;">Implementar el cambio/activación de plan en frontend con facturación <code>ISSUED</code> y aviso de cobro externo.</td>
-      <td style="padding: 5px; text-align: center;"><strong>18</strong></td>
-      <td style="padding: 5px;">Kelber Sandoval</td>
+      <td style="padding: 5px;">Flujo de Checkout UI</td>
+      <td style="padding: 5px;">Implementar activación de plan con aviso de facturación externa (sin pasarela).</td>
+      <td style="padding: 5px; text-align: center;"><strong>10</strong></td>
+      <td style="padding: 5px;">Liz Anahua</td>
       <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
     </tr>
     <tr>
-      <td style="padding: 5px;">Sprint 4</td>
       <td style="padding: 5px;"><strong>US17</strong></td>
       <td style="padding: 5px;">Gestión de Perfil</td>
       <td style="padding: 5px;"><strong>T37</strong></td>
-      <td style="padding: 5px;">Settings y Perfil de Usuario</td>
-      <td style="padding: 5px;">Crear endpoints <code>GET/PATCH /profile</code> y la vista frontend de configuración del administrador.</td>
-      <td style="padding: 5px; text-align: center;"><strong>8</strong></td>
+      <td style="padding: 5px;">Settings de Usuario</td>
+      <td style="padding: 5px;">Crear endpoints de perfil y vista frontend para actualización de contraseña.</td>
+      <td style="padding: 5px; text-align: center;"><strong>10</strong></td>
       <td style="padding: 5px;">Fernando Pérez</td>
       <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
     </tr>
     <tr>
-      <td style="padding: 5px;">Sprint 4</td>
       <td style="padding: 5px;"><strong>US24</strong></td>
-      <td style="padding: 5px;">Experiencia de Usuario (UX)</td>
+      <td style="padding: 5px;">UX e Interfaz</td>
       <td style="padding: 5px;"><strong>T38</strong></td>
-      <td style="padding: 5px;">Internacionalización y Estados UX</td>
-      <td style="padding: 5px;">Configurar archivos de idioma y diseñar los estados de carga, error y vacío para el catálogo dinámico.</td>
-      <td style="padding: 5px; text-align: center;"><strong>6</strong></td>
+      <td style="padding: 5px;">Internacionalización</td>
+      <td style="padding: 5px;">Diseñar estados de carga y adaptar los archivos <code>es.json/en.json</code> del panel.</td>
+      <td style="padding: 5px; text-align: center;"><strong>8</strong></td>
+      <td style="padding: 5px;">Kelber Sandoval</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr;">
+      <td style="padding: 5px;"><strong>US07</strong></td>
+      <td style="padding: 5px;">Auditoría Alertas</td>
+      <td style="padding: 5px;"><strong>T39</strong></td>
+      <td style="padding: 5px;">UI de Alertas Web App</td>
+      <td style="padding: 5px;">Desarrollar la pantalla <code>/alerts</code> conectada a los registros reales de trazabilidad.</td>
+      <td style="padding: 5px; text-align: center;"><strong>14</strong></td>
+      <td style="padding: 5px;">Kelber Sandoval</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr">
+      <td style="padding: 5px;"><strong>US03</strong></td>
+      <td style="padding: 5px;">Eventos IoT</td>
+      <td style="padding: 5px;"><strong>T40</strong></td>
+      <td style="padding: 5px;">Motor Event-Driven</td>
+      <td style="padding: 5px;">Configurar el <code>@EventListener</code> en Spring Boot para generar alertas automáticas.</td>
+      <td style="padding: 5px; text-align: center;"><strong>14</strong></td>
+      <td style="padding: 5px;">Fernando Pérez</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr">
+      <td style="padding: 5px;"><strong>US23</strong></td>
+      <td style="padding: 5px;">Conciliación</td>
+      <td style="padding: 5px;"><strong>T41</strong></td>
+      <td style="padding: 5px;">Integración Front-Back</td>
+      <td style="padding: 5px;">Adaptar el diálogo de reconciliación en Angular para cerrar la alerta en BD.</td>
+      <td style="padding: 5px; text-align: center;"><strong>15</strong></td>
+      <td style="padding: 5px;">Luciana Ravello</td>
+      <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
+    </tr>
+    <tr">
+      <td style="padding: 5px;"><strong>TS09</strong></td>
+      <td style="padding: 5px;">Phisical Iot Events</td>
+      <td style="padding: 5px;"><strong>T42</strong></td>
+      <td style="padding: 5px;">API Eventos Físicos</td>
+      <td style="padding: 5px;">Exponer el endpoint <code>GET /physical-events</code> para consumo desde el Dashboard.</td>
+      <td style="padding: 5px; text-align: center;"><strong>5</strong></td>
       <td style="padding: 5px;">Luciana Ravello</td>
       <td style="padding: 5px; color: green; font-weight: bold;">Done</td>
     </tr>
@@ -5056,6 +5096,46 @@ Durante el Sprint 4, el desarrollo se centró en la aplicación de los flujos de
       <td style="padding: 6px;">-</td>
       <td style="padding: 6px; white-space: nowrap;">28-11-2026</td>
     </tr>
+    <tr>
+      <td style="padding: 6px;">NodeSecure.Platform.BackEnd</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>d1cb62c</code></td>
+      <td style="padding: 6px;">feat: raise security alerts automatically from IoT physical events</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">30-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">NodeSecure.Platform.BackEnd</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>04d243e</code></td>
+      <td style="padding: 6px;">fix: allow reconciling alerts linked to a foreign physical event</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">30-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">SafeZone-website</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>ecedbbd</code></td>
+      <td style="padding: 6px;">feat: security alerts page, real traceability log and level 3 screens</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">30-11-2026</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;">SafeZone-website</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>45d9ca9</code></td>
+      <td style="padding: 6px;">fix: show the real cause of alert action errors and confirm success</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">30-11-2026</td>
+    </tr>
+    <tr">
+      <td style="padding: 6px;">SafeZone-website</td>
+      <td style="padding: 6px; text-align: center;">main</td>
+      <td style="padding: 6px;"><code>8746185</code></td>
+      <td style="padding: 6px;">fix: make the stock reconciliation confirm button visible</td>
+      <td style="padding: 6px;">-</td>
+      <td style="padding: 6px; white-space: nowrap;">30-11-2026</td>
+    </tr>
   </tbody>
 </table>
 
@@ -5089,6 +5169,12 @@ Durante este sprint, la validación se realizó priorizando pruebas automatizada
       <td style="padding: 6px;"><strong>Frontend: Build Production</strong></td>
       <td style="padding: 6px;">Ejecutar <code>ng build</code> para compilar la aplicación Angular y generar el artefacto de despliegue.</td>
       <td style="padding: 6px;">Build finalizado exitosamente, optimizado para entorno de producción.</td>
+      <td style="padding: 6px; text-align: center; color: green; font-weight: bold;">Passed</td>
+    </tr>
+    <tr>
+      <td style="padding: 6px;"><strong>Integración Core: IoT a Reconciliación</strong></td>
+      <td style="padding: 6px;">Simular una anomalía física (ej. puerta abierta fuera de turno) y gestionarla desde la interfaz de la Web App.</td>
+      <td style="padding: 6px;">El motor de eventos generó la alerta, la interfaz la listó en <code>/alerts</code> y el diálogo la cerró correctamente como <code>RECONCILED</code>.</td>
       <td style="padding: 6px; text-align: center; color: green; font-weight: bold;">Passed</td>
     </tr>
   </tbody>
@@ -5151,6 +5237,24 @@ Durante este sprint, la validación se realizó priorizando pruebas automatizada
 
 <br>
 
+<br>
+
+<div align="center">
+  <img src="images/evidencia-evento-iot-get.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia de la vista de los eventos relacionados a los sensores IoT disponibles </em></p>
+</div>
+
+<br>
+
+<br>
+
+<div align="center">
+  <img src="images/evidencia-post-reconciliation.png" alt="Evidencia la correcta implementación de límites de cuota por suscripción">
+  <p><em>Evidencia la correcta implementación de la reconciliación de alertas </em></p>
+</div>
+
+<br>
+
 
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
@@ -5190,6 +5294,17 @@ Se incorporaron nuevos endpoints críticos para el modelo de negocio SaaS, orien
       <td style="padding: 6px;"><code>POST /api/v1/subscriptions</code><br><code>PATCH /api/v1/subscriptions/{id}/plan</code></td>
       <td style="padding: 6px;">Permisos existentes</td>
       <td style="padding: 6px;">Activación o cambio de plan. Se rechaza con HTTP 409 <code>PLAN_USAGE_EXCEEDS_LIMITS</code> cuando el consumo actual excede los límites del nuevo plan elegido.</td>
+    </tr>
+    <tr">
+      <td style="padding: 6px;"><code>GET /api/v1/physical-events</code></td>
+      <td style="padding: 6px;">Autenticado</td>
+      <td style="padding: 6px;">Expone el historial de eventos físicos detectados por los sensores IoT filtrados por almacén.</td>
+    </tr>
+    <tr">
+      <td style="padding: 6px;"><code>POST /api/v1/alerts/reconciliation</code></td>
+      <td style="padding: 6px;">Autenticado</td>
+      <td style="padding: 6px;">Endpoint de dominio que recibe la conciliación desde la UI y actualiza el estado de la alerta a <code>RECONCILED</code>.
+      </td>
     </tr>
   </tbody>
 </table>
