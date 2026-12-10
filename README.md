@@ -1,8 +1,9 @@
+
 <div align="center">
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png" width="70" alt="Logo UPC">
 
-<br>
+<br><br>
 
 Universidad Peruana de Ciencias Aplicadas<br>
 Carrera de Ingeniería de Software
@@ -11,37 +12,39 @@ Carrera de Ingeniería de Software
 
 **1ASI0729**
 
-### **Desarrollo de Aplicaciones Open Source**
+**Desarrollo de Aplicaciones Open Source**
 
-NRC<br>
+NRC
+
 **7800**
 
 <br>
 
-### **Informe del Trabajo Final**
+**Informe del Trabajo Final**
 
 <br>
 
-Docente<br>
+Docente
+
 **Fernández, Iván Robles**
 
-<br><br>
+<br>
 
-Equipo<br>
+Equipo
+
 **SafeZone**
 
-<br><br>
+<br>
 
-Proyecto<br>
+Proyecto
+
 **NodeSecure**
 
-<br><br>
+<br>
 
 **Integrantes**
 
-<br>
-
-<table>
+<table align="center" border="0">
   <thead>
     <tr>
       <th align="center">Código</th>
@@ -51,29 +54,31 @@ Proyecto<br>
   <tbody>
     <tr>
       <td align="center">U202421123</td>
-      <td>Anahua Ancachi, Liz Maribel</td>
+      <td align="center">Anahua Ancachi, Liz Maribel</td>
     </tr>
     <tr>
       <td align="center">U202418645</td>
-      <td>Sandoval Aiquipa, Kelber Yamir</td>
+      <td align="center">Sandoval Aiquipa, Kelber Yamir</td>
     </tr>
     <tr>
       <td align="center">U202410420</td>
-      <td>Pérez Bellido, Fernando Sebastián</td>
+      <td align="center">Pérez Bellido, Fernando Sebastián</td>
     </tr>
     <tr>
       <td align="center">U20221F887</td>
-      <td>Ravello Cárdenas, Luciana Angielina</td>
+      <td align="center">Ravello Cárdenas, Luciana Angielina</td>
     </tr>
   </tbody>
 </table>
 
 <br><br>
 
-**Período 202620**<br>
+**Período 202620**
+
 **Diciembre 2026**
 
 </div>
+
   
   ## Registro de versiones del informe
 
