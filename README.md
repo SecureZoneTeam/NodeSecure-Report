@@ -1,83 +1,118 @@
 
-<div align="center">
+<div align="center" style="font-family: Arial, Helvetica, sans-serif; color: #000;">
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png" width="70" alt="Logo UPC">
+<div style="height: 65px;"></div>
 
-<br><br>
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png"
+     width="70"
+     alt="Logo UPC">
 
-Universidad Peruana de Ciencias Aplicadas<br>
+<div style="height: 20px;"></div>
+
+<p style="font-size: 12pt; line-height: 1.2; margin: 0;">
+Universidad Peruana de Ciencias Aplicadas
+</p>
+
+<p style="font-size: 12pt; line-height: 1.2; margin: 7px 0 0;">
 Carrera de Ingeniería de Software
+</p>
 
-<br><br>
+<div style="height: 30px;"></div>
 
-**1ASI0729**
+<p style="font-size: 12pt; font-weight: bold; margin: 0;">
+1ASI0729
+</p>
 
-**Desarrollo de Aplicaciones Open Source**
+<p style="font-size: 14pt; font-weight: bold; margin: 10px 0 0;">
+Desarrollo de Aplicaciones Open Source
+</p>
 
+<p style="font-size: 12pt; margin: 10px 0 0;">
 NRC
+</p>
 
-**7800**
+<p style="font-size: 12pt; font-weight: bold; margin: 8px 0 0;">
+7800
+</p>
 
-<br>
+<div style="height: 12px;"></div>
 
-**Informe del Trabajo Final**
+<p style="font-size: 16pt; font-weight: bold; margin: 0;">
+Informe del Trabajo Final
+</p>
 
-<br>
-
+<p style="font-size: 12pt; margin: 12px 0 0;">
 Docente
+</p>
 
-**Fernández, Iván Robles**
+<p style="font-size: 13pt; font-weight: bold; margin: 7px 0 0;">
+Fernández, Iván Robles
+</p>
 
-<br>
-
+<p style="font-size: 12pt; margin: 12px 0 0;">
 Equipo
+</p>
 
-**SafeZone**
+<p style="font-size: 13pt; font-weight: bold; margin: 7px 0 0;">
+SafeZone
+</p>
 
-<br>
-
+<p style="font-size: 12pt; margin: 12px 0 0;">
 Proyecto
+</p>
 
-**NodeSecure**
+<p style="font-size: 13pt; font-weight: bold; margin: 7px 0 0;">
+NodeSecure
+</p>
 
-<br>
+<p style="font-size: 12pt; font-weight: bold; margin: 12px 0 0;">
+Integrantes
+</p>
 
-**Integrantes**
+<table align="center"
+       cellpadding="4"
+       cellspacing="0"
+       style="border-collapse: collapse; border: none; font-family: Arial, Helvetica, sans-serif; font-size: 11pt; margin-top: 4px;">
 
-<table align="center" border="0">
-  <thead>
-    <tr>
-      <th align="center">Código</th>
-      <th align="center">Apellidos y Nombres</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">U202421123</td>
-      <td align="center">Anahua Ancachi, Liz Maribel</td>
-    </tr>
-    <tr>
-      <td align="center">U202418645</td>
-      <td align="center">Sandoval Aiquipa, Kelber Yamir</td>
-    </tr>
-    <tr>
-      <td align="center">U202410420</td>
-      <td align="center">Pérez Bellido, Fernando Sebastián</td>
-    </tr>
-    <tr>
-      <td align="center">U20221F887</td>
-      <td align="center">Ravello Cárdenas, Luciana Angielina</td>
-    </tr>
-  </tbody>
+<tr>
+<th style="border: none; text-align: center;">Código</th>
+<th style="border: none; text-align: left;">Apellidos y Nombres</th>
+</tr>
+
+<tr>
+<td style="border: none; text-align: center;">U202421123</td>
+<td style="border: none; text-align: left;">Anahua Ancachi, Liz Maribel</td>
+</tr>
+
+<tr>
+<td style="border: none; text-align: center;">U202418645</td>
+<td style="border: none; text-align: left;">Sandoval Aiquipa, Kelber Yamir</td>
+</tr>
+
+<tr>
+<td style="border: none; text-align: center;">U202410420</td>
+<td style="border: none; text-align: left;">Pérez Bellido, Fernando Sebastián</td>
+</tr>
+
+<tr>
+<td style="border: none; text-align: center;">U20221F887</td>
+<td style="border: none; text-align: left;">Ravello Cárdenas, Luciana Angielina</td>
+</tr>
+
 </table>
 
-<br><br>
+<div style="height: 35px;"></div>
 
-**Período 202620**
+<p style="font-size: 12pt; font-weight: bold; margin: 0;">
+Período 202620
+</p>
 
-**Diciembre 2026**
+<p style="font-size: 12pt; font-weight: bold; margin: 8px 0 0;">
+Diciembre 2026
+</p>
 
 </div>
+
 
   
   ## Registro de versiones del informe
