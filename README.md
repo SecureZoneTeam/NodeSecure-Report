@@ -10,7 +10,9 @@ Carrera de Ingeniería de Software
 <br><br>
 
 **1ASI0729**
+
 ### **Desarrollo de Aplicaciones Open Source**
+
 NRC<br>
 **7800**
 
@@ -39,17 +41,37 @@ Proyecto<br>
 
 <br>
 
-| **Código** | **Apellidos y Nombres** |
-| :--- | :--- |
-| U202421123 | Anahua Ancachi, Liz Maribel |
-| U202418645 | Sandoval Aiquipa, Kelber Yamir |
-| U202410420 | Pérez Bellido, Fernando Sebastián |
-| U20221F887 | Ravello Cárdenas, Luciana Angielina |
+<table>
+  <thead>
+    <tr>
+      <th align="center">Código</th>
+      <th align="center">Apellidos y Nombres</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">U202421123</td>
+      <td>Anahua Ancachi, Liz Maribel</td>
+    </tr>
+    <tr>
+      <td align="center">U202418645</td>
+      <td>Sandoval Aiquipa, Kelber Yamir</td>
+    </tr>
+    <tr>
+      <td align="center">U202410420</td>
+      <td>Pérez Bellido, Fernando Sebastián</td>
+    </tr>
+    <tr>
+      <td align="center">U20221F887</td>
+      <td>Ravello Cárdenas, Luciana Angielina</td>
+    </tr>
+  </tbody>
+</table>
 
 <br><br>
 
 **Período 202620**<br>
-**Diciembre  2026**
+**Diciembre 2026**
 
 </div>
   
