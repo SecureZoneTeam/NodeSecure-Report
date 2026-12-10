@@ -113,7 +113,7 @@ Diciembre 2026
 
 </div>
 
-
+<div style="page-break-after: always; break-after: page;"></div>
   
   ## Registro de versiones del informe
 
